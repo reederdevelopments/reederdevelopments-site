@@ -10,6 +10,7 @@
 - [The 14 Biggest South African Grocery, Bill Split, Shelf Price & Receipt Problems (2026 Guide)](https://reederdevelopments.co.za/sliptrackerza/guide.html): Comprehensive South African shopper guide covering "snap a slip" offline receipt scanning, Checkers vs Pick n Pay vs Woolworths vs Spar grocery price comparisons, restaurant bill splitting & tip calculation on WhatsApp, live shelf price tag vs till price checks, company expense reimbursements, SARS fuel/business claim CSV exports, and 22seven offline alternatives without bank login sharing.
 - [MyStall: POS & Inventory (v1.0.0)](https://reederdevelopments.co.za/mystall.html): Free 100% offline Android Point-of-Sale (POS) and inventory manager for market stalls, food trucks, craft traders, spaza shops, and pop-up businesses (`com.reederdevelopments.mystallpos`). Features a Stall Command Center with 1-Tap Rush Quick-Add for popular items, unlimited isolated Stall Profiles with PIN/Password/Biometric lock and 11 currencies (`ZAR R`, `USD $`, `EUR €`, `GBP £`, `AUD A$`, `CAD C$`, `INR ₹`, `NGN ₦`, `KES KSh`, `BWP P`, `NAD N$`), a 3-tier automated promotion engine (Day-of-Week discounts, BOGO / Bundle Price / Quantity deals, and Connected-Item Combo rules), Level 1 & Level 2 category folders with cropped photos and 4 Grid/List view modes, Made-to-Order (`∞`) vs. tracked stock with low-stock notifications, Cash change calculator & instant WhatsApp/Email receipts (`yyyyMMdd_0001`), partial/full itemized refunds with automatic stock restoration, Sales & Refunds CSV export, Outdoor Sunlight High-Contrast Mode, and AES-256 encrypted `.mystall` backups.
 - [12 Market Stall, Food Truck & Pop-Up Vendor POS Problems Solved (2026 Guide)](https://reederdevelopments.co.za/mystall/guide.html): Practical guide for market traders and small vendors covering customer rush checkout speed, offline POS operation without signal, automated BOGO/bundle/combo math, printer-free WhatsApp receipts, partial refunds, and multi-stall management.
+- [MyStall: POS & Inventory Official Video Walkthrough](https://reederdevelopments.co.za/mystall/watch.html): Official product demonstration video (`https://youtu.be/3LH4iRLuuI0`) showing 1-tap rush checkout, BOGO/combo deals, multi-level inventory folders, and WhatsApp receipts.
 
 ## Core Pages & Documentation
 
@@ -37,6 +38,10 @@
 
 - ShelfMed on Google Play: https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed
 - Slip Tracker ZA on Google Play: https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza
+- MyStall: POS & Inventory on Google Play: https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos
+- MyStall Official Video Watch Page: https://reederdevelopments.co.za/mystall/watch.html
+- MyStall Privacy Policy: https://reederdevelopments.co.za/mystall/privacy.html
+- MyStall Terms of Service: https://reederdevelopments.co.za/mystall/tos.html
 
 ## Contact & Publisher Details
 
