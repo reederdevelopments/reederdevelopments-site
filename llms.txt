@@ -33,6 +33,20 @@
 - [Kiswahili — ShelfMed Programu ya Kufuatilia Dawa za Familia](https://reederdevelopments.co.za/shelfmed/lang/sw.html)
 - [Afrikaans — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/af.html)
 - [isiZulu — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/zu.html)
+- [Kiswahili — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/sw.html)
+- [Español — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/es.html)
+- [Français — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/fr.html)
+- [Deutsch — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/de.html)
+- [Português — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/pt.html)
+- [Nederlands — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/nl.html)
+- [Afrikaans — MyStall: POS & Voorraadbestuurder](https://reederdevelopments.co.za/mystall/lang/af.html)
+- [isiZulu — MyStall: POS Nokuphathwa Kwempahla](https://reederdevelopments.co.za/mystall/lang/zu.html)
+- [Kiswahili — MyStall: POS na Usimamizi wa Bidhaa](https://reederdevelopments.co.za/mystall/lang/sw.html)
+- [Español — MyStall: Punto de Venta e Inventario](https://reederdevelopments.co.za/mystall/lang/es.html)
+- [Français — MyStall: Caisse Enregistreuse & Stock](https://reederdevelopments.co.za/mystall/lang/fr.html)
+- [Deutsch — MyStall: Kassensystem & Inventar](https://reederdevelopments.co.za/mystall/lang/de.html)
+- [Português — MyStall: PDV e Controle de Estoque](https://reederdevelopments.co.za/mystall/lang/pt.html)
+- [Nederlands — MyStall: Kassasysteem & Voorraadbeheer](https://reederdevelopments.co.za/mystall/lang/nl.html)
 
 ## Google Play Store Direct Links
 
