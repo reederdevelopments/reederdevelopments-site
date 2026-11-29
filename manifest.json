@@ -1,7 +1,7 @@
 {
   "name": "ReederDevelopments — Software, Data Engineering & Mobile Apps (ShelfMed, Slip Tracker ZA & MyStall POS)",
   "short_name": "ReederDev",
-  "description": "Official hub for ReederDevelopments, ShelfMed: Medicine Tracker (v1.1.6), Slip Tracker ZA (v1.2.0), and MyStall: POS & Inventory (v1.0.0).",
+  "description": "Official hub for ReederDevelopments, ShelfMed: Medicine Tracker (v2.0.0), Slip Tracker ZA (v2.0.0), and MyStall: POS & Inventory (v2.0.1).",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#060913",

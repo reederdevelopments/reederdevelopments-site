@@ -1,11 +1,11 @@
 // Official ShelfMed Multilingual Legal Translations (9 Languages: EN, AF, ZU, SW, ES, FR, DE, PT, NL)
-// Covers POPIA (South Africa), EU/UK GDPR, CCPA/CPRA, COPPA, LGPD, and Google Play Health & Trader Policies (v1.1.4)
+// Covers POPIA (South Africa), EU/UK GDPR, CCPA/CPRA, COPPA, LGPD, and Google Play Health & Trader Policies (v2.0.0)
 
 window.SHELFMED_PRIVACY_I18N = {
   en: {
     title: 'Privacy Policy for <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Controller: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code> • POPIA / GDPR / CCPA / Google Play Compliant',
-    effective: 'Effective & Updated: November 12, 2026 (v1.1.4)',
+    effective: 'Effective & Updated: November 12, 2026 (v2.0.0)',
     backBtn: 'Back to ShelfMed',
     guideLink: '10 Problems Guide',
     tosLink: 'Terms of Service',
@@ -14,7 +14,7 @@ window.SHELFMED_PRIVACY_I18N = {
     sections: [
       {
         h: 'Introduction, Data Controller Identity & Regulatory Scope',
-        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> trading as <strong>ReederDevelopments</strong> ("we", "us", "our", or "Responsible Party / Data Controller"), domiciled in Somerset West, Western Cape, Republic of South Africa, respects your fundamental right to medical and personal privacy. We engineered <strong>ShelfMed: Medicine Tracker</strong> (Android package: <code>com.reederdevelopments.shelfmed</code>, version 1.1.4 and subsequent releases) using a strict <strong>Zero-Cloud, Local-First Privacy Architecture</strong>.</p><p>This Privacy Policy complies with the South African Protection of Personal Information Act, 2013 (<strong>POPIA</strong>), the European Union and United Kingdom General Data Protection Regulation (<strong>GDPR / UK GDPR</strong>), the California Consumer Privacy Act / California Privacy Rights Act (<strong>CCPA / CPRA</strong>), Brazil\'s <strong>LGPD</strong>, the Children\'s Online Privacy Protection Act (<strong>COPPA</strong>), and the <strong>Google Play Developer Program Policies</strong> (including Health Apps &amp; User Data policies).</p>'
+        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> trading as <strong>ReederDevelopments</strong> ("we", "us", "our", or "Responsible Party / Data Controller"), domiciled in Somerset West, Western Cape, Republic of South Africa, respects your fundamental right to medical and personal privacy. We engineered <strong>ShelfMed: Medicine Tracker</strong> (Android package: <code>com.reederdevelopments.shelfmed</code>, version 2.0.0 and subsequent releases) using a strict <strong>Zero-Cloud, Local-First Privacy Architecture</strong>.</p><p>This Privacy Policy complies with the South African Protection of Personal Information Act, 2013 (<strong>POPIA</strong>), the European Union and United Kingdom General Data Protection Regulation (<strong>GDPR / UK GDPR</strong>), the California Consumer Privacy Act / California Privacy Rights Act (<strong>CCPA / CPRA</strong>), Brazil\'s <strong>LGPD</strong>, the Children\'s Online Privacy Protection Act (<strong>COPPA</strong>), and the <strong>Google Play Developer Program Policies</strong> (including Health Apps &amp; User Data policies).</p>'
       },
       {
         h: 'Zero-Cloud Medical Architecture & Local-First Data Storage',
@@ -33,8 +33,8 @@ window.SHELFMED_PRIVACY_I18N = {
         b: '<p>ShelfMed allows optional peer-to-peer synchronization between trusted household devices without storing health data in the cloud:</p><ul class="list-disc list-inside space-y-1.5 text-slate-300"><li><strong>Local Wi-Fi Sync (mDNS / Bonjour):</strong> Devices on the same local Wi-Fi network discover and communicate directly peer-to-peer on your local network.</li><li><strong>Zero-Knowledge Encrypted Relay:</strong> When paired household devices are on separate networks (e.g., mobile data), sync packets pass through an ephemeral WebSockets routing relay. All payloads are <strong>End-to-End Encrypted (E2EE) on your device using AES-256 encryption</strong> derived from your private QR pairing key prior to transmission. Neither the relay nor ReederDevelopments possesses your decryption key or can inspect the payload.</li></ul>'
       },
       {
-        h: 'Third-Party Services, Advertising (Google AdMob) & Public Clinical APIs',
-        b: '<p>ShelfMed integrates strictly limited third-party components to deliver core functionality and support free distribution:</p><ul class="list-disc list-inside space-y-1.5 text-slate-300"><li><strong>Google AdMob &amp; User Messaging Platform (UMP / IAB TCF v2.2):</strong> Free versions of ShelfMed display advertisements via Google AdMob. Subject to your regional consent choices (managed via Google\'s certified UMP consent dialog in EEA/UK/compatible regions), AdMob may collect your Android Advertising ID (AAID), coarse IP-based location, and ad interaction diagnostics to serve personalized or non-personalized ads and prevent fraud. Your local medical cabinet data is <strong>never</strong> shared with AdMob. Review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-cyan-400 underline">Google\'s Privacy &amp; Terms</a>.</li><li><strong>OpenFDA, RxNorm &amp; DailyMed Public Clinical APIs:</strong> When you search for an international medication not found in the embedded offline catalog, the App queries the public U.S. FDA (OpenFDA) / NIH RxNorm endpoints. Only the searched medication string and standard HTTP request headers (IP address) are transmitted to return clinical label metadata.</li></ul>'
+        h: 'Third-Party Services, Advertising (Google AdMob), Optional Supporter Pro & Public Clinical APIs',
+        b: '<p>ShelfMed integrates strictly limited third-party components to deliver core functionality and support free distribution:</p><ul class="list-disc list-inside space-y-1.5 text-slate-300"><li><strong>Google AdMob &amp; User Messaging Platform (UMP / IAB TCF v2.2):</strong> Free versions of ShelfMed display non-intrusive banner advertisements via Google AdMob. Subject to your regional consent choices (managed via Google\'s certified UMP consent dialog in EEA/UK/compatible regions), AdMob may collect your Android Advertising ID (AAID), coarse IP-based location, and ad interaction diagnostics to serve personalized or non-personalized ads and prevent fraud. Your local medical cabinet data is <strong>never</strong> shared with AdMob. Review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-cyan-400 underline">Google\'s Privacy &amp; Terms</a>.</li><li><strong>Google Play In-App Billing &amp; Voluntary PayPal Support:</strong> Optional subscriptions to <strong>ShelfMed Supporter Pro</strong> (<code>shelfmed_remove_ads_monthly</code> — which removes banner ads and unlocks the Supporter Pro badge) are processed securely by Google Play Billing; we never receive or store your credit card or banking details. Optional voluntary coffee donations via <code>paypal.me/reederdevelopments</code> are processed directly by PayPal under PayPal\'s Privacy Policy.</li><li><strong>OpenFDA, RxNorm &amp; DailyMed Public Clinical APIs:</strong> When you search for an international medication not found in the embedded offline catalog, the App queries the public U.S. FDA (OpenFDA) / NIH RxNorm endpoints. Only the searched medication string and standard HTTP request headers (IP address) are transmitted to return clinical label metadata.</li></ul>'
       },
       {
         h: 'Android Device Permissions & Legal Basis for Processing',
@@ -61,7 +61,7 @@ window.SHELFMED_PRIVACY_I18N = {
   af: {
     title: 'Privaatheidsbeleid vir <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Verantwoordelike Party: REEDERDEVELOPMENTS (EDMS) BPK • Pakket: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code> • POPIA / GDPR / CCPA Voldoenend',
-    effective: 'Effektiewe Datum: 12 November 2026 (v1.1.4)',
+    effective: 'Effektiewe Datum: 12 November 2026 (v2.0.0)',
     backBtn: 'Terug na ShelfMed',
     guideLink: '10 Probleme Gids',
     tosLink: 'Diensvoorwaardes',
@@ -70,7 +70,7 @@ window.SHELFMED_PRIVACY_I18N = {
     sections: [
       {
         h: 'Inleiding, Identiteit van Verantwoordelike Party & Omvang',
-        b: '<p><strong>REEDERDEVELOPMENTS (EDMS) BPK</strong> wat handeldryf as <strong>ReederDevelopments</strong> ("ons", gevestig in Somerset-Wes, Wes-Kaap, Suid-Afrika) respekteer jou fundamentele reg op mediese privaatheid. <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+) is gebou met \'n streng <strong>Geen-Wolk, Plaaslik-Eerste Privaatheidsargitektuur</strong> ter volle nakoming van die Suid-Afrikaanse Wet op die Beskerming van Persoonlike Inligting (<strong>POPIA</strong>), die Europese/VK <strong>GDPR</strong>, <strong>CCPA/CPRA</strong>, <strong>COPPA</strong> en <strong>Google Play</strong> se Gesondheidsbeleide.</p>'
+        b: '<p><strong>REEDERDEVELOPMENTS (EDMS) BPK</strong> wat handeldryf as <strong>ReederDevelopments</strong> ("ons", gevestig in Somerset-Wes, Wes-Kaap, Suid-Afrika) respekteer jou fundamentele reg op mediese privaatheid. <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+) is gebou met \'n streng <strong>Geen-Wolk, Plaaslik-Eerste Privaatheidsargitektuur</strong> ter volle nakoming van die Suid-Afrikaanse Wet op die Beskerming van Persoonlike Inligting (<strong>POPIA</strong>), die Europese/VK <strong>GDPR</strong>, <strong>CCPA/CPRA</strong>, <strong>COPPA</strong> en <strong>Google Play</strong> se Gesondheidsbeleide.</p>'
       },
       {
         h: 'Geen-Wolk Mediese Argitektuur & Plaaslike Berging',
@@ -117,7 +117,7 @@ window.SHELFMED_PRIVACY_I18N = {
   zu: {
     title: 'Inqubomgomo Yobumfihlo ye-<span class="text-gradient">ShelfMed</span>',
     subtitle: 'Umlawuli Wedatha: REEDERDEVELOPMENTS (PTY) LTD • Uhlelo: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code> • Ihambisana ne-POPIA / GDPR / Google Play',
-    effective: 'Usuku Lokusebenza: 12 Novemba 2026 (v1.1.4)',
+    effective: 'Usuku Lokusebenza: 12 Novemba 2026 (v2.0.0)',
     backBtn: 'Buyela ku-ShelfMed',
     guideLink: 'Umhlahlandlela Wezinkinga eziyi-10',
     tosLink: 'Imigomo Yesevisi',
@@ -126,7 +126,7 @@ window.SHELFMED_PRIVACY_I18N = {
     sections: [
       {
         h: 'Isingeniso kanye Nokuhambisana Nomthetho (POPIA & GDPR)',
-        b: '<p>I-<strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", ezinze e-Somerset West, eNingizimu Afrika) iyalihlonipha ilungelo lakho lobumfihlo bezempilo. Uhlelo lwe-<strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+) lwakhiwe ngesakhiwo esiqinile se-<strong>Zero-Cloud, Local-First</strong> ngokuhambisana nomthetho waseNingizimu Afrika i-<strong>POPIA</strong>, i-<strong>GDPR</strong>, i-<strong>CCPA</strong> kanye nemigomo ye-<strong>Google Play</strong>.</p>'
+        b: '<p>I-<strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", ezinze e-Somerset West, eNingizimu Afrika) iyalihlonipha ilungelo lakho lobumfihlo bezempilo. Uhlelo lwe-<strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+) lwakhiwe ngesakhiwo esiqinile se-<strong>Zero-Cloud, Local-First</strong> ngokuhambisana nomthetho waseNingizimu Afrika i-<strong>POPIA</strong>, i-<strong>GDPR</strong>, i-<strong>CCPA</strong> kanye nemigomo ye-<strong>Google Play</strong>.</p>'
       },
       {
         h: 'Ukugcinwa Kwemininingwane Yezempilo Kudivayisi Yakho Kuphela (Zero-Cloud)',
@@ -173,7 +173,7 @@ window.SHELFMED_PRIVACY_I18N = {
   sw: {
     title: 'Sera ya Faragha ya <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Mdhibiti wa Data: REEDERDEVELOPMENTS (PTY) LTD • Programu: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code> • POPIA / GDPR / CCPA / Google Play',
-    effective: 'Tarehe ya Kuanza Kutumika: 12 Novemba 2026 (v1.1.4)',
+    effective: 'Tarehe ya Kuanza Kutumika: 12 Novemba 2026 (v2.0.0)',
     backBtn: 'Rudi kwenye ShelfMed',
     guideLink: 'Mwongozo wa Matatizo 10',
     tosLink: 'Masharti ya Huduma',
@@ -182,7 +182,7 @@ window.SHELFMED_PRIVACY_I18N = {
     sections: [
       {
         h: 'Utangulizi na Utambulisho wa Mdhibiti wa Data',
-        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Afrika Kusini) inaheshimu haki yako ya faragha ya kiafya. Programu ya <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+) imeundwa kwa mfumo wa <strong>Bila Wingu (Zero-Cloud, Local-First)</strong> unaozingatia sheria za <strong>POPIA</strong>, <strong>GDPR</strong>, <strong>CCPA</strong>, <strong>COPPA</strong> na sera za <strong>Google Play</strong>.</p>'
+        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Afrika Kusini) inaheshimu haki yako ya faragha ya kiafya. Programu ya <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+) imeundwa kwa mfumo wa <strong>Bila Wingu (Zero-Cloud, Local-First)</strong> unaozingatia sheria za <strong>POPIA</strong>, <strong>GDPR</strong>, <strong>CCPA</strong>, <strong>COPPA</strong> na sera za <strong>Google Play</strong>.</p>'
       },
       {
         h: 'Uhifadhi wa Data Kwenye Kifaa Pekee (Sera ya Zero-Cloud)',
@@ -229,7 +229,7 @@ window.SHELFMED_PRIVACY_I18N = {
   es: {
     title: 'Política de Privacidad de <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Responsable del Tratamiento: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code> • Cumple con RGPD / POPIA / CCPA / Google Play',
-    effective: 'Fecha de Entrada en Vigor: 12 de noviembre de 2026 (v1.1.4)',
+    effective: 'Fecha de Entrada en Vigor: 12 de noviembre de 2026 (v2.0.0)',
     backBtn: 'Volver a ShelfMed',
     guideLink: 'Guía de 10 Problemas',
     tosLink: 'Términos de Servicio',
@@ -238,7 +238,7 @@ window.SHELFMED_PRIVACY_I18N = {
     sections: [
       {
         h: 'Introducción, Identidad del Responsable y Alcance Legal',
-        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", con domicilio en Somerset West, Sudáfrica) respeta su derecho fundamental a la privacidad médica. Hemos desarrollado <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+) con una estricta <strong>Arquitectura Cero-Nube y Local-First</strong>, en cumplimiento con el Reglamento General de Protección de Datos (<strong>RGPD / GDPR</strong>), la <strong>POPIA</strong>, la <strong>CCPA/CPRA</strong>, <strong>COPPA</strong> y las Políticas de Datos de Salud de <strong>Google Play</strong>.</p>'
+        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", con domicilio en Somerset West, Sudáfrica) respeta su derecho fundamental a la privacidad médica. Hemos desarrollado <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+) con una estricta <strong>Arquitectura Cero-Nube y Local-First</strong>, en cumplimiento con el Reglamento General de Protección de Datos (<strong>RGPD / GDPR</strong>), la <strong>POPIA</strong>, la <strong>CCPA/CPRA</strong>, <strong>COPPA</strong> y las Políticas de Datos de Salud de <strong>Google Play</strong>.</p>'
       },
       {
         h: 'Arquitectura Médica Cero-Nube y Almacenamiento 100% Local',
@@ -285,7 +285,7 @@ window.SHELFMED_PRIVACY_I18N = {
   fr: {
     title: 'Politique de Confidentialité de <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Responsable du Traitement : REEDERDEVELOPMENTS (PTY) LTD • App : <code class="text-cyan-300">com.reederdevelopments.shelfmed</code> • Conforme RGPD / POPIA / CCPA / Google Play',
-    effective: 'Date d\'Entrée en Vigueur : 12 novembre 2026 (v1.1.4)',
+    effective: 'Date d\'Entrée en Vigueur : 12 novembre 2026 (v2.0.0)',
     backBtn: 'Retour à ShelfMed',
     guideLink: 'Guide des 10 Problèmes',
     tosLink: 'Conditions d\'Utilisation',
@@ -294,7 +294,7 @@ window.SHELFMED_PRIVACY_I18N = {
     sections: [
       {
         h: 'Introduction, Identité du Responsable et Cadre Réglementaire',
-        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> (« ReederDevelopments », basé à Somerset West, Afrique du Sud) respecte votre droit fondamental à la confidentialité médicale. <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+) a été conçu selon une <strong>Architecture Zéro-Cloud et 100% Locale</strong>, conformément au <strong>RGPD</strong> européen, à la loi <strong>POPIA</strong>, au <strong>CCPA/CPRA</strong>, à la loi <strong>COPPA</strong> et aux règles de <strong>Google Play</strong> relatives aux données de santé.</p>'
+        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> (« ReederDevelopments », basé à Somerset West, Afrique du Sud) respecte votre droit fondamental à la confidentialité médicale. <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+) a été conçu selon une <strong>Architecture Zéro-Cloud et 100% Locale</strong>, conformément au <strong>RGPD</strong> européen, à la loi <strong>POPIA</strong>, au <strong>CCPA/CPRA</strong>, à la loi <strong>COPPA</strong> et aux règles de <strong>Google Play</strong> relatives aux données de santé.</p>'
       },
       {
         h: 'Architecture Médicale Zéro-Cloud et Stockage Local',
@@ -341,7 +341,7 @@ window.SHELFMED_PRIVACY_I18N = {
   de: {
     title: 'Datenschutzerklärung für <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Verantwortlicher: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code> • DSGVO / POPIA / CCPA / Google Play Konform',
-    effective: 'Gültig ab: 12. November 2026 (v1.1.4)',
+    effective: 'Gültig ab: 12. November 2026 (v2.0.0)',
     backBtn: 'Zurück zu ShelfMed',
     guideLink: '10-Probleme-Leitfaden',
     tosLink: 'Nutzungsbedingungen',
@@ -350,7 +350,7 @@ window.SHELFMED_PRIVACY_I18N = {
     sections: [
       {
         h: 'Einleitung, Verantwortlicher & Geltungsbereich',
-        b: '<p>Die <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> („ReederDevelopments", Sitz in Somerset West, Südafrika) schützt Ihre medizinische Privatsphäre. <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+) wurde mit einer strikten <strong>Zero-Cloud-, Local-First-Architektur</strong> entwickelt und erfüllt die Anforderungen der europäischen Datenschutz-Grundverordnung (<strong>DSGVO / GDPR</strong>), des südafrikanischen <strong>POPIA</strong>, des <strong>CCPA/CPRA</strong>, <strong>COPPA</strong> sowie der <strong>Google Play</strong>-Richtlinien für Gesundheits-Apps.</p>'
+        b: '<p>Die <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> („ReederDevelopments", Sitz in Somerset West, Südafrika) schützt Ihre medizinische Privatsphäre. <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+) wurde mit einer strikten <strong>Zero-Cloud-, Local-First-Architektur</strong> entwickelt und erfüllt die Anforderungen der europäischen Datenschutz-Grundverordnung (<strong>DSGVO / GDPR</strong>), des südafrikanischen <strong>POPIA</strong>, des <strong>CCPA/CPRA</strong>, <strong>COPPA</strong> sowie der <strong>Google Play</strong>-Richtlinien für Gesundheits-Apps.</p>'
       },
       {
         h: 'Zero-Cloud-Architektur & 100% Lokale Datenspeicherung',
@@ -397,7 +397,7 @@ window.SHELFMED_PRIVACY_I18N = {
   pt: {
     title: 'Política de Privacidade do <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Controlador de Dados: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code> • Compatível com LGPD / RGPD / POPIA / Google Play',
-    effective: 'Data de Vigência: 12 de novembro de 2026 (v1.1.4)',
+    effective: 'Data de Vigência: 12 de novembro de 2026 (v2.0.0)',
     backBtn: 'Voltar ao ShelfMed',
     guideLink: 'Guia dos 10 Problemas',
     tosLink: 'Termos de Serviço',
@@ -406,7 +406,7 @@ window.SHELFMED_PRIVACY_I18N = {
     sections: [
       {
         h: 'Introdução, Identidade do Controlador e Escopo Legal',
-        b: '<p>A <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", sediada em Somerset West, África do Sul) respeita o seu direito fundamental à privacidade médica. O <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+) foi desenvolvido com uma <strong>Arquitetura Zero-Nuvem e 100% Local</strong>, em total conformidade com a Lei Geral de Proteção de Dados do Brasil (<strong>LGPD</strong>), o <strong>RGPD / GDPR</strong> europeu, a <strong>POPIA</strong>, a <strong>CCPA</strong>, a <strong>COPPA</strong> e as Políticas de Saúde do <strong>Google Play</strong>.</p>'
+        b: '<p>A <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", sediada em Somerset West, África do Sul) respeita o seu direito fundamental à privacidade médica. O <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+) foi desenvolvido com uma <strong>Arquitetura Zero-Nuvem e 100% Local</strong>, em total conformidade com a Lei Geral de Proteção de Dados do Brasil (<strong>LGPD</strong>), o <strong>RGPD / GDPR</strong> europeu, a <strong>POPIA</strong>, a <strong>CCPA</strong>, a <strong>COPPA</strong> e as Políticas de Saúde do <strong>Google Play</strong>.</p>'
       },
       {
         h: 'Arquitetura Médica Zero-Nuvem e Armazenamento Local',
@@ -453,7 +453,7 @@ window.SHELFMED_PRIVACY_I18N = {
   nl: {
     title: 'Privacybeleid voor <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Verwerkingsverantwoordelijke: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code> • AVG (GDPR) / POPIA / CCPA Conform',
-    effective: 'Ingangsdatum: 12 november 2026 (v1.1.4)',
+    effective: 'Ingangsdatum: 12 november 2026 (v2.0.0)',
     backBtn: 'Terug naar ShelfMed',
     guideLink: '10 Problemen Gids',
     tosLink: 'Servicevoorwaarden',
@@ -462,7 +462,7 @@ window.SHELFMED_PRIVACY_I18N = {
     sections: [
       {
         h: 'Inleiding, Verwerkingsverantwoordelijke & Toepassingsgebied',
-        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", gevestigd te Somerset West, Zuid-Afrika) respecteert uw fundamentele recht op medische privacy. <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+) is gebouwd met een strikte <strong>Zero-Cloud, Local-First Architectuur</strong> in volledige overeenstemming met de Europese Algemene Verordening Gegevensbescherming (<strong>AVG / GDPR</strong>), <strong>POPIA</strong>, <strong>CCPA/CPRA</strong>, <strong>COPPA</strong> en het gezondheidsbeleid van <strong>Google Play</strong>.</p>'
+        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", gevestigd te Somerset West, Zuid-Afrika) respecteert uw fundamentele recht op medische privacy. <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+) is gebouwd met een strikte <strong>Zero-Cloud, Local-First Architectuur</strong> in volledige overeenstemming met de Europese Algemene Verordening Gegevensbescherming (<strong>AVG / GDPR</strong>), <strong>POPIA</strong>, <strong>CCPA/CPRA</strong>, <strong>COPPA</strong> en het gezondheidsbeleid van <strong>Google Play</strong>.</p>'
       },
       {
         h: 'Zero-Cloud Medische Architectuur & 100% Lokale Opslag',
@@ -512,7 +512,7 @@ window.SHELFMED_TOS_I18N = {
   en: {
     title: 'Terms of Service for <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Publisher &amp; Trader: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code>',
-    effective: 'Effective & Updated: November 12, 2026 (v1.1.4)',
+    effective: 'Effective & Updated: November 12, 2026 (v2.0.0)',
     backBtn: 'Back to ShelfMed',
     guideLink: '10 Problems Guide',
     privacyLink: 'Privacy Policy',
@@ -523,7 +523,7 @@ window.SHELFMED_TOS_I18N = {
     sections: [
       {
         h: 'Binding Agreement, Trader Identity & Application Scope',
-        b: '<p>These Terms of Service and End-User License Agreement ("Terms") constitute a legally binding contract between you ("User" or "you") and <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> trading as <strong>ReederDevelopments</strong> ("Developer", "Trader", "we", "us", or "our") governing your download, installation, access, and use of the <strong>ShelfMed: Medicine Tracker</strong> mobile application (Android package: <code>com.reederdevelopments.shelfmed</code>, v1.1.4 and all updates, collectively the "App").</p><p>By downloading, installing, or using ShelfMed, you confirm that you have read, understood, and agree to be bound by these Terms and our <a href="privacy.html" class="text-cyan-400 underline">Privacy Policy</a>. If you do not agree, do not install or use the App.</p>'
+        b: '<p>These Terms of Service and End-User License Agreement ("Terms") constitute a legally binding contract between you ("User" or "you") and <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> trading as <strong>ReederDevelopments</strong> ("Developer", "Trader", "we", "us", or "our") governing your download, installation, access, and use of the <strong>ShelfMed: Medicine Tracker</strong> mobile application (Android package: <code>com.reederdevelopments.shelfmed</code>, v2.0.0 and all updates, collectively the "App").</p><p>By downloading, installing, or using ShelfMed, you confirm that you have read, understood, and agree to be bound by these Terms and our <a href="privacy.html" class="text-cyan-400 underline">Privacy Policy</a>. If you do not agree, do not install or use the App.</p>'
       },
       {
         h: 'No Medical Advice & Mandatory Clinical Verification by User',
@@ -546,8 +546,8 @@ window.SHELFMED_TOS_I18N = {
         b: '<p>Scheduled medication and expiry notifications rely on your Android operating system\'s alarm manager, notification permissions, and OEM battery optimization settings (e.g., Doze mode or background app restrictions). ReederDevelopments does not warrant that notifications will always fire without delay or interruption, and you remain solely responsible for remembering and administering scheduled medications on time.</p>'
       },
       {
-        h: 'Advertisements (Google AdMob), Purchases & Google Play Terms',
-        b: '<p>Your download and use of ShelfMed is subject to the <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener" class="text-cyan-400 underline">Google Play Terms of Service</a>. Free versions of the App may display advertisements via Google AdMob. Any optional in-app purchases or subscriptions processed via Google Play Billing are governed by Google Play\'s refund and billing policies and applicable mandatory consumer protection statutes.</p>'
+        h: 'Advertisements (Google AdMob), Optional Supporter Pro Subscriptions & Google Play Terms',
+        b: '<p>Your download and use of ShelfMed is subject to the <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener" class="text-cyan-400 underline">Google Play Terms of Service</a>. Core medical tracking, OCR, expiry, and family sync features are 100% free and supported by Google AdMob banner ads. You may optionally subscribe to <strong>ShelfMed Supporter Pro</strong> (<code>shelfmed_remove_ads_monthly</code>) via Google Play Billing to remove all banner advertisements and unlock Supporter Pro perks. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current billing period in <em>Google Play Store &rarr; Payments &amp; subscriptions &rarr; Subscriptions</em>. Voluntary once-off donations via PayPal are non-refundable tips and do not unlock subscription features.</p>'
       },
       {
         h: 'Intellectual Property Rights & Public Reference Attributions',
@@ -570,7 +570,7 @@ window.SHELFMED_TOS_I18N = {
   af: {
     title: 'Diensvoorwaardes vir <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Uitgewer &amp; Handelaar: REEDERDEVELOPMENTS (EDMS) BPK • Toepassing: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code>',
-    effective: 'Effektiewe Datum: 12 November 2026 (v1.1.4)',
+    effective: 'Effektiewe Datum: 12 November 2026 (v2.0.0)',
     backBtn: 'Terug na ShelfMed',
     guideLink: '10 Probleme Gids',
     privacyLink: 'Privaatheidsbeleid',
@@ -581,7 +581,7 @@ window.SHELFMED_TOS_I18N = {
     sections: [
       {
         h: 'Bindende Ooreenkoms, Handelaar-identiteit & Omvang',
-        b: '<p>Hierdie Diensvoorwaardes ("Voorwaardes") vorm \'n wetlik bindende ooreenkoms tussen jou en <strong>REEDERDEVELOPMENTS (EDMS) BPK</strong> wat handeldryf as <strong>ReederDevelopments</strong> vir die aflaai en gebruik van <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+).</p>'
+        b: '<p>Hierdie Diensvoorwaardes ("Voorwaardes") vorm \'n wetlik bindende ooreenkoms tussen jou en <strong>REEDERDEVELOPMENTS (EDMS) BPK</strong> wat handeldryf as <strong>ReederDevelopments</strong> vir die aflaai en gebruik van <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+).</p>'
       },
       {
         h: 'Geen Mediese Advies & Verpligte Fisiese Etiketverifikasie',
@@ -628,7 +628,7 @@ window.SHELFMED_TOS_I18N = {
   zu: {
     title: 'Imigomo Yesevisi ye-<span class="text-gradient">ShelfMed</span>',
     subtitle: 'Umshicileli: REEDERDEVELOPMENTS (PTY) LTD • Uhlelo: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code>',
-    effective: 'Usuku Lokusebenza: 12 Novemba 2026 (v1.1.4)',
+    effective: 'Usuku Lokusebenza: 12 Novemba 2026 (v2.0.0)',
     backBtn: 'Buyela ku-ShelfMed',
     guideLink: 'Umhlahlandlela Wezinkinga eziyi-10',
     privacyLink: 'Inqubomgomo Yobumfihlo',
@@ -639,7 +639,7 @@ window.SHELFMED_TOS_I18N = {
     sections: [
       {
         h: 'Isivumelwano Esibophayo Ngokomthetho',
-        b: '<p>Le Migomo Yesevisi iyisivumelwano esibophayo phakathi kwakho ne-<strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments") sokusebenzisa uhlelo lwe-<strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+).</p>'
+        b: '<p>Le Migomo Yesevisi iyisivumelwano esibophayo phakathi kwakho ne-<strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments") sokusebenzisa uhlelo lwe-<strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+).</p>'
       },
       {
         h: 'Akukho Seluleko Sezokwelapha & Isibopho Sokuqinisekisa Amalebula',
@@ -686,7 +686,7 @@ window.SHELFMED_TOS_I18N = {
   sw: {
     title: 'Masharti ya Huduma ya <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Mchapishaji: REEDERDEVELOPMENTS (PTY) LTD • Programu: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code>',
-    effective: 'Tarehe ya Kuanza Kutumika: 12 Novemba 2026 (v1.1.4)',
+    effective: 'Tarehe ya Kuanza Kutumika: 12 Novemba 2026 (v2.0.0)',
     backBtn: 'Rudi kwenye ShelfMed',
     guideLink: 'Mwongozo wa Matatizo 10',
     privacyLink: 'Sera ya Faragha',
@@ -697,7 +697,7 @@ window.SHELFMED_TOS_I18N = {
     sections: [
       {
         h: 'Mkataba wa Kisheria na Upeo wa Programu',
-        b: '<p>Masharti haya ya Huduma ni mkataba wa kisheria kati yako na <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments") kuhusu matumizi ya programu ya <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+).</p>'
+        b: '<p>Masharti haya ya Huduma ni mkataba wa kisheria kati yako na <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments") kuhusu matumizi ya programu ya <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+).</p>'
       },
       {
         h: 'Hakuna Ushauri wa Kitabibu & Wajibu wa Kuhakiki Lebo Halisi',
@@ -744,7 +744,7 @@ window.SHELFMED_TOS_I18N = {
   es: {
     title: 'Términos de Servicio de <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Editor y Comerciante: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code>',
-    effective: 'Fecha de Vigencia: 12 de noviembre de 2026 (v1.1.4)',
+    effective: 'Fecha de Vigencia: 12 de noviembre de 2026 (v2.0.0)',
     backBtn: 'Volver a ShelfMed',
     guideLink: 'Guía de 10 Problemas',
     privacyLink: 'Política de Privacidad',
@@ -755,7 +755,7 @@ window.SHELFMED_TOS_I18N = {
     sections: [
       {
         h: 'Acuerdo Vinculante, Identidad del Comerciante y Alcance',
-        b: '<p>Estos Términos de Servicio y Contrato de Licencia de Usuario Final ("Términos") constituyen un acuerdo legalmente vinculante entre usted y <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments") que regula la descarga y el uso de <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+).</p>'
+        b: '<p>Estos Términos de Servicio y Contrato de Licencia de Usuario Final ("Términos") constituyen un acuerdo legalmente vinculante entre usted y <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments") que regula la descarga y el uso de <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+).</p>'
       },
       {
         h: 'Ausencia de Consejo Médico y Verificación Física Obligatoria',
@@ -802,7 +802,7 @@ window.SHELFMED_TOS_I18N = {
   fr: {
     title: 'Conditions d\'Utilisation de <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Éditeur &amp; Professionnel : REEDERDEVELOPMENTS (PTY) LTD • App : <code class="text-cyan-300">com.reederdevelopments.shelfmed</code>',
-    effective: 'Date d\'Entrée en Vigueur : 12 novembre 2026 (v1.1.4)',
+    effective: 'Date d\'Entrée en Vigueur : 12 novembre 2026 (v2.0.0)',
     backBtn: 'Retour à ShelfMed',
     guideLink: 'Guide des 10 Problèmes',
     privacyLink: 'Politique de Confidentialité',
@@ -813,7 +813,7 @@ window.SHELFMED_TOS_I18N = {
     sections: [
       {
         h: 'Acceptation des Conditions et Champ d\'Application',
-        b: '<p>Les présentes Conditions d\'Utilisation et Contrat de Licence Utilisateur Final (« Conditions ») forment un contrat juridiquement contraignant entre vous et <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> (« ReederDevelopments ») régissant l\'utilisation de <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+).</p>'
+        b: '<p>Les présentes Conditions d\'Utilisation et Contrat de Licence Utilisateur Final (« Conditions ») forment un contrat juridiquement contraignant entre vous et <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> (« ReederDevelopments ») régissant l\'utilisation de <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+).</p>'
       },
       {
         h: 'Absence d\'Avis Médical et Vérification Physique Obligatoire',
@@ -860,7 +860,7 @@ window.SHELFMED_TOS_I18N = {
   de: {
     title: 'Nutzungsbedingungen für <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Herausgeber &amp; Händler: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code>',
-    effective: 'Gültig ab: 12. November 2026 (v1.1.4)',
+    effective: 'Gültig ab: 12. November 2026 (v2.0.0)',
     backBtn: 'Zurück zu ShelfMed',
     guideLink: '10-Probleme-Leitfaden',
     privacyLink: 'Datenschutzerklärung',
@@ -871,7 +871,7 @@ window.SHELFMED_TOS_I18N = {
     sections: [
       {
         h: 'Vertragsgegenstand, Anbieteridentität & Geltungsbereich',
-        b: '<p>Diese Nutzungsbedingungen und der Endbenutzer-Lizenzvertrag („Bedingungen") bilden einen rechtsverbindlichen Vertrag zwischen Ihnen und der <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> („ReederDevelopments") über die Nutzung der App <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+).</p>'
+        b: '<p>Diese Nutzungsbedingungen und der Endbenutzer-Lizenzvertrag („Bedingungen") bilden einen rechtsverbindlichen Vertrag zwischen Ihnen und der <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> („ReederDevelopments") über die Nutzung der App <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+).</p>'
       },
       {
         h: 'Keine Medizinische Beratung & Pflicht zur Physischen Kontrolle',
@@ -918,7 +918,7 @@ window.SHELFMED_TOS_I18N = {
   pt: {
     title: 'Termos de Serviço do <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Publicador e Comerciante: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code>',
-    effective: 'Data de Vigência: 12 de novembro de 2026 (v1.1.4)',
+    effective: 'Data de Vigência: 12 de novembro de 2026 (v2.0.0)',
     backBtn: 'Voltar ao ShelfMed',
     guideLink: 'Guia dos 10 Problemas',
     privacyLink: 'Política de Privacidade',
@@ -929,7 +929,7 @@ window.SHELFMED_TOS_I18N = {
     sections: [
       {
         h: 'Contrato Vinculativo, Identidade do Comerciante e Escopo',
-        b: '<p>Estes Termos de Serviço e Contrato de Licença de Usuário Final ("Termos") constituem um contrato legalmente vinculativo entre você e a <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments") referente ao uso do aplicativo <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+).</p>'
+        b: '<p>Estes Termos de Serviço e Contrato de Licença de Usuário Final ("Termos") constituem um contrato legalmente vinculativo entre você e a <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments") referente ao uso do aplicativo <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+).</p>'
       },
       {
         h: 'Ausência de Aconselhamento Médico e Verificação Física Obrigatória',
@@ -976,7 +976,7 @@ window.SHELFMED_TOS_I18N = {
   nl: {
     title: 'Servicevoorwaarden voor <span class="text-gradient">ShelfMed</span>',
     subtitle: 'Uitgever &amp; Handelaar: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.shelfmed</code>',
-    effective: 'Ingangsdatum: 12 november 2026 (v1.1.4)',
+    effective: 'Ingangsdatum: 12 november 2026 (v2.0.0)',
     backBtn: 'Terug naar ShelfMed',
     guideLink: '10 Problemen Gids',
     privacyLink: 'Privacybeleid',
@@ -987,7 +987,7 @@ window.SHELFMED_TOS_I18N = {
     sections: [
       {
         h: 'Bindende Overeenkomst, Identiteit van de Handelaar & Toepassingsgebied',
-        b: '<p>Deze Servicevoorwaarden en Licentieovereenkomst voor Eindgebruikers ("Voorwaarden") vormen een juridisch bindende overeenkomst tussen u en <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments") voor het gebruik van <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v1.1.4+).</p>'
+        b: '<p>Deze Servicevoorwaarden en Licentieovereenkomst voor Eindgebruikers ("Voorwaarden") vormen een juridisch bindende overeenkomst tussen u en <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments") voor het gebruik van <strong>ShelfMed: Medicine Tracker</strong> (<code>com.reederdevelopments.shelfmed</code>, v2.0.0+).</p>'
       },
       {
         h: 'Geen Medisch Advies & Verplichte Fysieke Controle door Gebruiker',

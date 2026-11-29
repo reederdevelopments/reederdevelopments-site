@@ -1,11 +1,11 @@
 // Official Slip Tracker ZA Multilingual Legal Translations (9 Languages: EN, AF, ZU, SW, ES, FR, DE, PT, NL)
-// Covers POPIA (South Africa), EU/UK GDPR, CCPA/CPRA, Financial/Tax Disclaimers, On-Device ML Kit OCR, and Google Play Policies (v1.0.1)
+// Covers POPIA (South Africa), EU/UK GDPR, CCPA/CPRA, Financial/Tax Disclaimers, On-Device ML Kit OCR, and Google Play Policies (v2.0.0)
 
 window.SLIPTRACKER_PRIVACY_I18N = {
   en: {
     title: 'Privacy Policy for <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Controller: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code> • POPIA / GDPR / CCPA / Google Play Compliant',
-    effective: 'Effective & Updated: November 12, 2026 (v1.0.1)',
+    effective: 'Effective & Updated: November 12, 2026 (v2.0.0)',
     backBtn: 'Back to Slip Tracker ZA',
     guideLink: '10 Grocery Problems Guide',
     tosLink: 'Terms of Service',
@@ -14,7 +14,7 @@ window.SLIPTRACKER_PRIVACY_I18N = {
     sections: [
       {
         h: 'Introduction, Data Controller Identity & Regulatory Scope',
-        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> trading as <strong>ReederDevelopments</strong> ("we", "us", "our", or "Responsible Party / Data Controller"), domiciled in Somerset West, Western Cape, Republic of South Africa, respects your right to financial and consumer privacy. We engineered <strong>Slip Tracker ZA</strong> (Android package: <code>com.reederdevelopments.sliptrackerza</code>, version 1.0.1 and subsequent releases) using a strict <strong>Zero-Cloud, Zero-Bank-Login, Local-First Privacy Architecture</strong>.</p><p>This Privacy Policy complies with the South African Protection of Personal Information Act, 2013 (<strong>POPIA</strong>), the EU/UK General Data Protection Regulation (<strong>GDPR</strong>), the California Consumer Privacy Act (<strong>CCPA / CPRA</strong>), Brazil\'s <strong>LGPD</strong>, and the <strong>Google Play Developer Program Policies</strong>.</p>'
+        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> trading as <strong>ReederDevelopments</strong> ("we", "us", "our", or "Responsible Party / Data Controller"), domiciled in Somerset West, Western Cape, Republic of South Africa, respects your right to financial and consumer privacy. We engineered <strong>Slip Tracker ZA</strong> (Android package: <code>com.reederdevelopments.sliptrackerza</code>, version 2.0.0 and subsequent releases) using a strict <strong>Zero-Cloud, Zero-Bank-Login, Local-First Privacy Architecture</strong>.</p><p>This Privacy Policy complies with the South African Protection of Personal Information Act, 2013 (<strong>POPIA</strong>), the EU/UK General Data Protection Regulation (<strong>GDPR</strong>), the California Consumer Privacy Act (<strong>CCPA / CPRA</strong>), Brazil\'s <strong>LGPD</strong>, and the <strong>Google Play Developer Program Policies</strong>.</p>'
       },
       {
         h: 'Zero-Cloud Financial Architecture & Zero Bank Account Linking',
@@ -25,12 +25,12 @@ window.SLIPTRACKER_PRIVACY_I18N = {
         b: '<p>Slip Tracker ZA uses your device camera or photo gallery to scan physical shopping till slips and receipts.</p><ul class="list-disc list-inside space-y-1.5 text-slate-300"><li><strong>100% On-Device OCR Processing:</strong> Optical Character Recognition (OCR) is performed locally in your device\'s RAM using on-device <strong>Google ML Kit Text Recognition</strong> and our interactive image cropper.</li><li><strong>No Cloud Image Uploads:</strong> Photos of your till slips are never uploaded to ReederDevelopments or external AI cloud servers.</li></ul>'
       },
       {
-        h: 'Encrypted Local Backups & Exports (AES-256)',
-        b: '<p>When you create a backup or export your spending history, backup files are generated locally on your device and protected using <strong>AES-256 encryption</strong>. You control where exported files are saved or shared via the standard Android system share sheet.</p>'
+        h: 'Encrypted Local Backups, Auto Rolling Snapshots & Exports (AES-256)',
+        b: '<p>When you create a manual backup (protected using <strong>AES-256 encryption</strong>), trigger an automatic rolling local <code>.sliptracker</code> snapshot on slip save, or export a SARS/Expense CSV or HTML/PDF claim report, all files are generated strictly locally on your device. You control where exported files are saved or shared via the standard Android system share sheet.</p>'
       },
       {
-        h: 'Third-Party Services & Advertising (Google AdMob / UMP Consent)',
-        b: '<p>To support free distribution on Google Play, Slip Tracker ZA integrates strictly limited Google SDKs:</p><ul class="list-disc list-inside space-y-1.5 text-slate-300"><li><strong>Google AdMob &amp; User Messaging Platform (UMP / IAB TCF v2.2):</strong> Serves advertisements within the App. Subject to your regional consent preferences, AdMob may collect your Android Advertising ID (AAID), coarse IP-based location, and ad diagnostic metrics to serve ads and prevent fraud. Your local receipt and budget database is <strong>never</strong> shared with AdMob. Review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-cyan-400 underline">Google\'s Privacy &amp; Terms</a>.</li><li><strong>Google ML Kit (On-Device):</strong> Processes receipt text recognition locally on your phone.</li></ul>'
+        h: 'Third-Party Services, Advertising (Google AdMob) & Optional Ad-Free Pro',
+        b: '<p>To support free distribution on Google Play, Slip Tracker ZA integrates strictly limited SDKs:</p><ul class="list-disc list-inside space-y-1.5 text-slate-300"><li><strong>Google AdMob &amp; User Messaging Platform (UMP / IAB TCF v2.2):</strong> Serves banner advertisements within the free version of the App. Subject to your regional consent preferences, AdMob may collect your Android Advertising ID (AAID), coarse IP-based location, and ad diagnostic metrics to serve ads and prevent fraud. Your local receipt and budget database is <strong>never</strong> shared with AdMob. Review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-cyan-400 underline">Google\'s Privacy &amp; Terms</a>.</li><li><strong>Google Play In-App Billing &amp; Voluntary PayPal Support:</strong> Optional subscriptions to <strong>Slip Tracker ZA Ad-Free Pro</strong> (<code>remove_ads_monthly</code>) are processed securely by Google Play Billing; we never receive or store your payment card details. Optional voluntary coffee donations via <code>paypal.me/reederdevelopments</code> are processed directly by PayPal.</li><li><strong>Google ML Kit (On-Device):</strong> Processes receipt text recognition locally on your phone.</li></ul>'
       },
       {
         h: 'Android Device Permissions & Legal Basis for Processing',
@@ -49,7 +49,7 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   af: {
     title: 'Privaatheidsbeleid vir <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Verantwoordelike Party: REEDERDEVELOPMENTS (EDMS) BPK • Pakket: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code> • POPIA / GDPR Voldoenend',
-    effective: 'Effektiewe Datum: 12 November 2026 (v1.0.1)',
+    effective: 'Effektiewe Datum: 12 November 2026 (v2.0.0)',
     backBtn: 'Terug na Slip Tracker ZA',
     guideLink: '10 Inkopie-probleme Gids',
     tosLink: 'Diensvoorwaardes',
@@ -58,7 +58,7 @@ window.SLIPTRACKER_PRIVACY_I18N = {
     sections: [
       {
         h: 'Inleiding, Identiteit van Verantwoordelike Party & Omvang',
-        b: '<p><strong>REEDERDEVELOPMENTS (EDMS) BPK</strong> ("ReederDevelopments", Somerset-Wes, Suid-Afrika) respekteer jou finansiële privaatheid. <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+) is gebou met \'n streng <strong>Geen-Wolk, Geen-Bank-Aanmelding, Plaaslik-Eerste Privaatheidsargitektuur</strong> ter volle nakoming van <strong>POPIA</strong>, <strong>GDPR</strong>, <strong>CCPA</strong> en <strong>Google Play</strong> se beleide.</p>'
+        b: '<p><strong>REEDERDEVELOPMENTS (EDMS) BPK</strong> ("ReederDevelopments", Somerset-Wes, Suid-Afrika) respekteer jou finansiële privaatheid. <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+) is gebou met \'n streng <strong>Geen-Wolk, Geen-Bank-Aanmelding, Plaaslik-Eerste Privaatheidsargitektuur</strong> ter volle nakoming van <strong>POPIA</strong>, <strong>GDPR</strong>, <strong>CCPA</strong> en <strong>Google Play</strong> se beleide.</p>'
       },
       {
         h: 'Geen-Wolk Finansiële Argitektuur & Geen Bankrekening-koppeling',
@@ -93,14 +93,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   zu: {
     title: 'Inqubomgomo Yobumfihlo ye-<span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Umlawuli Wedatha: REEDERDEVELOPMENTS (PTY) LTD • Uhlelo: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code> • POPIA / GDPR / Google Play',
-    effective: 'Usuku Lokusebenza: 12 Novemba 2026 (v1.0.1)',
+    effective: 'Usuku Lokusebenza: 12 Novemba 2026 (v2.0.0)',
     backBtn: 'Buyela ku-Slip Tracker ZA',
     guideLink: 'Umhlahlandlela Wezinkinga eziyi-10',
     tosLink: 'Imigomo Yesevisi',
     contactHeading: 'Imininingwane Yesikhungo Sokuvikelwa Kwemininingwane (POPIA)',
     contactDesc: 'Uma unemibuzo mayelana nobumfihlo ngaphansi kwe-POPIA / GDPR, xhumana nathi:',
     sections: [
-      { h: 'Isingeniso kanye Nokuhambisana ne-POPIA', b: '<p>I-<strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", South Africa) iyalihlonipha ilungelo lakho lobumfihlo bezimali. I-<strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+) yakhiwe ngaphandle kwamaseva amafu (Zero-Cloud, Local-First) ngokuhambisana ne-<strong>POPIA</strong>, i-<strong>GDPR</strong> nemigomo ye-<strong>Google Play</strong>.</p>' },
+      { h: 'Isingeniso kanye Nokuhambisana ne-POPIA', b: '<p>I-<strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", South Africa) iyalihlonipha ilungelo lakho lobumfihlo bezimali. I-<strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+) yakhiwe ngaphandle kwamaseva amafu (Zero-Cloud, Local-First) ngokuhambisana ne-<strong>POPIA</strong>, i-<strong>GDPR</strong> nemigomo ye-<strong>Google Play</strong>.</p>' },
       { h: 'Akukho Ukuxhunywa Kwe-Akhawunti Yasebhange & Kugcinwa Kudivayisi Kuphela', b: '<p>I-Slip Tracker ZA ayiceli imininingwane yakho yasebhange (FNB, Capitec, Standard Bank, Absa, Nedbank). Wonke amasiliphu, amanani ezitolo (Checkers, Pick n Pay, Woolworths, Spar, Clicks) kanye nesabelomali sakho samaRandi (ZAR) kugcinwa ocingweni lwakho kuphela kusizindalwazi se-SQLite.</p>' },
       { h: 'Ukuskena kwe-AI OCR Kudivayisi (Google ML Kit)', b: '<p>Ukuskena amasiliphu kwenziwa ngaphakathi ocingweni lwakho kusetshenziswa i-<strong>Google ML Kit</strong> ngaphandle kwe-inthanethi. Izithombe zamasiliphu azithunyelwa kumaseva angaphandle.</p>' },
       { h: 'I-Backup Ebethelwe (AES-256)', b: '<p>Ama-backup agcinwa ocingweni lwakho avikelwe ngokubethela kwe-<strong>AES-256</strong>.</p>' },
@@ -113,14 +113,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   sw: {
     title: 'Sera ya Faragha ya <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Mdhibiti wa Data: REEDERDEVELOPMENTS (PTY) LTD • Programu: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code> • POPIA / GDPR / Google Play',
-    effective: 'Tarehe ya Kuanza Kutumika: 12 Novemba 2026 (v1.0.1)',
+    effective: 'Tarehe ya Kuanza Kutumika: 12 Novemba 2026 (v2.0.0)',
     backBtn: 'Rudi kwenye Slip Tracker ZA',
     guideLink: 'Mwongozo wa Matatizo 10',
     tosLink: 'Masharti ya Huduma',
     contactHeading: 'Mawasiliano ya Afisa Ulinzi wa Data',
     contactDesc: 'Kwa maswali yoyote ya faragha chini ya POPIA / GDPR, wasiliana nasi:',
     sections: [
-      { h: 'Utangulizi na Uzingatiaji wa Sheria (POPIA & GDPR)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Afrika Kusini) inaheshimu faragha yako ya kifedha. <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+) inafanya kazi bila seva za wingu (Zero-Cloud, Local-First).</p>' },
+      { h: 'Utangulizi na Uzingatiaji wa Sheria (POPIA & GDPR)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Afrika Kusini) inaheshimu faragha yako ya kifedha. <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+) inafanya kazi bila seva za wingu (Zero-Cloud, Local-First).</p>' },
       { h: 'Hakuna Kuunganisha Akaunti ya Benki & Hifadhi ya Kifaa Pekee', b: '<p>Slip Tracker ZA haiombi nywila zako za benki. Risiti zote zilizochanganuliwa, bei za bidhaa na bajeti za kila mwezi (ZAR) huhifadhiwa kwenye simu yako pekee katika hifadhidata ya SQLite.</p>' },
       { h: 'Uchanganuzi wa Risiti wa AI OCR Kwenye Kifaa (Google ML Kit)', b: '<p>Usomaji wa maandishi ya risiti hufanyika nje ya mtandao kwenye simu yako kupitia <strong>Google ML Kit</strong> bila kupakia picha kwenye seva yoyote.</p>' },
       { h: 'Nakala Rudufu Zilizosimbwa kwa AES-256', b: '<p>Faili za nakala rudufu hulindwa kwenye kifaa chako kwa usimbaji fiche wa <strong>AES-256</strong>.</p>' },
@@ -133,14 +133,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   es: {
     title: 'Política de Privacidad de <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Responsable: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code> • Cumple con RGPD / POPIA / CCPA',
-    effective: 'Fecha de Vigencia: 12 de noviembre de 2026 (v1.0.1)',
+    effective: 'Fecha de Vigencia: 12 de noviembre de 2026 (v2.0.0)',
     backBtn: 'Volver a Slip Tracker ZA',
     guideLink: 'Guía de 10 Problemas',
     tosLink: 'Términos de Servicio',
     contactHeading: 'Contacto del Delegado de Protección de Datos (DPO)',
     contactDesc: 'Para consultas de privacidad bajo el RGPD, POPIA o CCPA:',
     sections: [
-      { h: 'Introducción y Alcance Legal (RGPD & POPIA)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Sudáfrica) respeta su privacidad financiera. <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+) utiliza una arquitectura <strong>Cero-Nube y 100% Local</strong>.</p>' },
+      { h: 'Introducción y Alcance Legal (RGPD & POPIA)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Sudáfrica) respeta su privacidad financiera. <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+) utiliza una arquitectura <strong>Cero-Nube y 100% Local</strong>.</p>' },
       { h: 'Sin Conexión Bancaria y Almacenamiento Local SQLite', b: '<p>Slip Tracker ZA jamás solicita credenciales bancarias. Todos los recibos escaneados, precios comparados, IVA (15% VAT) y presupuestos mensuales en Rands (ZAR) se guardan exclusivamente en su dispositivo Android.</p>' },
       { h: 'Escaneo IA OCR en el Dispositivo (Google ML Kit)', b: '<p>El reconocimiento óptico de caracteres (OCR) se ejecuta localmente en su teléfono mediante <strong>Google ML Kit</strong> sin subir imágenes a servidores externos.</p>' },
       { h: 'Copias de Seguridad Cifradas con AES-256', b: '<p>Las copias de seguridad locales están protegidas con cifrado <strong>AES-256</strong>.</p>' },
@@ -153,14 +153,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   fr: {
     title: 'Politique de Confidentialité de <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Responsable : REEDERDEVELOPMENTS (PTY) LTD • App : <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code> • Conforme RGPD / POPIA / CCPA',
-    effective: 'Date d\'Entrée en Vigueur : 12 novembre 2026 (v1.0.1)',
+    effective: 'Date d\'Entrée en Vigueur : 12 novembre 2026 (v2.0.0)',
     backBtn: 'Retour à Slip Tracker ZA',
     guideLink: 'Guide des 10 Problèmes',
     tosLink: 'Conditions d\'Utilisation',
     contactHeading: 'Contact du Délégué à la Protection des Données (DPO)',
     contactDesc: 'Pour toute question relative au RGPD, à la POPIA ou au CCPA :',
     sections: [
-      { h: 'Introduction et Conformité Réglementaire (RGPD & POPIA)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> (« ReederDevelopments », Afrique du Sud) respecte votre confidentialité financière. <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+) repose sur une architecture <strong>Zéro-Cloud et 100% Locale</strong>.</p>' },
+      { h: 'Introduction et Conformité Réglementaire (RGPD & POPIA)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> (« ReederDevelopments », Afrique du Sud) respecte votre confidentialité financière. <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+) repose sur une architecture <strong>Zéro-Cloud et 100% Locale</strong>.</p>' },
       { h: 'Aucune Connexion Bancaire et Stockage Local SQLite', b: '<p>Slip Tracker ZA ne demande jamais vos identifiants bancaires. Tous les tickets de caisse scannés, comparaisons de prix et budgets mensuels (ZAR) restent stockés localement sur votre téléphone Android.</p>' },
       { h: 'Scan IA OCR sur l\'Appareil (Google ML Kit)', b: '<p>La reconnaissance de texte (OCR) s\'effectue hors ligne sur votre appareil via <strong>Google ML Kit</strong> sans aucun envoi d\'images vers le cloud.</p>' },
       { h: 'Sauvegardes Locales Chiffrées (AES-256)', b: '<p>Les sauvegardes locales sont chiffrées en <strong>AES-256</strong>.</p>' },
@@ -173,14 +173,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   de: {
     title: 'Datenschutzerklärung für <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Verantwortlicher: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code> • DSGVO / POPIA / CCPA Konform',
-    effective: 'Gültig ab: 12. November 2026 (v1.0.1)',
+    effective: 'Gültig ab: 12. November 2026 (v2.0.0)',
     backBtn: 'Zurück zu Slip Tracker ZA',
     guideLink: '10-Probleme-Leitfaden',
     tosLink: 'Nutzungsbedingungen',
     contactHeading: 'Datenschutzbeauftragter & Rechtlicher Kontakt (DSGVO)',
     contactDesc: 'Für Datenschutzanfragen gemäß DSGVO, POPIA oder CCPA:',
     sections: [
-      { h: 'Einleitung & Geltungsbereich (DSGVO & POPIA)', b: '<p>Die <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> („ReederDevelopments", Südafrika) schützt Ihre finanzielle Privatsphäre. <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+) nutzt eine strikte <strong>Zero-Cloud-, Local-First-Architektur</strong>.</p>' },
+      { h: 'Einleitung & Geltungsbereich (DSGVO & POPIA)', b: '<p>Die <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> („ReederDevelopments", Südafrika) schützt Ihre finanzielle Privatsphäre. <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+) nutzt eine strikte <strong>Zero-Cloud-, Local-First-Architektur</strong>.</p>' },
       { h: 'Keine Bankkonto-Verknüpfung & 100% Lokale Speicherung', b: '<p>Slip Tracker ZA fragt niemals nach Bankzugangsdaten. Alle gescannten Kassenbons, Artikelpreise, 15% MwSt. und Monatsbudgets (ZAR) werden ausschließlich lokal in einer SQLite-Datenbank auf Ihrem Android-Gerät gespeichert.</p>' },
       { h: 'Lokale KI-OCR-Texterkennung (Google ML Kit)', b: '<p>Das Scannen der Kassenbons erfolgt vollständig offline im Arbeitsspeicher Ihres Smartphones über <strong>Google ML Kit</strong> ohne Cloud-Upload.</p>' },
       { h: 'AES-256-Verschlüsselte Lokale Backups', b: '<p>Lokale Sicherungsdateien werden mit <strong>AES-256</strong> verschlüsselt.</p>' },
@@ -193,14 +193,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   pt: {
     title: 'Política de Privacidade do <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Controlador: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code> • Compatível com LGPD / RGPD / POPIA',
-    effective: 'Data de Vigência: 12 de novembro de 2026 (v1.0.1)',
+    effective: 'Data de Vigência: 12 de novembro de 2026 (v2.0.0)',
     backBtn: 'Voltar ao Slip Tracker ZA',
     guideLink: 'Guia dos 10 Problemas',
     tosLink: 'Termos de Serviço',
     contactHeading: 'Contato do Encarregado de Proteção de Dados (DPO / LGPD)',
     contactDesc: 'Para dúvidas de privacidade sob a LGPD, RGPD ou POPIA:',
     sections: [
-      { h: 'Introdução e Conformidade Legal (LGPD, RGPD & POPIA)', b: '<p>A <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", África do Sul) respeita sua privacidade financeira. O <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+) opera com uma <strong>Arquitetura Zero-Nuvem e 100% Local</strong>.</p>' },
+      { h: 'Introdução e Conformidade Legal (LGPD, RGPD & POPIA)', b: '<p>A <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", África do Sul) respeita sua privacidade financeira. O <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+) opera com uma <strong>Arquitetura Zero-Nuvem e 100% Local</strong>.</p>' },
       { h: 'Sem Vinculação Bancária e Armazenamento Local SQLite', b: '<p>O Slip Tracker ZA nunca solicita senhas bancárias. Todos os cupons fiscais digitalizados, comparações de preços e orçamentos mensais (ZAR) ficam armazenados exclusivamente no seu dispositivo Android.</p>' },
       { h: 'Leitura IA OCR no Dispositivo (Google ML Kit)', b: '<p>O reconhecimento de texto (OCR) ocorre localmente no seu aparelho via <strong>Google ML Kit</strong> sem envio de fotos para servidores externos.</p>' },
       { h: 'Backups Locais Criptografados (AES-256)', b: '<p>Os backups locais são protegidos com criptografia <strong>AES-256</strong>.</p>' },
@@ -213,14 +213,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   nl: {
     title: 'Privacybeleid voor <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Verwerkingsverantwoordelijke: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code> • AVG (GDPR) / POPIA Conform',
-    effective: 'Ingangsdatum: 12 november 2026 (v1.0.1)',
+    effective: 'Ingangsdatum: 12 november 2026 (v2.0.0)',
     backBtn: 'Terug naar Slip Tracker ZA',
     guideLink: '10 Problemen Gids',
     tosLink: 'Servicevoorwaarden',
     contactHeading: 'Contact Functionaris voor Gegevensbescherming (AVG / GDPR)',
     contactDesc: 'Voor privacyvragen onder de AVG (GDPR), POPIA of CCPA:',
     sections: [
-      { h: 'Inleiding & Toepassingsgebied (AVG & POPIA)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Zuid-Afrika) respecteert uw financiële privacy. <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+) werkt met een strikte <strong>Zero-Cloud, Local-First Architectuur</strong>.</p>' },
+      { h: 'Inleiding & Toepassingsgebied (AVG & POPIA)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Zuid-Afrika) respecteert uw financiële privacy. <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+) werkt met een strikte <strong>Zero-Cloud, Local-First Architectuur</strong>.</p>' },
       { h: 'Geen Bankkoppeling & 100% Lokale SQLite-opslag', b: '<p>Slip Tracker ZA vraagt nooit om uw bankgegevens. Alle gescande kassabonnen, winkelprijzen, 15% btw en maandbudgetten (ZAR) worden uitsluitend lokaal op uw Android-toestel opgeslagen.</p>' },
       { h: 'Lokale AI OCR-tekstherkenning (Google ML Kit)', b: '<p>Het scannen van kassabonnen gebeurt volledig offline in het werkgeheugen van uw telefoon via <strong>Google ML Kit</strong> zonder clouduploads.</p>' },
       { h: 'AES-256 Versleutelde Lokale Back-ups', b: '<p>Lokale back-upbestanden worden beveiligd met <strong>AES-256 versleuteling</strong>.</p>' },
@@ -236,7 +236,7 @@ window.SLIPTRACKER_TOS_I18N = {
   en: {
     title: 'Terms of Service for <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Publisher &amp; Trader: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code>',
-    effective: 'Effective & Updated: November 12, 2026 (v1.0.1)',
+    effective: 'Effective & Updated: November 12, 2026 (v2.0.0)',
     backBtn: 'Back to Slip Tracker ZA',
     guideLink: '10 Grocery Problems Guide',
     privacyLink: 'Privacy Policy',
@@ -247,7 +247,7 @@ window.SLIPTRACKER_TOS_I18N = {
     sections: [
       {
         h: 'Binding Agreement, Trader Identity & Scope',
-        b: '<p>These Terms of Service and End-User License Agreement ("Terms") form a legally binding contract between you ("User") and <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> trading as <strong>ReederDevelopments</strong> ("Developer", "Trader", "we", or "us") governing your download and use of <strong>Slip Tracker ZA</strong> (Android package: <code>com.reederdevelopments.sliptrackerza</code>, v1.0.1 and updates).</p>'
+        b: '<p>These Terms of Service and End-User License Agreement ("Terms") form a legally binding contract between you ("User") and <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> trading as <strong>ReederDevelopments</strong> ("Developer", "Trader", "we", or "us") governing your download and use of <strong>Slip Tracker ZA</strong> (Android package: <code>com.reederdevelopments.sliptrackerza</code>, v2.0.0 and updates).</p>'
       },
       {
         h: 'Financial, Tax (SARS) & OCR Accuracy Disclaimer',
@@ -266,8 +266,8 @@ window.SLIPTRACKER_TOS_I18N = {
         b: '<p>Because Slip Tracker ZA operates without central cloud servers and stores all receipt and budget records locally on your device, ReederDevelopments cannot recover your data if your phone is lost, damaged, factory-reset, or if you uninstall the App without creating and exporting an AES-256 encrypted backup file.</p>'
       },
       {
-        h: 'Advertisements (Google AdMob) & Google Play Terms',
-        b: '<p>Your use of Slip Tracker ZA is also governed by the <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener" class="text-cyan-400 underline">Google Play Terms of Service</a>. Free versions of the App display advertisements served via Google AdMob.</p>'
+        h: 'Advertisements (Google AdMob), Optional Ad-Free Pro Subscriptions & Google Play Terms',
+        b: '<p>Your use of Slip Tracker ZA is also governed by the <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener" class="text-cyan-400 underline">Google Play Terms of Service</a>. Free versions of the App display advertisements served via Google AdMob. You may optionally subscribe to <strong>Ad-Free Pro</strong> (<code>remove_ads_monthly</code>) via Google Play Billing to remove banner ads, enable automatic rolling local <code>.sliptracker</code> backups on slip save, and unlock printable SARS/HR HTML/PDF claim packs. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current billing period in <em>Google Play Store &rarr; Payments &amp; subscriptions &rarr; Subscriptions</em>.</p>'
       },
       {
         h: 'Disclaimer of Warranties ("AS IS") & Limitation of Liability',
@@ -282,7 +282,7 @@ window.SLIPTRACKER_TOS_I18N = {
   af: {
     title: 'Diensvoorwaardes vir <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Uitgewer &amp; Handelaar: REEDERDEVELOPMENTS (EDMS) BPK • Pakket: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code>',
-    effective: 'Effektiewe Datum: 12 November 2026 (v1.0.1)',
+    effective: 'Effektiewe Datum: 12 November 2026 (v2.0.0)',
     backBtn: 'Terug na Slip Tracker ZA',
     guideLink: '10 Inkopie-probleme Gids',
     privacyLink: 'Privaatheidsbeleid',
@@ -291,7 +291,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Amptelike Ontwikkelaar & Google Play Handelaarbesonderhede',
     contactDesc: 'Slip Tracker ZA word ontwikkel en ondersteun deur REEDERDEVELOPMENTS (EDMS) BPK (Somerset-Wes, Wes-Kaap, Suid-Afrika):',
     sections: [
-      { h: 'Bindende Ooreenkoms & Omvang', b: '<p>Hierdie Diensvoorwaardes vorm \'n wetlik bindende ooreenkoms tussen jou en <strong>REEDERDEVELOPMENTS (EDMS) BPK</strong> vir die gebruik van <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+).</p>' },
+      { h: 'Bindende Ooreenkoms & Omvang', b: '<p>Hierdie Diensvoorwaardes vorm \'n wetlik bindende ooreenkoms tussen jou en <strong>REEDERDEVELOPMENTS (EDMS) BPK</strong> vir die gebruik van <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+).</p>' },
       { h: 'Finansiële, Belasting & OCR-akkuraatheid Vrywaring', b: '<p>Omdat termiese papier en beligting OCR-foute kan veroorsaak, moet jy alle geskandeerde bedrae en 15% BTW teen jou fisiese strokie verifieer en oorspronklike strokies hou waar deur SAID (SARS) of waarborge vereis word.</p>' },
       { h: 'Geen Winkel-affiliasie', b: '<p>Winkelname (soos Checkers, Pick n Pay, Woolworths, Spar, Shoprite, Clicks, Dis-Chem en Makro) is handelsmerke van hul onderskeie eienaars. Slip Tracker ZA is \'n onafhanklike verbruikershulpmiddel.</p>' },
       { h: 'Gebruikerslisensie & Aanvaarbare Gebruik', b: '<p>Jy ontvang \'n persoonlike, nie-eksklusiewe lisensie vir huishoudelike gebruik.</p>' },
@@ -304,7 +304,7 @@ window.SLIPTRACKER_TOS_I18N = {
   zu: {
     title: 'Imigomo Yesevisi ye-<span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Umshicileli: REEDERDEVELOPMENTS (PTY) LTD • Uhlelo: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code>',
-    effective: 'Usuku Lokusebenza: 12 Novemba 2026 (v1.0.1)',
+    effective: 'Usuku Lokusebenza: 12 Novemba 2026 (v2.0.0)',
     backBtn: 'Buyela ku-Slip Tracker ZA',
     guideLink: 'Umhlahlandlela Wezinkinga eziyi-10',
     privacyLink: 'Inqubomgomo Yobumfihlo',
@@ -313,7 +313,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Imininingwane Yomthuthukisi kanye ne-Google Play Trader',
     contactDesc: 'I-Slip Tracker ZA yakhiwe yi-REEDERDEVELOPMENTS (PTY) LTD (Somerset West, South Africa):',
     sections: [
-      { h: 'Isivumelwano Esibophayo Ngokomthetho', b: '<p>Le Migomo Yesevisi iyisivumelwano phakathi kwakho ne-<strong>REEDERDEVELOPMENTS (PTY) LTD</strong> sokusebenzisa i-<strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+).</p>' },
+      { h: 'Isivumelwano Esibophayo Ngokomthetho', b: '<p>Le Migomo Yesevisi iyisivumelwano phakathi kwakho ne-<strong>REEDERDEVELOPMENTS (PTY) LTD</strong> sokusebenzisa i-<strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+).</p>' },
       { h: 'Ukuqinisekisa Amanani e-OCR kanye Nentela (SARS)', b: '<p>Kufanele uhlole ngesandla amanani askeniwe kanye ne-15% VAT esiliphini sangempela.</p>' },
       { h: 'Akukho Ukuxhumana Nezitolo', b: '<p>Amagama ezitolo (Checkers, Pick n Pay, Woolworths, Spar, Clicks) angabanikazi bawo.</p>' },
       { h: 'Ilayisensi Yomsebenzisi', b: '<p>Unikezwa ilayisensi yomuntu siqu neyasekhaya okungeyona eyezohwebo.</p>' },
@@ -326,7 +326,7 @@ window.SLIPTRACKER_TOS_I18N = {
   sw: {
     title: 'Masharti ya Huduma ya <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Mchapishaji: REEDERDEVELOPMENTS (PTY) LTD • Programu: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code>',
-    effective: 'Tarehe ya Kuanza Kutumika: 12 Novemba 2026 (v1.0.1)',
+    effective: 'Tarehe ya Kuanza Kutumika: 12 Novemba 2026 (v2.0.0)',
     backBtn: 'Rudi kwenye Slip Tracker ZA',
     guideLink: 'Mwongozo wa Matatizo 10',
     privacyLink: 'Sera ya Faragha',
@@ -335,7 +335,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Taarifa Rasmi za Msanidi Programu na Google Play Trader',
     contactDesc: 'Slip Tracker ZA inaendelezwa na REEDERDEVELOPMENTS (PTY) LTD (Somerset West, Afrika Kusini):',
     sections: [
-      { h: 'Mkataba wa Kisheria', b: '<p>Masharti haya ni mkataba kati yako na <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> kuhusu matumizi ya <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+).</p>' },
+      { h: 'Mkataba wa Kisheria', b: '<p>Masharti haya ni mkataba kati yako na <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> kuhusu matumizi ya <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+).</p>' },
       { h: 'Kanusho la Kodi na Usahihi wa OCR', b: '<p>Lazima uhakiki viwango vilivyochanganuliwa na kodi ya 15% VAT dhidi ya risiti yako halisi.</p>' },
       { h: 'Ukosefu wa Uhusiano na Maduka', b: '<p>Majina ya maduka yote ni alama za biashara za wamiliki wao husika.</p>' },
       { h: 'Leseni ya Matumizi', b: '<p>Unapewa leseni ya kibinafsi isiyo ya kibiashara.</p>' },
@@ -348,7 +348,7 @@ window.SLIPTRACKER_TOS_I18N = {
   es: {
     title: 'Términos de Servicio de <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Editor y Comerciante: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code>',
-    effective: 'Fecha de Vigencia: 12 de noviembre de 2026 (v1.0.1)',
+    effective: 'Fecha de Vigencia: 12 de noviembre de 2026 (v2.0.0)',
     backBtn: 'Volver a Slip Tracker ZA',
     guideLink: 'Guía de 10 Problemas',
     privacyLink: 'Política de Privacidad',
@@ -357,7 +357,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Información Oficial del Desarrollador y Comerciante en Google Play',
     contactDesc: 'Slip Tracker ZA es publicado por REEDERDEVELOPMENTS (PTY) LTD (Somerset West, Sudáfrica):',
     sections: [
-      { h: 'Acuerdo Vinculante y Alcance', b: '<p>Estos Términos regulan el uso de <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+) publicado por <strong>REEDERDEVELOPMENTS (PTY) LTD</strong>.</p>' },
+      { h: 'Acuerdo Vinculante y Alcance', b: '<p>Estos Términos regulan el uso de <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+) publicado por <strong>REEDERDEVELOPMENTS (PTY) LTD</strong>.</p>' },
       { h: 'Descargo Fiscal y Verificación OCR', b: '<p>Usted debe verificar manualmente los importes e impuestos escaneados frente a su recibo físico original.</p>' },
       { h: 'No Afiliación con Comercios', b: '<p>Las marcas comerciales de supermercados pertenecen a sus respectivos propietarios.</p>' },
       { h: 'Licencia de Uso Personal', b: '<p>Licencia personal, limitada y no comercial para dispositivos Android.</p>' },
@@ -370,7 +370,7 @@ window.SLIPTRACKER_TOS_I18N = {
   fr: {
     title: 'Conditions d\'Utilisation de <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Éditeur : REEDERDEVELOPMENTS (PTY) LTD • App : <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code>',
-    effective: 'Date d\'Entrée en Vigueur : 12 novembre 2026 (v1.0.1)',
+    effective: 'Date d\'Entrée en Vigueur : 12 novembre 2026 (v2.0.0)',
     backBtn: 'Retour à Slip Tracker ZA',
     guideLink: 'Guide des 10 Problèmes',
     privacyLink: 'Politique de Confidentialité',
@@ -379,7 +379,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Informations Légales de l\'Éditeur (Google Play)',
     contactDesc: 'Slip Tracker ZA est édité par REEDERDEVELOPMENTS (PTY) LTD (Somerset West, Afrique du Sud) :',
     sections: [
-      { h: 'Acceptation des Conditions', b: '<p>Contrat conclu entre vous et <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> pour l\'utilisation de <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+).</p>' },
+      { h: 'Acceptation des Conditions', b: '<p>Contrat conclu entre vous et <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> pour l\'utilisation de <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+).</p>' },
       { h: 'Vérification des Tickets et Précision OCR', b: '<p>Vérifiez manuellement tous les montants et taxes extraits par OCR sur votre ticket original.</p>' },
       { h: 'Indépendance vis-à-vis des Enseignes', b: '<p>Les noms d\'enseignes commerciales appartiennent à leurs propriétaires respectifs.</p>' },
       { h: 'Licence d\'Utilisation Personnelle', b: '<p>Licence personnelle et non commerciale sur vos appareils Android.</p>' },
@@ -392,7 +392,7 @@ window.SLIPTRACKER_TOS_I18N = {
   de: {
     title: 'Nutzungsbedingungen für <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Herausgeber: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code>',
-    effective: 'Gültig ab: 12. November 2026 (v1.0.1)',
+    effective: 'Gültig ab: 12. November 2026 (v2.0.0)',
     backBtn: 'Zurück zu Slip Tracker ZA',
     guideLink: '10-Probleme-Leitfaden',
     privacyLink: 'Datenschutzerklärung',
@@ -401,7 +401,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Offizielle Entwickler- & Händlerangaben (Impressum)',
     contactDesc: 'Slip Tracker ZA wird veröffentlicht von REEDERDEVELOPMENTS (PTY) LTD (Somerset West, Südafrika):',
     sections: [
-      { h: 'Vertragsgegenstand & Geltungsbereich', b: '<p>Vertrag zwischen Ihnen und der <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> über die Nutzung von <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+).</p>' },
+      { h: 'Vertragsgegenstand & Geltungsbereich', b: '<p>Vertrag zwischen Ihnen und der <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> über die Nutzung von <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+).</p>' },
       { h: 'Steuerlicher Hinweis & OCR-Prüfpflicht', b: '<p>Überprüfen Sie alle gescannten Beträge und MwSt.-Angaben anhand Ihres physischen Kassenbons.</p>' },
       { h: 'Keine Händler-Zugehörigkeit', b: '<p>Alle genannten Handelsmarken sind Eigentum ihrer jeweiligen Inhaber.</p>' },
       { h: 'Persönliche Nutzungslizenz', b: '<p>Persönliche, nicht-kommerzielle Lizenz für Ihre Android-Geräte.</p>' },
@@ -414,7 +414,7 @@ window.SLIPTRACKER_TOS_I18N = {
   pt: {
     title: 'Termos de Serviço do <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Publicador: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code>',
-    effective: 'Data de Vigência: 12 de novembro de 2026 (v1.0.1)',
+    effective: 'Data de Vigência: 12 de novembro de 2026 (v2.0.0)',
     backBtn: 'Voltar ao Slip Tracker ZA',
     guideLink: 'Guia dos 10 Problemas',
     privacyLink: 'Política de Privacidade',
@@ -423,7 +423,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Identificação Oficial do Desenvolvedor (Google Play)',
     contactDesc: 'O Slip Tracker ZA é publicado por REEDERDEVELOPMENTS (PTY) LTD (Somerset West, África do Sul):',
     sections: [
-      { h: 'Contrato Vinculativo e Escopo', b: '<p>Contrato entre você e a <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> para uso do <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+).</p>' },
+      { h: 'Contrato Vinculativo e Escopo', b: '<p>Contrato entre você e a <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> para uso do <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+).</p>' },
       { h: 'Verificação Fiscal e Precisão OCR', b: '<p>Verifique manualmente todos os valores e impostos extraídos por OCR no comprovante físico original.</p>' },
       { h: 'Ausência de Vínculo com Varejistas', b: '<p>Nomes de supermercados e marcas pertencem aos seus respectivos proprietários.</p>' },
       { h: 'Licença de Uso Pessoal', b: '<p>Licença pessoal e não comercial para dispositivos Android.</p>' },
@@ -436,7 +436,7 @@ window.SLIPTRACKER_TOS_I18N = {
   nl: {
     title: 'Servicevoorwaarden voor <span class="text-gradient">Slip Tracker ZA</span>',
     subtitle: 'Uitgever: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.sliptrackerza</code>',
-    effective: 'Ingangsdatum: 12 november 2026 (v1.0.1)',
+    effective: 'Ingangsdatum: 12 november 2026 (v2.0.0)',
     backBtn: 'Terug naar Slip Tracker ZA',
     guideLink: '10 Problemen Gids',
     privacyLink: 'Privacybeleid',
@@ -445,7 +445,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Officiële Ontwikkelaar- & Handelaarsgegevens (Google Play)',
     contactDesc: 'Slip Tracker ZA wordt uitgegeven door REEDERDEVELOPMENTS (PTY) LTD (Somerset West, Zuid-Afrika):',
     sections: [
-      { h: 'Bindende Overeenkomst & Toepassingsgebied', b: '<p>Overeenkomst tussen u en <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> voor het gebruik van <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v1.0.1+).</p>' },
+      { h: 'Bindende Overeenkomst & Toepassingsgebied', b: '<p>Overeenkomst tussen u en <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> voor het gebruik van <strong>Slip Tracker ZA</strong> (<code>com.reederdevelopments.sliptrackerza</code>, v2.0.0+).</p>' },
       { h: 'Fiscale Controle & OCR-nauwkeurigheid', b: '<p>Controleer alle gescande bedragen en btw-totalen handmatig op uw originele kassabon.</p>' },
       { h: 'Geen Winkelketen-affiliatie', b: '<p>Winkelnamen en handelsmerken zijn eigendom van hun respectievelijke eigenaren.</p>' },
       { h: 'Persoonlijke Gebruikslicentie', b: '<p>Persoonlijke, niet-commerciële licentie voor Android-toestellen.</p>' },

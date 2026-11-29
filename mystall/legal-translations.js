@@ -1,11 +1,11 @@
 // Official MyStall: POS & Inventory Multilingual Legal Translations (9 Languages: EN, AF, ZU, SW, ES, FR, DE, PT, NL)
-// Covers POPIA (South Africa), EU/UK GDPR, CCPA/CPRA, Financial/Tax Disclaimers, On-Device ML Kit OCR, and Google Play Policies (v1.0.1)
+// Covers POPIA (South Africa), EU/UK GDPR, CCPA/CPRA, Financial/Tax Disclaimers, On-Device ML Kit OCR, and Google Play Policies (v2.0.1)
 
 window.SLIPTRACKER_PRIVACY_I18N = {
   en: {
     title: 'Privacy Policy for <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Controller: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code> • POPIA / GDPR / CCPA / Google Play Compliant',
-    effective: 'Effective & Updated: November 12, 2026 (v1.0.1)',
+    effective: 'Effective & Updated: November 12, 2026 (v2.0.1)',
     backBtn: 'Back to MyStall: POS & Inventory',
     guideLink: '10 Grocery Problems Guide',
     tosLink: 'Terms of Service',
@@ -14,23 +14,19 @@ window.SLIPTRACKER_PRIVACY_I18N = {
     sections: [
       {
         h: 'Introduction, Data Controller Identity & Regulatory Scope',
-        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> trading as <strong>ReederDevelopments</strong> ("we", "us", "our", or "Responsible Party / Data Controller"), domiciled in Somerset West, Western Cape, Republic of South Africa, respects your right to financial and consumer privacy. We engineered <strong>MyStall: POS & Inventory</strong> (Android package: <code>com.reederdevelopments.mystallpos</code>, version 1.0.1 and subsequent releases) using a strict <strong>Zero-Cloud, Zero-Bank-Login, Local-First Privacy Architecture</strong>.</p><p>This Privacy Policy complies with the South African Protection of Personal Information Act, 2013 (<strong>POPIA</strong>), the EU/UK General Data Protection Regulation (<strong>GDPR</strong>), the California Consumer Privacy Act (<strong>CCPA / CPRA</strong>), Brazil\'s <strong>LGPD</strong>, and the <strong>Google Play Developer Program Policies</strong>.</p>'
+        b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> trading as <strong>ReederDevelopments</strong> ("we", "us", "our", or "Responsible Party / Data Controller"), domiciled in Somerset West, Western Cape, Republic of South Africa, respects your right to financial and consumer privacy. We engineered <strong>MyStall: POS & Inventory</strong> (Android package: <code>com.reederdevelopments.mystallpos</code>, version 2.0.1 and subsequent releases) using a strict <strong>Zero-Cloud, Zero-Bank-Login, Local-First Privacy Architecture</strong>.</p><p>This Privacy Policy complies with the South African Protection of Personal Information Act, 2013 (<strong>POPIA</strong>), the EU/UK General Data Protection Regulation (<strong>GDPR</strong>), the California Consumer Privacy Act (<strong>CCPA / CPRA</strong>), Brazil\'s <strong>LGPD</strong>, and the <strong>Google Play Developer Program Policies</strong>.</p>'
       },
       {
-        h: 'Zero-Cloud Financial Architecture & Zero Bank Account Linking',
-        b: '<p>MyStall: POS & Inventory operates <strong>without central cloud servers, mandatory user accounts, or bank account integrations</strong>.</p><ul class="list-disc list-inside space-y-1.5 text-slate-300"><li><strong>No Bank Logins or Screen-Scraping:</strong> MyStall: POS & Inventory never requests, accesses, or stores your banking credentials, credit/debit card numbers, or OTPs (e.g., FNB, Capitec, Standard Bank, Absa, Nedbank, Discovery Bank, TymeBank).</li><li><strong>100% On-Device SQLite Database:</strong> All scanned receipts, store names, line items, quantities, loyalty card discounts, 15% VAT totals, monthly Rand (ZAR) budget targets, and shopping habit charts are stored exclusively on your physical Android device in a local SQLite database.</li><li><strong>Zero Sale of Consumer Data:</strong> ReederDevelopments cannot view, harvest, profile, or sell your shopping receipts, retail habits, or household budgets to retailers, data brokers, or advertisers.</li></ul>'
+        h: 'Zero-Cloud POS Architecture & 100% Local-First Data Storage',
+        b: '<p>MyStall: POS &amp; Inventory operates <strong>without central cloud servers, mandatory user accounts, or external payment processor lock-in</strong>.</p><ul class="list-disc list-inside space-y-1.5 text-slate-300"><li><strong>No Bank Logins or Card Scraping:</strong> MyStall: POS &amp; Inventory never requests, accesses, or stores your banking credentials, customer credit/debit card numbers, or OTPs.</li><li><strong>100% On-Device SQLite Database:</strong> All stall profiles, PIN/Biometric security settings, product catalogs, Level 1 &amp; Level 2 category folders, cropped product photos, BOGO/combo discount rules, sequential daily invoices (<code>yyyyMMdd_0001</code>), Cash-Up Z-Reports, and 5-tab stall analytics are stored exclusively on your physical Android device in a local SQLite database.</li><li><strong>Zero Sale of Vendor or Customer Data:</strong> ReederDevelopments cannot view, harvest, profile, or sell your stall inventory, pricing, or sales figures to any third party.</li></ul>'
       },
       {
-        h: 'On-Device AI Receipt OCR & Image Cropping (Google ML Kit)',
-        b: '<p>MyStall: POS & Inventory uses your device camera or photo gallery to scan physical shopping till slips and receipts.</p><ul class="list-disc list-inside space-y-1.5 text-slate-300"><li><strong>100% On-Device OCR Processing:</strong> Optical Character Recognition (OCR) is performed locally in your device\'s RAM using on-device <strong>Google ML Kit Text Recognition</strong> and our interactive image cropper.</li><li><strong>No Cloud Image Uploads:</strong> Photos of your till slips are never uploaded to ReederDevelopments or external AI cloud servers.</li></ul>'
+        h: 'Product Photos, WhatsApp/Email Receipts & Local Backups (AES-256)',
+        b: '<p>MyStall: POS &amp; Inventory processes product photos, digital customer receipts, and vault backups strictly on your device:</p><ul class="list-disc list-inside space-y-1.5 text-slate-300"><li><strong>Local Product &amp; Category Cropping:</strong> Photos selected from your camera or gallery for stall logos, categories, and products are cropped and stored locally on your phone and never uploaded to external servers.</li><li><strong>WhatsApp &amp; Email Receipts / Cash-Up Reports:</strong> When you tap to share a customer receipt or End-of-Day Cash-Up (Z-Report) via WhatsApp or Email, the App launches your device\'s native WhatsApp or Email client with the pre-formatted text; customer phone numbers entered for one-off WhatsApp receipts are used solely to open the chat intent.</li><li><strong>AES-256 Encrypted Vault Backups (<code>.mystall</code>):</strong> Backup files are encrypted locally on your device using your passphrase with <strong>AES-256 encryption</strong>.</li></ul>'
       },
       {
-        h: 'Encrypted Local Backups & Exports (AES-256)',
-        b: '<p>When you create a backup or export your spending history, backup files are generated locally on your device and protected using <strong>AES-256 encryption</strong>. You control where exported files are saved or shared via the standard Android system share sheet.</p>'
-      },
-      {
-        h: 'Third-Party Services & Advertising (Google AdMob / UMP Consent)',
-        b: '<p>To support free distribution on Google Play, MyStall: POS & Inventory integrates strictly limited Google SDKs:</p><ul class="list-disc list-inside space-y-1.5 text-slate-300"><li><strong>Google AdMob &amp; User Messaging Platform (UMP / IAB TCF v2.2):</strong> Serves advertisements within the App. Subject to your regional consent preferences, AdMob may collect your Android Advertising ID (AAID), coarse IP-based location, and ad diagnostic metrics to serve ads and prevent fraud. Your local receipt and budget database is <strong>never</strong> shared with AdMob. Review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-cyan-400 underline">Google\'s Privacy &amp; Terms</a>.</li><li><strong>Google ML Kit (On-Device):</strong> Processes receipt text recognition locally on your phone.</li></ul>'
+        h: 'Third-Party Services, Advertising (Google AdMob) & Optional MyStall Pro',
+        b: '<p>To support free distribution on Google Play, MyStall: POS &amp; Inventory integrates strictly limited SDKs:</p><ul class="list-disc list-inside space-y-1.5 text-slate-300"><li><strong>Google AdMob &amp; User Messaging Platform (UMP / IAB TCF v2.2):</strong> Serves banner advertisements within the free version of the App. Subject to your regional consent preferences, AdMob may collect your Android Advertising ID (AAID), coarse IP-based location, and ad diagnostic metrics to serve ads and prevent fraud. Your local stall inventory and sales database is <strong>never</strong> shared with AdMob. Review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-cyan-400 underline">Google\'s Privacy &amp; Terms</a>.</li><li><strong>Google Play In-App Billing &amp; Voluntary PayPal Support:</strong> Optional subscriptions to <strong>MyStall Pro</strong> (<code>mystall_ad_free_monthly</code> — removing banner ads, unlocking custom marketing/social footers on receipts, and saving a default morning cash float) are processed securely by Google Play Billing. Voluntary coffee donations via <code>paypal.me/reederdevelopments</code> are processed by PayPal.</li></ul>'
       },
       {
         h: 'Android Device Permissions & Legal Basis for Processing',
@@ -49,7 +45,7 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   af: {
     title: 'Privaatheidsbeleid vir <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Verantwoordelike Party: REEDERDEVELOPMENTS (EDMS) BPK • Pakket: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code> • POPIA / GDPR Voldoenend',
-    effective: 'Effektiewe Datum: 12 November 2026 (v1.0.1)',
+    effective: 'Effektiewe Datum: 12 November 2026 (v2.0.1)',
     backBtn: 'Terug na MyStall: POS & Inventory',
     guideLink: '10 Inkopie-probleme Gids',
     tosLink: 'Diensvoorwaardes',
@@ -58,7 +54,7 @@ window.SLIPTRACKER_PRIVACY_I18N = {
     sections: [
       {
         h: 'Inleiding, Identiteit van Verantwoordelike Party & Omvang',
-        b: '<p><strong>REEDERDEVELOPMENTS (EDMS) BPK</strong> ("ReederDevelopments", Somerset-Wes, Suid-Afrika) respekteer jou finansiële privaatheid. <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+) is gebou met \'n streng <strong>Geen-Wolk, Geen-Bank-Aanmelding, Plaaslik-Eerste Privaatheidsargitektuur</strong> ter volle nakoming van <strong>POPIA</strong>, <strong>GDPR</strong>, <strong>CCPA</strong> en <strong>Google Play</strong> se beleide.</p>'
+        b: '<p><strong>REEDERDEVELOPMENTS (EDMS) BPK</strong> ("ReederDevelopments", Somerset-Wes, Suid-Afrika) respekteer jou finansiële privaatheid. <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+) is gebou met \'n streng <strong>Geen-Wolk, Geen-Bank-Aanmelding, Plaaslik-Eerste Privaatheidsargitektuur</strong> ter volle nakoming van <strong>POPIA</strong>, <strong>GDPR</strong>, <strong>CCPA</strong> en <strong>Google Play</strong> se beleide.</p>'
       },
       {
         h: 'Geen-Wolk Finansiële Argitektuur & Geen Bankrekening-koppeling',
@@ -93,14 +89,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   zu: {
     title: 'Inqubomgomo Yobumfihlo ye-<span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Umlawuli Wedatha: REEDERDEVELOPMENTS (PTY) LTD • Uhlelo: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code> • POPIA / GDPR / Google Play',
-    effective: 'Usuku Lokusebenza: 12 Novemba 2026 (v1.0.1)',
+    effective: 'Usuku Lokusebenza: 12 Novemba 2026 (v2.0.1)',
     backBtn: 'Buyela ku-MyStall: POS & Inventory',
     guideLink: 'Umhlahlandlela Wezinkinga eziyi-10',
     tosLink: 'Imigomo Yesevisi',
     contactHeading: 'Imininingwane Yesikhungo Sokuvikelwa Kwemininingwane (POPIA)',
     contactDesc: 'Uma unemibuzo mayelana nobumfihlo ngaphansi kwe-POPIA / GDPR, xhumana nathi:',
     sections: [
-      { h: 'Isingeniso kanye Nokuhambisana ne-POPIA', b: '<p>I-<strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", South Africa) iyalihlonipha ilungelo lakho lobumfihlo bezimali. I-<strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+) yakhiwe ngaphandle kwamaseva amafu (Zero-Cloud, Local-First) ngokuhambisana ne-<strong>POPIA</strong>, i-<strong>GDPR</strong> nemigomo ye-<strong>Google Play</strong>.</p>' },
+      { h: 'Isingeniso kanye Nokuhambisana ne-POPIA', b: '<p>I-<strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", South Africa) iyalihlonipha ilungelo lakho lobumfihlo bezimali. I-<strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+) yakhiwe ngaphandle kwamaseva amafu (Zero-Cloud, Local-First) ngokuhambisana ne-<strong>POPIA</strong>, i-<strong>GDPR</strong> nemigomo ye-<strong>Google Play</strong>.</p>' },
       { h: 'Akukho Ukuxhunywa Kwe-Akhawunti Yasebhange & Kugcinwa Kudivayisi Kuphela', b: '<p>I-MyStall: POS & Inventory ayiceli imininingwane yakho yasebhange (FNB, Capitec, Standard Bank, Absa, Nedbank). Wonke amasiliphu, amanani ezitolo (Checkers, Pick n Pay, Woolworths, Spar, Clicks) kanye nesabelomali sakho samaRandi (ZAR) kugcinwa ocingweni lwakho kuphela kusizindalwazi se-SQLite.</p>' },
       { h: 'Ukuskena kwe-AI OCR Kudivayisi (Google ML Kit)', b: '<p>Ukuskena amasiliphu kwenziwa ngaphakathi ocingweni lwakho kusetshenziswa i-<strong>Google ML Kit</strong> ngaphandle kwe-inthanethi. Izithombe zamasiliphu azithunyelwa kumaseva angaphandle.</p>' },
       { h: 'I-Backup Ebethelwe (AES-256)', b: '<p>Ama-backup agcinwa ocingweni lwakho avikelwe ngokubethela kwe-<strong>AES-256</strong>.</p>' },
@@ -113,14 +109,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   sw: {
     title: 'Sera ya Faragha ya <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Mdhibiti wa Data: REEDERDEVELOPMENTS (PTY) LTD • Programu: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code> • POPIA / GDPR / Google Play',
-    effective: 'Tarehe ya Kuanza Kutumika: 12 Novemba 2026 (v1.0.1)',
+    effective: 'Tarehe ya Kuanza Kutumika: 12 Novemba 2026 (v2.0.1)',
     backBtn: 'Rudi kwenye MyStall: POS & Inventory',
     guideLink: 'Mwongozo wa Matatizo 10',
     tosLink: 'Masharti ya Huduma',
     contactHeading: 'Mawasiliano ya Afisa Ulinzi wa Data',
     contactDesc: 'Kwa maswali yoyote ya faragha chini ya POPIA / GDPR, wasiliana nasi:',
     sections: [
-      { h: 'Utangulizi na Uzingatiaji wa Sheria (POPIA & GDPR)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Afrika Kusini) inaheshimu faragha yako ya kifedha. <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+) inafanya kazi bila seva za wingu (Zero-Cloud, Local-First).</p>' },
+      { h: 'Utangulizi na Uzingatiaji wa Sheria (POPIA & GDPR)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Afrika Kusini) inaheshimu faragha yako ya kifedha. <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+) inafanya kazi bila seva za wingu (Zero-Cloud, Local-First).</p>' },
       { h: 'Hakuna Kuunganisha Akaunti ya Benki & Hifadhi ya Kifaa Pekee', b: '<p>MyStall: POS & Inventory haiombi nywila zako za benki. Risiti zote zilizochanganuliwa, bei za bidhaa na bajeti za kila mwezi (ZAR) huhifadhiwa kwenye simu yako pekee katika hifadhidata ya SQLite.</p>' },
       { h: 'Uchanganuzi wa Risiti wa AI OCR Kwenye Kifaa (Google ML Kit)', b: '<p>Usomaji wa maandishi ya risiti hufanyika nje ya mtandao kwenye simu yako kupitia <strong>Google ML Kit</strong> bila kupakia picha kwenye seva yoyote.</p>' },
       { h: 'Nakala Rudufu Zilizosimbwa kwa AES-256', b: '<p>Faili za nakala rudufu hulindwa kwenye kifaa chako kwa usimbaji fiche wa <strong>AES-256</strong>.</p>' },
@@ -133,14 +129,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   es: {
     title: 'Política de Privacidad de <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Responsable: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code> • Cumple con RGPD / POPIA / CCPA',
-    effective: 'Fecha de Vigencia: 12 de noviembre de 2026 (v1.0.1)',
+    effective: 'Fecha de Vigencia: 12 de noviembre de 2026 (v2.0.1)',
     backBtn: 'Volver a MyStall: POS & Inventory',
     guideLink: 'Guía de 10 Problemas',
     tosLink: 'Términos de Servicio',
     contactHeading: 'Contacto del Delegado de Protección de Datos (DPO)',
     contactDesc: 'Para consultas de privacidad bajo el RGPD, POPIA o CCPA:',
     sections: [
-      { h: 'Introducción y Alcance Legal (RGPD & POPIA)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Sudáfrica) respeta su privacidad financiera. <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+) utiliza una arquitectura <strong>Cero-Nube y 100% Local</strong>.</p>' },
+      { h: 'Introducción y Alcance Legal (RGPD & POPIA)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Sudáfrica) respeta su privacidad financiera. <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+) utiliza una arquitectura <strong>Cero-Nube y 100% Local</strong>.</p>' },
       { h: 'Sin Conexión Bancaria y Almacenamiento Local SQLite', b: '<p>MyStall: POS & Inventory jamás solicita credenciales bancarias. Todos los recibos escaneados, precios comparados, IVA (15% VAT) y presupuestos mensuales en Rands (ZAR) se guardan exclusivamente en su dispositivo Android.</p>' },
       { h: 'Escaneo IA OCR en el Dispositivo (Google ML Kit)', b: '<p>El reconocimiento óptico de caracteres (OCR) se ejecuta localmente en su teléfono mediante <strong>Google ML Kit</strong> sin subir imágenes a servidores externos.</p>' },
       { h: 'Copias de Seguridad Cifradas con AES-256', b: '<p>Las copias de seguridad locales están protegidas con cifrado <strong>AES-256</strong>.</p>' },
@@ -153,14 +149,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   fr: {
     title: 'Politique de Confidentialité de <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Responsable : REEDERDEVELOPMENTS (PTY) LTD • App : <code class="text-cyan-300">com.reederdevelopments.mystallpos</code> • Conforme RGPD / POPIA / CCPA',
-    effective: 'Date d\'Entrée en Vigueur : 12 novembre 2026 (v1.0.1)',
+    effective: 'Date d\'Entrée en Vigueur : 12 novembre 2026 (v2.0.1)',
     backBtn: 'Retour à MyStall: POS & Inventory',
     guideLink: 'Guide des 10 Problèmes',
     tosLink: 'Conditions d\'Utilisation',
     contactHeading: 'Contact du Délégué à la Protection des Données (DPO)',
     contactDesc: 'Pour toute question relative au RGPD, à la POPIA ou au CCPA :',
     sections: [
-      { h: 'Introduction et Conformité Réglementaire (RGPD & POPIA)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> (« ReederDevelopments », Afrique du Sud) respecte votre confidentialité financière. <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+) repose sur une architecture <strong>Zéro-Cloud et 100% Locale</strong>.</p>' },
+      { h: 'Introduction et Conformité Réglementaire (RGPD & POPIA)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> (« ReederDevelopments », Afrique du Sud) respecte votre confidentialité financière. <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+) repose sur une architecture <strong>Zéro-Cloud et 100% Locale</strong>.</p>' },
       { h: 'Aucune Connexion Bancaire et Stockage Local SQLite', b: '<p>MyStall: POS & Inventory ne demande jamais vos identifiants bancaires. Tous les tickets de caisse scannés, comparaisons de prix et budgets mensuels (ZAR) restent stockés localement sur votre téléphone Android.</p>' },
       { h: 'Scan IA OCR sur l\'Appareil (Google ML Kit)', b: '<p>La reconnaissance de texte (OCR) s\'effectue hors ligne sur votre appareil via <strong>Google ML Kit</strong> sans aucun envoi d\'images vers le cloud.</p>' },
       { h: 'Sauvegardes Locales Chiffrées (AES-256)', b: '<p>Les sauvegardes locales sont chiffrées en <strong>AES-256</strong>.</p>' },
@@ -173,14 +169,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   de: {
     title: 'Datenschutzerklärung für <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Verantwortlicher: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code> • DSGVO / POPIA / CCPA Konform',
-    effective: 'Gültig ab: 12. November 2026 (v1.0.1)',
+    effective: 'Gültig ab: 12. November 2026 (v2.0.1)',
     backBtn: 'Zurück zu MyStall: POS & Inventory',
     guideLink: '10-Probleme-Leitfaden',
     tosLink: 'Nutzungsbedingungen',
     contactHeading: 'Datenschutzbeauftragter & Rechtlicher Kontakt (DSGVO)',
     contactDesc: 'Für Datenschutzanfragen gemäß DSGVO, POPIA oder CCPA:',
     sections: [
-      { h: 'Einleitung & Geltungsbereich (DSGVO & POPIA)', b: '<p>Die <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> („ReederDevelopments", Südafrika) schützt Ihre finanzielle Privatsphäre. <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+) nutzt eine strikte <strong>Zero-Cloud-, Local-First-Architektur</strong>.</p>' },
+      { h: 'Einleitung & Geltungsbereich (DSGVO & POPIA)', b: '<p>Die <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> („ReederDevelopments", Südafrika) schützt Ihre finanzielle Privatsphäre. <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+) nutzt eine strikte <strong>Zero-Cloud-, Local-First-Architektur</strong>.</p>' },
       { h: 'Keine Bankkonto-Verknüpfung & 100% Lokale Speicherung', b: '<p>MyStall: POS & Inventory fragt niemals nach Bankzugangsdaten. Alle gescannten Kassenbons, Artikelpreise, 15% MwSt. und Monatsbudgets (ZAR) werden ausschließlich lokal in einer SQLite-Datenbank auf Ihrem Android-Gerät gespeichert.</p>' },
       { h: 'Lokale KI-OCR-Texterkennung (Google ML Kit)', b: '<p>Das Scannen der Kassenbons erfolgt vollständig offline im Arbeitsspeicher Ihres Smartphones über <strong>Google ML Kit</strong> ohne Cloud-Upload.</p>' },
       { h: 'AES-256-Verschlüsselte Lokale Backups', b: '<p>Lokale Sicherungsdateien werden mit <strong>AES-256</strong> verschlüsselt.</p>' },
@@ -193,14 +189,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   pt: {
     title: 'Política de Privacidade do <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Controlador: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code> • Compatível com LGPD / RGPD / POPIA',
-    effective: 'Data de Vigência: 12 de novembro de 2026 (v1.0.1)',
+    effective: 'Data de Vigência: 12 de novembro de 2026 (v2.0.1)',
     backBtn: 'Voltar ao MyStall: POS & Inventory',
     guideLink: 'Guia dos 10 Problemas',
     tosLink: 'Termos de Serviço',
     contactHeading: 'Contato do Encarregado de Proteção de Dados (DPO / LGPD)',
     contactDesc: 'Para dúvidas de privacidade sob a LGPD, RGPD ou POPIA:',
     sections: [
-      { h: 'Introdução e Conformidade Legal (LGPD, RGPD & POPIA)', b: '<p>A <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", África do Sul) respeita sua privacidade financeira. O <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+) opera com uma <strong>Arquitetura Zero-Nuvem e 100% Local</strong>.</p>' },
+      { h: 'Introdução e Conformidade Legal (LGPD, RGPD & POPIA)', b: '<p>A <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", África do Sul) respeita sua privacidade financeira. O <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+) opera com uma <strong>Arquitetura Zero-Nuvem e 100% Local</strong>.</p>' },
       { h: 'Sem Vinculação Bancária e Armazenamento Local SQLite', b: '<p>O MyStall: POS & Inventory nunca solicita senhas bancárias. Todos os cupons fiscais digitalizados, comparações de preços e orçamentos mensais (ZAR) ficam armazenados exclusivamente no seu dispositivo Android.</p>' },
       { h: 'Leitura IA OCR no Dispositivo (Google ML Kit)', b: '<p>O reconhecimento de texto (OCR) ocorre localmente no seu aparelho via <strong>Google ML Kit</strong> sem envio de fotos para servidores externos.</p>' },
       { h: 'Backups Locais Criptografados (AES-256)', b: '<p>Os backups locais são protegidos com criptografia <strong>AES-256</strong>.</p>' },
@@ -213,14 +209,14 @@ window.SLIPTRACKER_PRIVACY_I18N = {
   nl: {
     title: 'Privacybeleid voor <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Verwerkingsverantwoordelijke: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code> • AVG (GDPR) / POPIA Conform',
-    effective: 'Ingangsdatum: 12 november 2026 (v1.0.1)',
+    effective: 'Ingangsdatum: 12 november 2026 (v2.0.1)',
     backBtn: 'Terug naar MyStall: POS & Inventory',
     guideLink: '10 Problemen Gids',
     tosLink: 'Servicevoorwaarden',
     contactHeading: 'Contact Functionaris voor Gegevensbescherming (AVG / GDPR)',
     contactDesc: 'Voor privacyvragen onder de AVG (GDPR), POPIA of CCPA:',
     sections: [
-      { h: 'Inleiding & Toepassingsgebied (AVG & POPIA)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Zuid-Afrika) respecteert uw financiële privacy. <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+) werkt met een strikte <strong>Zero-Cloud, Local-First Architectuur</strong>.</p>' },
+      { h: 'Inleiding & Toepassingsgebied (AVG & POPIA)', b: '<p><strong>REEDERDEVELOPMENTS (PTY) LTD</strong> ("ReederDevelopments", Zuid-Afrika) respecteert uw financiële privacy. <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+) werkt met een strikte <strong>Zero-Cloud, Local-First Architectuur</strong>.</p>' },
       { h: 'Geen Bankkoppeling & 100% Lokale SQLite-opslag', b: '<p>MyStall: POS & Inventory vraagt nooit om uw bankgegevens. Alle gescande kassabonnen, winkelprijzen, 15% btw en maandbudgetten (ZAR) worden uitsluitend lokaal op uw Android-toestel opgeslagen.</p>' },
       { h: 'Lokale AI OCR-tekstherkenning (Google ML Kit)', b: '<p>Het scannen van kassabonnen gebeurt volledig offline in het werkgeheugen van uw telefoon via <strong>Google ML Kit</strong> zonder clouduploads.</p>' },
       { h: 'AES-256 Versleutelde Lokale Back-ups', b: '<p>Lokale back-upbestanden worden beveiligd met <strong>AES-256 versleuteling</strong>.</p>' },
@@ -236,38 +232,38 @@ window.SLIPTRACKER_TOS_I18N = {
   en: {
     title: 'Terms of Service for <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Publisher &amp; Trader: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code>',
-    effective: 'Effective & Updated: November 12, 2026 (v1.0.1)',
+    effective: 'Effective & Updated: November 12, 2026 (v2.0.1)',
     backBtn: 'Back to MyStall: POS & Inventory',
     guideLink: '10 Grocery Problems Guide',
     privacyLink: 'Privacy Policy',
-    finBannerTitle: 'IMPORTANT FINANCIAL, TAX & OCR ACCURACY DISCLAIMER',
-    finBannerText: 'MyStall: POS & Inventory is a personal household receipt organizer, budget tracker, and price comparison utility. It does NOT provide certified accounting, tax (SARS), audit, or financial advisory services, and is not affiliated with any retailer (such as Checkers, Pick n Pay, Woolworths, Spar, Shoprite, Clicks, Dis-Chem, or Makro). Always verify OCR-scanned amounts, VAT totals, and physical receipts before submitting tax returns, warranty claims, or expense reimbursements.',
+    finBannerTitle: 'IMPORTANT POINT-OF-SALE (POS), TAX / VAT & BOOKKEEPING DISCLAIMER',
+    finBannerText: 'MyStall: POS & Inventory is an offline point-of-sale, inventory organizer, and cash-up calculator designed for market stalls, food trucks, and small vendors. It is NOT a fiscalized tax register or certified accounting/audit system. You are solely responsible for verifying all product prices, BOGO/combo discount rules, VAT/Sales Tax percentages, cash change calculations, End-of-Day Cash-Up (Z-Report) totals, and tax compliance with your local revenue authority (such as SARS).',
     contactHeading: 'Official Developer & Google Play Trader Disclosures',
     contactDesc: 'In accordance with Google Play Trader Status requirements and consumer protection laws, MyStall: POS & Inventory is developed, published, and supported by REEDERDEVELOPMENTS (PTY) LTD (Somerset West, Western Cape, Republic of South Africa):',
     sections: [
       {
         h: 'Binding Agreement, Trader Identity & Scope',
-        b: '<p>These Terms of Service and End-User License Agreement ("Terms") form a legally binding contract between you ("User") and <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> trading as <strong>ReederDevelopments</strong> ("Developer", "Trader", "we", or "us") governing your download and use of <strong>MyStall: POS & Inventory</strong> (Android package: <code>com.reederdevelopments.mystallpos</code>, v1.0.1 and updates).</p>'
+        b: '<p>These Terms of Service and End-User License Agreement ("Terms") form a legally binding contract between you ("User" or "Vendor") and <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> trading as <strong>ReederDevelopments</strong> ("Developer", "Trader", "we", or "us") governing your download and use of <strong>MyStall: POS & Inventory</strong> (Android package: <code>com.reederdevelopments.mystallpos</code>, v2.0.1 and updates).</p>'
       },
       {
-        h: 'Financial, Tax (SARS) & OCR Accuracy Disclaimer',
-        b: '<p>MyStall: POS & Inventory uses on-device Optical Character Recognition (Google ML Kit) and fuzzy string matching to extract store names, line items, quantities, loyalty discounts, and 15% VAT from thermal receipts. Because thermal paper quality, lighting, and folds can cause OCR misreads, <strong>you must manually verify all scanned totals, VAT amounts, and line items against your physical till slip</strong>. Retain original physical receipts where required by the South African Revenue Service (SARS) or retailer return policies.</p>'
+        h: 'POS Calculations, Promo Rules, Cash-Up Z-Reports & Tax (VAT / SARS) Responsibility',
+        b: '<p>MyStall: POS &amp; Inventory calculates cart totals, 3-tier promotional discounts (Day-of-Week, Multi-Buy/BOGO/Bundle deals, and priority-ordered Connected-Item Combos), optional VAT/Sales Tax, cash change due, and End-of-Day Cash-Up (Z-Report) till totals based on the prices, stock settings, and rules you configure. <strong>You are solely responsible for testing and verifying your configured prices, discount rules, tax rates, and cash-up figures before and during trading, and for complying with all applicable tax, invoicing, and consumer protection laws.</strong></p>'
       },
       {
-        h: 'No Retailer Affiliation & Trademark Notice',
-        b: '<p>Retailer names and loyalty programs mentioned or recognized by the App (including Checkers, Shoprite, Pick n Pay, Woolworths, Spar, Clicks, Dis-Chem, Makro, Game, Boxer, Food Lover\'s Market, and Builders Warehouse) are trademarks of their respective owners. MyStall: POS & Inventory is an independent consumer utility and is not endorsed by or affiliated with any supermarket or retail chain.</p>'
+        h: 'Independent POS Utility & Payment Processing',
+        b: '<p>MyStall: POS &amp; Inventory records Cash and Card tender types for your bookkeeping convenience and generates digital receipts shared via WhatsApp or Email. The App does not process credit/debit card payments directly and is independent of any third-party card terminal or payment provider.</p>'
       },
       {
         h: 'License Grant & Acceptable Use Restrictions',
-        b: '<p>ReederDevelopments grants you a personal, non-exclusive, non-transferable, revocable license to use MyStall: POS & Inventory on Android devices that you own or control for personal, household, and non-commercial use. You may not reverse-engineer, decompile, or redistribute the App.</p>'
+        b: '<p>ReederDevelopments grants you a personal or small-business, non-exclusive, non-transferable, revocable license to use MyStall: POS &amp; Inventory on Android devices that you own or control for lawful point-of-sale and inventory management. You may not reverse-engineer, decompile, or redistribute the App.</p>'
       },
       {
-        h: 'Local-First Storage & User Backup Responsibility',
-        b: '<p>Because MyStall: POS & Inventory operates without central cloud servers and stores all receipt and budget records locally on your device, ReederDevelopments cannot recover your data if your phone is lost, damaged, factory-reset, or if you uninstall the App without creating and exporting an AES-256 encrypted backup file.</p>'
+        h: 'Local-First Storage, PIN Security & User Backup Responsibility',
+        b: '<p>Because MyStall: POS &amp; Inventory operates 100% offline without central cloud servers, ReederDevelopments cannot recover your stall profiles, product catalogs, or sales history if your phone is lost, stolen, damaged, factory-reset, or if you forget your Stall PIN/Password without maintaining an exported <strong>AES-256 encrypted <code>.mystall</code> backup file</strong>.</p>'
       },
       {
-        h: 'Advertisements (Google AdMob) & Google Play Terms',
-        b: '<p>Your use of MyStall: POS & Inventory is also governed by the <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener" class="text-cyan-400 underline">Google Play Terms of Service</a>. Free versions of the App display advertisements served via Google AdMob.</p>'
+        h: 'Advertisements (Google AdMob), Optional MyStall Pro Subscriptions & Google Play Terms',
+        b: '<p>Your use of MyStall: POS &amp; Inventory is also governed by the <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener" class="text-cyan-400 underline">Google Play Terms of Service</a>. Free versions of the App display banner advertisements via Google AdMob. You may optionally subscribe to <strong>MyStall Pro</strong> (<code>mystall_ad_free_monthly</code>) via Google Play Billing to remove all banner ads, add a custom marketing/social footer to WhatsApp &amp; Email receipts, save a default morning cash float, and unlock the Pro badge. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current billing period in <em>Google Play Store &rarr; Payments &amp; subscriptions &rarr; Subscriptions</em>.</p>'
       },
       {
         h: 'Disclaimer of Warranties ("AS IS") & Limitation of Liability',
@@ -282,7 +278,7 @@ window.SLIPTRACKER_TOS_I18N = {
   af: {
     title: 'Diensvoorwaardes vir <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Uitgewer &amp; Handelaar: REEDERDEVELOPMENTS (EDMS) BPK • Pakket: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code>',
-    effective: 'Effektiewe Datum: 12 November 2026 (v1.0.1)',
+    effective: 'Effektiewe Datum: 12 November 2026 (v2.0.1)',
     backBtn: 'Terug na MyStall: POS & Inventory',
     guideLink: '10 Inkopie-probleme Gids',
     privacyLink: 'Privaatheidsbeleid',
@@ -291,7 +287,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Amptelike Ontwikkelaar & Google Play Handelaarbesonderhede',
     contactDesc: 'MyStall: POS & Inventory word ontwikkel en ondersteun deur REEDERDEVELOPMENTS (EDMS) BPK (Somerset-Wes, Wes-Kaap, Suid-Afrika):',
     sections: [
-      { h: 'Bindende Ooreenkoms & Omvang', b: '<p>Hierdie Diensvoorwaardes vorm \'n wetlik bindende ooreenkoms tussen jou en <strong>REEDERDEVELOPMENTS (EDMS) BPK</strong> vir die gebruik van <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+).</p>' },
+      { h: 'Bindende Ooreenkoms & Omvang', b: '<p>Hierdie Diensvoorwaardes vorm \'n wetlik bindende ooreenkoms tussen jou en <strong>REEDERDEVELOPMENTS (EDMS) BPK</strong> vir die gebruik van <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+).</p>' },
       { h: 'Finansiële, Belasting & OCR-akkuraatheid Vrywaring', b: '<p>Omdat termiese papier en beligting OCR-foute kan veroorsaak, moet jy alle geskandeerde bedrae en 15% BTW teen jou fisiese strokie verifieer en oorspronklike strokies hou waar deur SAID (SARS) of waarborge vereis word.</p>' },
       { h: 'Geen Winkel-affiliasie', b: '<p>Winkelname (soos Checkers, Pick n Pay, Woolworths, Spar, Shoprite, Clicks, Dis-Chem en Makro) is handelsmerke van hul onderskeie eienaars. MyStall: POS & Inventory is \'n onafhanklike verbruikershulpmiddel.</p>' },
       { h: 'Gebruikerslisensie & Aanvaarbare Gebruik', b: '<p>Jy ontvang \'n persoonlike, nie-eksklusiewe lisensie vir huishoudelike gebruik.</p>' },
@@ -304,7 +300,7 @@ window.SLIPTRACKER_TOS_I18N = {
   zu: {
     title: 'Imigomo Yesevisi ye-<span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Umshicileli: REEDERDEVELOPMENTS (PTY) LTD • Uhlelo: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code>',
-    effective: 'Usuku Lokusebenza: 12 Novemba 2026 (v1.0.1)',
+    effective: 'Usuku Lokusebenza: 12 Novemba 2026 (v2.0.1)',
     backBtn: 'Buyela ku-MyStall: POS & Inventory',
     guideLink: 'Umhlahlandlela Wezinkinga eziyi-10',
     privacyLink: 'Inqubomgomo Yobumfihlo',
@@ -313,7 +309,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Imininingwane Yomthuthukisi kanye ne-Google Play Trader',
     contactDesc: 'I-MyStall: POS & Inventory yakhiwe yi-REEDERDEVELOPMENTS (PTY) LTD (Somerset West, South Africa):',
     sections: [
-      { h: 'Isivumelwano Esibophayo Ngokomthetho', b: '<p>Le Migomo Yesevisi iyisivumelwano phakathi kwakho ne-<strong>REEDERDEVELOPMENTS (PTY) LTD</strong> sokusebenzisa i-<strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+).</p>' },
+      { h: 'Isivumelwano Esibophayo Ngokomthetho', b: '<p>Le Migomo Yesevisi iyisivumelwano phakathi kwakho ne-<strong>REEDERDEVELOPMENTS (PTY) LTD</strong> sokusebenzisa i-<strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+).</p>' },
       { h: 'Ukuqinisekisa Amanani e-OCR kanye Nentela (SARS)', b: '<p>Kufanele uhlole ngesandla amanani askeniwe kanye ne-15% VAT esiliphini sangempela.</p>' },
       { h: 'Akukho Ukuxhumana Nezitolo', b: '<p>Amagama ezitolo (Checkers, Pick n Pay, Woolworths, Spar, Clicks) angabanikazi bawo.</p>' },
       { h: 'Ilayisensi Yomsebenzisi', b: '<p>Unikezwa ilayisensi yomuntu siqu neyasekhaya okungeyona eyezohwebo.</p>' },
@@ -326,7 +322,7 @@ window.SLIPTRACKER_TOS_I18N = {
   sw: {
     title: 'Masharti ya Huduma ya <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Mchapishaji: REEDERDEVELOPMENTS (PTY) LTD • Programu: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code>',
-    effective: 'Tarehe ya Kuanza Kutumika: 12 Novemba 2026 (v1.0.1)',
+    effective: 'Tarehe ya Kuanza Kutumika: 12 Novemba 2026 (v2.0.1)',
     backBtn: 'Rudi kwenye MyStall: POS & Inventory',
     guideLink: 'Mwongozo wa Matatizo 10',
     privacyLink: 'Sera ya Faragha',
@@ -335,7 +331,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Taarifa Rasmi za Msanidi Programu na Google Play Trader',
     contactDesc: 'MyStall: POS & Inventory inaendelezwa na REEDERDEVELOPMENTS (PTY) LTD (Somerset West, Afrika Kusini):',
     sections: [
-      { h: 'Mkataba wa Kisheria', b: '<p>Masharti haya ni mkataba kati yako na <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> kuhusu matumizi ya <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+).</p>' },
+      { h: 'Mkataba wa Kisheria', b: '<p>Masharti haya ni mkataba kati yako na <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> kuhusu matumizi ya <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+).</p>' },
       { h: 'Kanusho la Kodi na Usahihi wa OCR', b: '<p>Lazima uhakiki viwango vilivyochanganuliwa na kodi ya 15% VAT dhidi ya risiti yako halisi.</p>' },
       { h: 'Ukosefu wa Uhusiano na Maduka', b: '<p>Majina ya maduka yote ni alama za biashara za wamiliki wao husika.</p>' },
       { h: 'Leseni ya Matumizi', b: '<p>Unapewa leseni ya kibinafsi isiyo ya kibiashara.</p>' },
@@ -348,7 +344,7 @@ window.SLIPTRACKER_TOS_I18N = {
   es: {
     title: 'Términos de Servicio de <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Editor y Comerciante: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code>',
-    effective: 'Fecha de Vigencia: 12 de noviembre de 2026 (v1.0.1)',
+    effective: 'Fecha de Vigencia: 12 de noviembre de 2026 (v2.0.1)',
     backBtn: 'Volver a MyStall: POS & Inventory',
     guideLink: 'Guía de 10 Problemas',
     privacyLink: 'Política de Privacidad',
@@ -357,7 +353,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Información Oficial del Desarrollador y Comerciante en Google Play',
     contactDesc: 'MyStall: POS & Inventory es publicado por REEDERDEVELOPMENTS (PTY) LTD (Somerset West, Sudáfrica):',
     sections: [
-      { h: 'Acuerdo Vinculante y Alcance', b: '<p>Estos Términos regulan el uso de <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+) publicado por <strong>REEDERDEVELOPMENTS (PTY) LTD</strong>.</p>' },
+      { h: 'Acuerdo Vinculante y Alcance', b: '<p>Estos Términos regulan el uso de <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+) publicado por <strong>REEDERDEVELOPMENTS (PTY) LTD</strong>.</p>' },
       { h: 'Descargo Fiscal y Verificación OCR', b: '<p>Usted debe verificar manualmente los importes e impuestos escaneados frente a su recibo físico original.</p>' },
       { h: 'No Afiliación con Comercios', b: '<p>Las marcas comerciales de supermercados pertenecen a sus respectivos propietarios.</p>' },
       { h: 'Licencia de Uso Personal', b: '<p>Licencia personal, limitada y no comercial para dispositivos Android.</p>' },
@@ -370,7 +366,7 @@ window.SLIPTRACKER_TOS_I18N = {
   fr: {
     title: 'Conditions d\'Utilisation de <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Éditeur : REEDERDEVELOPMENTS (PTY) LTD • App : <code class="text-cyan-300">com.reederdevelopments.mystallpos</code>',
-    effective: 'Date d\'Entrée en Vigueur : 12 novembre 2026 (v1.0.1)',
+    effective: 'Date d\'Entrée en Vigueur : 12 novembre 2026 (v2.0.1)',
     backBtn: 'Retour à MyStall: POS & Inventory',
     guideLink: 'Guide des 10 Problèmes',
     privacyLink: 'Politique de Confidentialité',
@@ -379,7 +375,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Informations Légales de l\'Éditeur (Google Play)',
     contactDesc: 'MyStall: POS & Inventory est édité par REEDERDEVELOPMENTS (PTY) LTD (Somerset West, Afrique du Sud) :',
     sections: [
-      { h: 'Acceptation des Conditions', b: '<p>Contrat conclu entre vous et <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> pour l\'utilisation de <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+).</p>' },
+      { h: 'Acceptation des Conditions', b: '<p>Contrat conclu entre vous et <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> pour l\'utilisation de <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+).</p>' },
       { h: 'Vérification des Tickets et Précision OCR', b: '<p>Vérifiez manuellement tous les montants et taxes extraits par OCR sur votre ticket original.</p>' },
       { h: 'Indépendance vis-à-vis des Enseignes', b: '<p>Les noms d\'enseignes commerciales appartiennent à leurs propriétaires respectifs.</p>' },
       { h: 'Licence d\'Utilisation Personnelle', b: '<p>Licence personnelle et non commerciale sur vos appareils Android.</p>' },
@@ -392,7 +388,7 @@ window.SLIPTRACKER_TOS_I18N = {
   de: {
     title: 'Nutzungsbedingungen für <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Herausgeber: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code>',
-    effective: 'Gültig ab: 12. November 2026 (v1.0.1)',
+    effective: 'Gültig ab: 12. November 2026 (v2.0.1)',
     backBtn: 'Zurück zu MyStall: POS & Inventory',
     guideLink: '10-Probleme-Leitfaden',
     privacyLink: 'Datenschutzerklärung',
@@ -401,7 +397,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Offizielle Entwickler- & Händlerangaben (Impressum)',
     contactDesc: 'MyStall: POS & Inventory wird veröffentlicht von REEDERDEVELOPMENTS (PTY) LTD (Somerset West, Südafrika):',
     sections: [
-      { h: 'Vertragsgegenstand & Geltungsbereich', b: '<p>Vertrag zwischen Ihnen und der <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> über die Nutzung von <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+).</p>' },
+      { h: 'Vertragsgegenstand & Geltungsbereich', b: '<p>Vertrag zwischen Ihnen und der <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> über die Nutzung von <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+).</p>' },
       { h: 'Steuerlicher Hinweis & OCR-Prüfpflicht', b: '<p>Überprüfen Sie alle gescannten Beträge und MwSt.-Angaben anhand Ihres physischen Kassenbons.</p>' },
       { h: 'Keine Händler-Zugehörigkeit', b: '<p>Alle genannten Handelsmarken sind Eigentum ihrer jeweiligen Inhaber.</p>' },
       { h: 'Persönliche Nutzungslizenz', b: '<p>Persönliche, nicht-kommerzielle Lizenz für Ihre Android-Geräte.</p>' },
@@ -414,7 +410,7 @@ window.SLIPTRACKER_TOS_I18N = {
   pt: {
     title: 'Termos de Serviço do <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Publicador: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code>',
-    effective: 'Data de Vigência: 12 de novembro de 2026 (v1.0.1)',
+    effective: 'Data de Vigência: 12 de novembro de 2026 (v2.0.1)',
     backBtn: 'Voltar ao MyStall: POS & Inventory',
     guideLink: 'Guia dos 10 Problemas',
     privacyLink: 'Política de Privacidade',
@@ -423,7 +419,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Identificação Oficial do Desenvolvedor (Google Play)',
     contactDesc: 'O MyStall: POS & Inventory é publicado por REEDERDEVELOPMENTS (PTY) LTD (Somerset West, África do Sul):',
     sections: [
-      { h: 'Contrato Vinculativo e Escopo', b: '<p>Contrato entre você e a <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> para uso do <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+).</p>' },
+      { h: 'Contrato Vinculativo e Escopo', b: '<p>Contrato entre você e a <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> para uso do <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+).</p>' },
       { h: 'Verificação Fiscal e Precisão OCR', b: '<p>Verifique manualmente todos os valores e impostos extraídos por OCR no comprovante físico original.</p>' },
       { h: 'Ausência de Vínculo com Varejistas', b: '<p>Nomes de supermercados e marcas pertencem aos seus respectivos proprietários.</p>' },
       { h: 'Licença de Uso Pessoal', b: '<p>Licença pessoal e não comercial para dispositivos Android.</p>' },
@@ -436,7 +432,7 @@ window.SLIPTRACKER_TOS_I18N = {
   nl: {
     title: 'Servicevoorwaarden voor <span class="text-gradient">MyStall: POS & Inventory</span>',
     subtitle: 'Uitgever: REEDERDEVELOPMENTS (PTY) LTD • App: <code class="text-cyan-300">com.reederdevelopments.mystallpos</code>',
-    effective: 'Ingangsdatum: 12 november 2026 (v1.0.1)',
+    effective: 'Ingangsdatum: 12 november 2026 (v2.0.1)',
     backBtn: 'Terug naar MyStall: POS & Inventory',
     guideLink: '10 Problemen Gids',
     privacyLink: 'Privacybeleid',
@@ -445,7 +441,7 @@ window.SLIPTRACKER_TOS_I18N = {
     contactHeading: 'Officiële Ontwikkelaar- & Handelaarsgegevens (Google Play)',
     contactDesc: 'MyStall: POS & Inventory wordt uitgegeven door REEDERDEVELOPMENTS (PTY) LTD (Somerset West, Zuid-Afrika):',
     sections: [
-      { h: 'Bindende Overeenkomst & Toepassingsgebied', b: '<p>Overeenkomst tussen u en <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> voor het gebruik van <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v1.0.1+).</p>' },
+      { h: 'Bindende Overeenkomst & Toepassingsgebied', b: '<p>Overeenkomst tussen u en <strong>REEDERDEVELOPMENTS (PTY) LTD</strong> voor het gebruik van <strong>MyStall: POS & Inventory</strong> (<code>com.reederdevelopments.mystallpos</code>, v2.0.1+).</p>' },
       { h: 'Fiscale Controle & OCR-nauwkeurigheid', b: '<p>Controleer alle gescande bedragen en btw-totalen handmatig op uw originele kassabon.</p>' },
       { h: 'Geen Winkelketen-affiliatie', b: '<p>Winkelnamen en handelsmerken zijn eigendom van hun respectievelijke eigenaren.</p>' },
       { h: 'Persoonlijke Gebruikslicentie', b: '<p>Persoonlijke, niet-commerciële licentie voor Android-toestellen.</p>' },
