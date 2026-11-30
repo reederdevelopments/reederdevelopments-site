@@ -274,6 +274,7 @@
     </script>
 </head>
 <body class="antialiased text-slate-200 selection:bg-cyan-500 selection:text-slate-950">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <!-- Top Scroll Progress Bar -->
     <div id="scroll-progress"></div>
@@ -538,7 +539,7 @@
     <!-- ==========================================================================
          HERO SECTION: HIGH-INTENT SEARCH LANDING PAGE
          ========================================================================== -->
-    <main class="relative pt-32 pb-24 z-10 overflow-hidden">
+    <main id="main-content" class="relative pt-32 pb-24 z-10 overflow-hidden">
         <div class="absolute top-20 left-1/4 w-[550px] h-[550px] bg-[#227C9D]/25 rounded-full blur-[150px] pointer-events-none"></div>
         <div class="absolute top-96 right-1/4 w-[480px] h-[480px] bg-[#17C3B2]/15 rounded-full blur-[140px] pointer-events-none"></div>
 
@@ -584,7 +585,7 @@
 
                     <!-- Quick Jump / Action Bar -->
                     <div class="flex flex-wrap items-center gap-4 pt-2">
-                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed" target="_blank" rel="noopener" class="btn-cyber px-7 py-4 rounded-2xl bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 text-slate-950 font-extrabold text-sm sm:text-base shadow-[0_10px_30px_-5px_rgba(16,185,129,0.45)] flex items-center gap-3 hover:scale-105 transition">
+                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=shelfmed_shelfmed_guide" target="_blank" rel="noopener" class="btn-cyber px-7 py-4 rounded-2xl bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 text-slate-950 font-extrabold text-sm sm:text-base shadow-[0_10px_30px_-5px_rgba(16,185,129,0.45)] flex items-center gap-3 hover:scale-105 transition">
                             <i class="fa-brands fa-google-play text-xl"></i>
                             <span>Download ShelfMed Free on Google Play</span>
                         </a>
@@ -1052,7 +1053,7 @@
                         Stop guessing expiry dates, risking double doses, or paying monthly subscriptions for your own health data. Download <strong class="text-white">ShelfMed v2.0.0</strong> free on Google Play.
                     </p>
                     <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
-                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed" target="_blank" rel="noopener" class="btn-cyber inline-flex items-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 text-slate-950 font-extrabold text-base shadow-[0_10px_30px_-5px_rgba(16,185,129,0.45)] hover:scale-105 transition">
+                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=shelfmed_shelfmed_guide" target="_blank" rel="noopener" class="btn-cyber inline-flex items-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 text-slate-950 font-extrabold text-base shadow-[0_10px_30px_-5px_rgba(16,185,129,0.45)] hover:scale-105 transition">
                             <i class="fa-brands fa-google-play text-xl"></i>
                             <span>Download ShelfMed on Google Play</span>
                         </a>
@@ -1116,14 +1117,14 @@
                 <div class="md:col-span-3 space-y-3">
                     <h4 class="text-xs font-mono font-bold text-white uppercase tracking-wider">Play Store Apps</h4>
                     <div class="flex flex-col gap-2 pt-1 text-xs">
-                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed" target="_blank" rel="noopener" class="bg-slate-900 border border-emerald-500/30 px-3 py-2 rounded-xl text-emerald-300 hover:border-emerald-400 transition flex items-center justify-between">
+                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=shelfmed_shelfmed_guide" target="_blank" rel="noopener" class="bg-slate-900 border border-emerald-500/30 px-3 py-2 rounded-xl text-emerald-300 hover:border-emerald-400 transition flex items-center justify-between">
                             <span class="flex items-center gap-2">
                                 <img src="../images/shelfmed-icon.png" alt="ShelfMed" class="w-5 h-5 rounded-md">
                                 <span>ShelfMed</span>
                             </span>
                             <i class="fa-brands fa-google-play"></i>
                         </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza" target="_blank" rel="noopener" class="bg-slate-900 border border-slate-800 px-3 py-2 rounded-xl text-cyan-300 hover:border-cyan-400 transition flex items-center justify-between">
+                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=sliptrackerza_shelfmed_guide" target="_blank" rel="noopener" class="bg-slate-900 border border-slate-800 px-3 py-2 rounded-xl text-cyan-300 hover:border-cyan-400 transition flex items-center justify-between">
                             <span class="flex items-center gap-2">
                                 <img src="../images/sliptrackerza-icon.png" alt="Slip Tracker ZA" class="w-5 h-5 rounded-md">
                                 <span>Slip Tracker ZA</span>
@@ -1143,7 +1144,7 @@
     </footer>
 
     <!-- Interactive Effects Script -->
-    <script src="../js/effects.js"></script>
+    <script src="../js/effects.js" defer></script>
     <script>
         function filterProblems(category, activeBtn) {
             const cards = document.querySelectorAll('.problem-card');

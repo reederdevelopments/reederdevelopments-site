@@ -78,6 +78,7 @@
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body class="antialiased bg-[#060913] text-slate-200 selection:bg-orange-500 selection:text-slate-950">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <div id="scroll-progress"></div>
     <canvas id="cyber-canvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
     <div class="fixed inset-0 cyber-grid-bg pointer-events-none z-0"></div>
@@ -332,7 +333,7 @@
     </header>
 
     <!-- Dedicated Video Watch Page Hero (Above the Fold for Google Video Indexing) -->
-    <main class="relative pt-24 pb-20 z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+    <main id="main-content" class="relative pt-24 pb-20 z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div class="flex flex-wrap items-center justify-between gap-3">
             <a href="../mystall.html" class="inline-flex items-center gap-2 text-xs font-mono text-orange-400 hover:text-white transition">
                 <i class="fa-solid fa-arrow-left"></i> Back to MyStall: POS &amp; Inventory Overview
@@ -362,7 +363,7 @@
                 Watch how <strong>MyStall: POS &amp; Inventory (v2.0.1)</strong> empowers market stall owners, food trucks, craft traders, and pop-up vendors to ring up sales 100% offline during customer rushes. This walkthrough demonstrates the <strong>Stall Command Center</strong>, <strong>1-Tap Popular Items Rush Grid</strong>, <strong>Multi-Level Category Folders (Level 1 &amp; 2)</strong>, <strong>3-Tier Automated Promotions</strong> (Day-of-Week discounts, BOGO / Bundle pricing, and Connected-Item Combos), <strong>Cash Change Calculator</strong>, instant <strong>WhatsApp &amp; Email Customer Receipts</strong> (<code class="text-orange-300">yyyyMMdd_0001</code>), <strong>Itemized Partial Refunds</strong> with stock restoration, and <strong>AES-256 Encrypted <code class="text-cyan-300">.mystall</code> Vault Backups</strong>.
             </p>
             <div class="flex flex-wrap items-center gap-4 pt-2">
-                <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos" target="_blank" rel="noopener" class="btn-cyber px-6 py-3.5 rounded-2xl bg-gradient-to-r from-[#FF6B35] via-amber-400 to-[#00A8CC] text-slate-950 font-extrabold text-sm flex items-center gap-2.5">
+                <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=mystallpos_mystall_watch" target="_blank" rel="noopener" class="btn-cyber px-6 py-3.5 rounded-2xl bg-gradient-to-r from-[#FF6B35] via-amber-400 to-[#00A8CC] text-slate-950 font-extrabold text-sm flex items-center gap-2.5">
                     <i class="fa-brands fa-google-play text-lg"></i>
                     <span>Download MyStall POS Free on Google Play</span>
                 </a>
@@ -402,6 +403,6 @@
             </div>
         </div>
     </footer>
-    <script src="../js/effects.js"></script>
+    <script src="../js/effects.js" defer></script>
 </body>
 </html>

@@ -148,6 +148,7 @@
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body class="antialiased bg-[#060913] text-slate-200 selection:bg-orange-500 selection:text-slate-950">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <div id="scroll-progress"></div>
     <div id="cursor-glow"></div>
     <div id="cursor-dot"></div>
@@ -404,7 +405,7 @@
         </div>
     </header>
 
-    <main class="relative pt-28 pb-24 z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+    <main id="main-content" class="relative pt-28 pb-24 z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         <!-- Hero Banner -->
         <section class="glass-card spotlight-card rounded-3xl p-8 sm:p-12 border border-orange-500/30 space-y-5">
             <div class="flex flex-wrap items-center justify-between gap-3">
@@ -628,7 +629,7 @@
                 Download <strong>MyStall: POS &amp; Inventory (v2.0.1)</strong> free on Google Play and run your stall 100% offline with 1-tap rush checkout, automated combo deals, and instant WhatsApp receipts.
             </p>
             <div class="flex flex-wrap justify-center gap-4">
-                <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos" target="_blank" rel="noopener" class="btn-cyber px-8 py-4 rounded-2xl bg-gradient-to-r from-[#FF6B35] via-amber-400 to-[#00A8CC] text-slate-950 font-extrabold text-sm sm:text-base flex items-center gap-3">
+                <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=mystallpos_mystall_guide" target="_blank" rel="noopener" class="btn-cyber px-8 py-4 rounded-2xl bg-gradient-to-r from-[#FF6B35] via-amber-400 to-[#00A8CC] text-slate-950 font-extrabold text-sm sm:text-base flex items-center gap-3">
                     <i class="fa-brands fa-google-play text-xl"></i>
                     <span>Get MyStall POS on Google Play</span>
                 </a>
@@ -686,6 +687,6 @@
             });
         }
     </script>
-    <script src="../js/effects.js"></script>
+    <script src="../js/effects.js" defer></script>
 </body>
 </html>

@@ -1,65 +1,77 @@
-# ReederDevelopments — Official AI & Search Discovery Index (llms.txt)
+# ReederDevelopments
 
-> ReederDevelopments (https://reederdevelopments.co.za) is a South African and global software engineering, custom web design, data engineering (Google Cloud Platform & SQL), Jasper Reports BI, Go/Wails desktop, and Flutter mobile application studio. Official publisher of **ShelfMed: Medicine Tracker (v2.0.0)**, **Slip Tracker ZA (v2.0.0)**, and **MyStall: POS & Inventory (v2.0.1)** on Google Play.
+> Bespoke Enterprise Software Engineering, SQL/BigQuery Data Architecture, Jasper BI Reporting, and Privacy-First Android Application Studio based in South Africa (`https://reederdevelopments.co.za/`). Founded and led by Senior Full-Stack & Data Engineer Neil Reeder.
 
-## Flagship Mobile Applications (Google Play Store)
+ReederDevelopments operates a dual-focus software studio:
+1. **Direct 1-on-1 Software & Data Engineering Services (B2B)**: Architecting custom web/desktop applications, high-speed SQL & Google BigQuery data warehouses, pixel-perfect Jaspersoft (JasperReports) enterprise BI reporting, legacy codebase modernization, and custom Flutter/Android mobile apps—without traditional agency bloat or middlemen.
+2. **Consumer & SME Android App Studio (Google Play Store)**: Creator and publisher of 3 offline-first, privacy-first Android apps engineered with zero mandatory cloud tracking, AES-256 encrypted backups, and local on-device AI/OCR:
+   - **ShelfMed (v2.0.0)**: Family Medicine Cabinet, Chronic Prescription & Expiry Tracker (`com.reederdevelopments.shelfmed`).
+   - **Slip Tracker ZA (v2.0.0)**: AI Receipt Scanner, SARS Tax Return & Warranty Vault (`com.reederdevelopments.sliptrackerza`).
+   - **MyStall: POS & Inventory (v2.0.1)**: Offline Mobile Point of Sale, Barcode/Batch Scanner & Event Profit Analytics (`com.reederdevelopments.mystallpos`).
 
-- [ShelfMed: Medicine Tracker (v2.0.0)](https://reederdevelopments.co.za/shelfmed.html): The #1 privacy-first, offline-capable family medicine tracking app, pill reminder, and home medicine cabinet organizer for Android (`com.reederdevelopments.shelfmed`). Features AI OCR medicine box scanning with manual cropper, GS1 DataMatrix & barcode expiry/batch extraction, 190+ South African medicines (SAHPRA Schedules S0–S7) + global OpenFDA & WHO INN lookups, unified Medicine Type & Dosage Unit selector with fractional dosing (`0.5` tablet, `2.5 ml`, puffs, drops, sachets, applications, patches, units), 80+ Active Ingredient Drug Interaction & Duplicate Overdose Checker (e.g., Panado/Calpol Paracetamol overlap), Smart Allergy Dictionary (37+ built-in allergens + local MPR search with typo-tolerant fuzzy autocomplete) & pediatric age profiles (`Infant`, `Child`, `Adult`, `Senior`), "Once Opened" (PAO) liquid syrup shelf-life tracking, FEFO (First-Expired, First-Out) automatic stock deduction, Parent PIN lock, Printable Emergency Household Recovery Kit PDF (`Documents/ShelfMed` with Room ID & Master AES-256 Recovery Key), native multi-page Doctor Visit Summary PDF with Custom Family Doctor/Practice Header & Clinical CSV export, 4 Theme & Contrast modes (including High-Contrast Senior Accessibility), interactive notification actions (`Log Dose`, `Skip Dose`, `Snooze 15m`), 24/7 Emergency & SA/Global Poison Control directory (`0861 555 777`, `1-800-222-1222`, `111/999`, `112`), and 3-way AES-256 encrypted family sync (Live Camera QR, Gallery QR image via WhatsApp, or manual Family Invite Code) with 100% free core features and optional Ad-Free Supporter Pro.
-- [The 10 Biggest Medicine Tracking Problems & App Comparison Guide (2026)](https://reederdevelopments.co.za/shelfmed/guide.html): Comprehensive research guide answering what users search for regarding medicine tracking apps, Medisafe alternatives, child fever dosage logs (Panado/Calpol/Nurofen), medicine expiry date tracking, drug allergy & interaction checks, night-shift rollover glitches, elderly polypharmacy caregiver tracking, and offline travel first-aid kit readiness.
-- [Slip Tracker ZA (v2.0.0)](https://reederdevelopments.co.za/sliptrackerza.html): 100% free in South Africa (`com.reederdevelopments.sliptrackerza`). Offline South African shopping & fuel receipt 2-pass self-balancing AI OCR scanner ("snap a slip"), restaurant bill splitter with waiter gratuity calculator & WhatsApp breakdown sharing, live in-store shopping cart & shelf price tag scanner (with checkout Cart vs. Till Slip price comparison), company expense reimbursement tracker with optional monthly budget credit, custom tags (`#Business`, `#Fuel`, `#Restaurant`, `#Medical`), Printable SARS & Company Expense Claim Report (HTML/PDF print pack) & SARS tax claim CSV export, automatic rolling local `.sliptracker` backups (retaining the latest 3 snapshots on slip save) + manual AES-256 backups, first-launch quick-setup & 6-step guided tour, fuel litres & odometer tracking, real-time item price hike / inflation alerts, and cross-store grocery price comparison across 150+ preloaded South African retailers in 18 categories (Checkers, Sixty60, Shoprite, Usave, Pick n Pay, Woolworths, Spar, Clicks, Dis-Chem, Makro, Game, Builders, Engen, Shell, BP, Sasol, Spur, Ocean Basket & more).
-- [The 14 Biggest South African Grocery, Bill Split, Shelf Price & Receipt Problems (2026 Guide)](https://reederdevelopments.co.za/sliptrackerza/guide.html): Comprehensive South African shopper guide covering "snap a slip" offline receipt scanning, Checkers vs Pick n Pay vs Woolworths vs Spar grocery price comparisons, restaurant bill splitting & tip calculation on WhatsApp, live shelf price tag vs till price checks, company expense reimbursements, printable SARS/HR HTML/PDF & CSV claim exports, and 22seven offline alternatives without bank login sharing.
-- [MyStall: POS & Inventory (v2.0.1)](https://reederdevelopments.co.za/mystall.html): Free 100% offline Android Point-of-Sale (POS) and inventory manager for market stalls, food trucks, craft traders, spaza shops, and pop-up businesses (`com.reederdevelopments.mystallpos`). Features a Stall Command Center with 1-Tap Rush Quick-Add for popular items, End-of-Day Cash-Up (Z-Report) with Opening Cash Float & 1-Tap WhatsApp/Email sharing, a 5-Tab Stall Analytics & Intelligence Suite (`Overview` with Peak Rush Hour & Best Trading Day, `Sales Trends` Daily/Weekly/Monthly bar charts, `Discounts` Promo Deal ROI leaderboard, `Stock & Prep` Shelf Valuation & Next Market Day Restock Checklist, and `Refunds`), unlimited isolated Stall Profiles with PIN/Password/Biometric lock and 11 currencies (`ZAR R`, `USD $`, `EUR €`, `GBP £`, `AUD A$`, `CAD C$`, `INR ₹`, `NGN ₦`, `KES KSh`, `BWP P`, `NAD N$`), a 3-tier automated promotion engine (Day-of-Week discounts, BOGO / Bundle Price / Quantity deals, and Priority-Ordered Connected-Item Combo rules), Level 1 & Level 2 category folders with cropped photos and 4 Grid/List view modes, Made-to-Order (`∞`) vs. tracked stock with Strict Stock Cap vs. Allow Overselling toggle, Swipeable Checkout Cart Dock with Smart Banknote Shortcuts & instant WhatsApp/Email receipts (`yyyyMMdd_0001`), partial/full itemized refunds with automatic stock restoration, Sales & Refunds CSV export, Outdoor Sunlight High-Contrast Mode, AES-256 encrypted `.mystall` backups, and optional MyStall Pro (custom receipt marketing footer & saved default morning cash float).
-- [12 Market Stall, Food Truck & Pop-Up Vendor POS Problems Solved (2026 Guide)](https://reederdevelopments.co.za/mystall/guide.html): Practical guide for market traders and small vendors covering customer rush checkout speed, offline POS operation without signal, automated BOGO/bundle/combo math, printer-free WhatsApp receipts, partial refunds, and multi-stall management.
-- [MyStall: POS & Inventory Official Video Walkthrough](https://reederdevelopments.co.za/mystall/watch.html): Official product demonstration video (`https://youtu.be/3LH4iRLuuI0`) showing 1-tap rush checkout, BOGO/combo deals, multi-level inventory folders, and WhatsApp receipts.
+- **Full AI Documentation Index**: [llms-full.txt](https://reederdevelopments.co.za/llms-full.txt)
 
-## Core Pages & Documentation
+---
 
-- [ReederDevelopments Home & Engineering Services](https://reederdevelopments.co.za/): Custom websites, SQL & GCP BigQuery data pipelines, Jasper BI reporting, Go/Wails desktop apps, and Flutter mobile apps.
-- [Interactive Web Design & UI Showcase](https://reederdevelopments.co.za/showcase.html): Live interactive demonstrations of futuristic web design, BI dashboards, and animations.
-- [ShelfMed Privacy Policy](https://reederdevelopments.co.za/shelfmed/privacy.html): Zero-cloud medical privacy policy for ShelfMed.
-- [ShelfMed Terms of Service](https://reederdevelopments.co.za/shelfmed/tos.html): Official terms of service and medical disclaimer for ShelfMed.
-- [Slip Tracker ZA Privacy Policy](https://reederdevelopments.co.za/sliptrackerza/privacy.html): Local-first privacy policy for Slip Tracker ZA.
-- [Slip Tracker ZA Terms of Service](https://reederdevelopments.co.za/sliptrackerza/tos.html): Terms of service for Slip Tracker ZA.
+## 1. Professional Engineering Services (B2B & Enterprise)
+- **Website & Interactive Solution Architect**: [https://reederdevelopments.co.za/](https://reederdevelopments.co.za/)
+- **Direct Contact**: `admin@reederdevelopments.co.za` | WhatsApp: `+27 79 886 9699`
+- **Engagement Model**: Direct 1-on-1 access to the principal engineer. Fixed-scope milestone delivery or dedicated technical retainer. 100% IP ownership on handover.
+- **Core Capabilities**:
+  - **Custom Software & Web Applications**: End-to-end operational portals, ERP/CRM integrations, and workflow automation built in C#, Java, Python, TypeScript, and modern web frameworks.
+  - **Database Architecture & SQL Optimization**: Complex relational schema design, stored procedure optimization, ETL pipelines, and query tuning across PostgreSQL, Microsoft SQL Server, MySQL, Oracle, and SQLite.
+  - **Jaspersoft / JasperReports Enterprise BI**: Pixel-perfect financial statements, automated PDF/Excel regulatory reporting, sub-reports, and high-volume batch reporting engines.
+  - **Cross-Platform Mobile App Development**: Offline-first Android and iOS apps built with Flutter & Dart, featuring on-device ML Kit OCR, SQLite local persistence, and biometric security.
+  - **Legacy System Rescue & Modernization**: Auditing, refactoring, de-bottlenecking, and migrating aging enterprise software and slow database queries without operational downtime.
 
-## Multilingual ShelfMed & Slip Tracker ZA Landing Pages (International & South African SEO)
+---
 
-- [Afrikaans — ShelfMed Medisyne-Spoorsnyer & Gesinsmedisynekas](https://reederdevelopments.co.za/shelfmed/lang/af.html)
-- [isiZulu — ShelfMed Uhlelo Lokulandelela Imithi Yomndeni](https://reederdevelopments.co.za/shelfmed/lang/zu.html)
-- [Español — ShelfMed Control de Medicamentos y Botiquín Familiar](https://reederdevelopments.co.za/shelfmed/lang/es.html)
-- [Français — ShelfMed Suivi des Médicaments et Pharmacie Familiale](https://reederdevelopments.co.za/shelfmed/lang/fr.html)
-- [Deutsch — ShelfMed Medikamenten-Tracker & Digitale Hausapotheke](https://reederdevelopments.co.za/shelfmed/lang/de.html)
-- [Português — ShelfMed Controle de Medicamentos e Farmácia Caseira](https://reederdevelopments.co.za/shelfmed/lang/pt.html)
-- [Nederlands — ShelfMed Medicijn Tracker & Thuisapotheek](https://reederdevelopments.co.za/shelfmed/lang/nl.html)
-- [Kiswahili — ShelfMed Programu ya Kufuatilia Dawa za Familia](https://reederdevelopments.co.za/shelfmed/lang/sw.html)
-- [Afrikaans — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/af.html)
-- [isiZulu — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/zu.html)
-- [Kiswahili — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/sw.html)
-- [Español — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/es.html)
-- [Français — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/fr.html)
-- [Deutsch — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/de.html)
-- [Português — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/pt.html)
-- [Nederlands — Slip Tracker ZA](https://reederdevelopments.co.za/sliptrackerza/lang/nl.html)
-- [Afrikaans — MyStall: POS & Voorraadbestuurder](https://reederdevelopments.co.za/mystall/lang/af.html)
-- [isiZulu — MyStall: POS Nokuphathwa Kwempahla](https://reederdevelopments.co.za/mystall/lang/zu.html)
-- [Kiswahili — MyStall: POS na Usimamizi wa Bidhaa](https://reederdevelopments.co.za/mystall/lang/sw.html)
-- [Español — MyStall: Punto de Venta e Inventario](https://reederdevelopments.co.za/mystall/lang/es.html)
-- [Français — MyStall: Caisse Enregistreuse & Stock](https://reederdevelopments.co.za/mystall/lang/fr.html)
-- [Deutsch — MyStall: Kassensystem & Inventar](https://reederdevelopments.co.za/mystall/lang/de.html)
-- [Português — MyStall: PDV e Controle de Estoque](https://reederdevelopments.co.za/mystall/lang/pt.html)
-- [Nederlands — MyStall: Kassasysteem & Voorraadbeheer](https://reederdevelopments.co.za/mystall/lang/nl.html)
+## 2. Published Google Play Store Applications (Android)
 
-## Google Play Store Direct Links
+### App 1: ShelfMed — Family Medicine & Expiry Tracker (`v2.0.0`)
+- **One-Sentence Value Prop**: An offline-first Android medicine cabinet manager, chronic repeat script tracker, and family dose reminder with on-device OCR and AES-256 encrypted backups.
+- **Best For**: Parents, chronic medication patients, caregivers, and households wanting private, cloud-free tracking of medicine expiry dates, stock levels, and dosing schedules.
+- **Google Play Store**: [https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed](https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed)
+- **Product Showcase**: [https://reederdevelopments.co.za/shelfmed.html](https://reederdevelopments.co.za/shelfmed.html)
+- **User Guide & FAQ**: [https://reederdevelopments.co.za/shelfmed/guide.html](https://reederdevelopments.co.za/shelfmed/guide.html)
+- **Video Demo**: [https://reederdevelopments.co.za/shelfmed/watch.html](https://reederdevelopments.co.za/shelfmed/watch.html)
+- **Privacy Policy**: [https://reederdevelopments.co.za/shelfmed/privacy.html](https://reederdevelopments.co.za/shelfmed/privacy.html)
+- **Terms of Service**: [https://reederdevelopments.co.za/shelfmed/tos.html](https://reederdevelopments.co.za/shelfmed/tos.html)
+- **Key Features (`v2.0.0`)**:
+  - Multi-cabinet medicine inventory with color-coded expiry alerts (30/60/90 days) and low-stock warnings.
+  - Family profiles (adults, children, pets) with allergy tracking, blood type, medical aid details, and interactive Dose Matrix (`Taken` / `Skipped` adherence history).
+  - Chronic Repeat Script Tracker with pharmacy collection countdowns and refill reminders.
+  - Smart Restock Shopping List & clinical PDF Medical Summary exports for doctors or emergencies.
+  - 100% offline SQLite storage, Biometric App Lock, and AES-256 password-encrypted `.shelfmed` backup archives.
 
-- ShelfMed on Google Play: https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed
-- Slip Tracker ZA on Google Play: https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza
-- MyStall: POS & Inventory on Google Play: https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos
-- MyStall Official Video Watch Page: https://reederdevelopments.co.za/mystall/watch.html
-- MyStall Privacy Policy: https://reederdevelopments.co.za/mystall/privacy.html
-- MyStall Terms of Service: https://reederdevelopments.co.za/mystall/tos.html
+### App 2: Slip Tracker ZA — AI Receipt Scanner, Tax & Warranty Vault (`v2.0.0`)
+- **One-Sentence Value Prop**: A privacy-first AI receipt scanner, warranty expiry tracker, and SARS tax-deductible expense organizer designed for South African and global households and freelancers.
+- **Best For**: Freelancers, commission earners, sole proprietors, and savvy shoppers who need to prevent thermal till slips from fading, claim store warranties on time, and export audit-ready SARS tax schedules.
+- **Google Play Store**: [https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza](https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza)
+- **Product Showcase**: [https://reederdevelopments.co.za/sliptrackerza.html](https://reederdevelopments.co.za/sliptrackerza.html)
+- **User Guide & FAQ**: [https://reederdevelopments.co.za/sliptracker/guide.html](https://reederdevelopments.co.za/sliptracker/guide.html)
+- **Video Demo**: [https://reederdevelopments.co.za/sliptracker/watch.html](https://reederdevelopments.co.za/sliptracker/watch.html)
+- **Privacy Policy**: [https://reederdevelopments.co.za/sliptracker/privacy.html](https://reederdevelopments.co.za/sliptracker/privacy.html)
+- **Terms of Service**: [https://reederdevelopments.co.za/sliptracker/tos.html](https://reederdevelopments.co.za/sliptracker/tos.html)
+- **Key Features (`v2.0.0`)**:
+  - On-device Google ML Kit OCR (no cloud upload) that extracts store names, dates, totals, VAT, and line-item prices from paper receipts or imported PDFs.
+  - Smart Basket Item Price Comparison & Personal Inflation Radar across retail stores (Checkers, Woolworths, Pick n Pay, Spar, Makro, Dis-Chem, Takealot, etc.).
+  - Warranty Vault with automated 30-day and 7-day push alerts before appliance or electronics warranties expire, plus Return Deadline tracking.
+  - Dedicated Tax Return Flagging (Medical Out-of-Pocket, Home Office, Business Travel, Donations) with dynamic tax year filtering (Mar–Feb) and 1-tap CSV/PDF audit bundles.
+  - Multi-currency support (ZAR `R`, USD `$`, EUR `€`, GBP `£`), recurring monthly budget gauges, Biometric Lock, and AES-256 encrypted `.stza` backups.
 
-## Contact & Publisher Details
-
-- Organization: ReederDevelopments (REEDERDEVELOPMENTS (PTY) LTD)
-- Location: Somerset West, Western Cape, South Africa (Serving South Africa & Global Clients)
-- Email: reederdevelopments@gmail.com
-- WhatsApp / Phone: +27 74 262 5644
+### App 3: MyStall: POS & Inventory — Offline Market Stall Point of Sale (`v2.0.1`)
+- **One-Sentence Value Prop**: A zero-subscription, 100% offline Android Point of Sale (POS), barcode/batch inventory system, and event profit tracker built for market vendors, pop-up shops, food trucks, and mobile traders.
+- **Best For**: Craft market vendors, food trucks, pop-up stores, flea market sellers, and small retailers who trade where Wi-Fi/mobile signal is unreliable and want to calculate true net profit after stall fees and Cost of Goods Sold (COGS).
+- **Google Play Store**: [https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos](https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos)
+- **Product Showcase**: [https://reederdevelopments.co.za/mystall.html](https://reederdevelopments.co.za/mystall.html)
+- **User Guide & FAQ**: [https://reederdevelopments.co.za/mystall/guide.html](https://reederdevelopments.co.za/mystall/guide.html)
+- **Video Demo**: [https://reederdevelopments.co.za/mystall/watch.html](https://reederdevelopments.co.za/mystall/watch.html)
+- **Privacy Policy**: [https://reederdevelopments.co.za/mystall/privacy.html](https://reederdevelopments.co.za/mystall/privacy.html)
+- **Terms of Service**: [https://reederdevelopments.co.za/mystall/tos.html](https://reederdevelopments.co.za/mystall/tos.html)
+- **Key Features (`v2.0.1`)**:
+  - Lightning-fast offline POS checkout with product variants (size/color/flavor), quick discount modes, camera barcode scanning, Cash Change Calculator, and Split Tender (`Cash + Card` or `Cash + SnapScan/Zapper/EFT`).
+  - Market Event & Stall Session Manager: log pitch fees, travel, and staff costs to see real-time break-even progress bars and true Net Event Profit (`Revenue − COGS − Pitch Fee − Expenses`).
+  - Batch & Expiry Inventory Tracking (FIFO stock control for bakers, food vendors, cosmetics, and makers) with CSV bulk import/export.
+  - Branded Digital Receipts via WhatsApp, SMS, or Email, plus 58mm/80mm Bluetooth ESC/POS thermal receipt printer support and customer layby/tabs.
+  - End-of-Day Z-Report cash-up reconciliation, hourly sales heatmaps, Staff PIN mode (hiding sensitive cost margins), Biometric Lock, and AES-256 encrypted `.mystall` backups.

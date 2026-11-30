@@ -163,6 +163,7 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="antialiased selection:bg-orange-500 selection:text-slate-950">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <!-- Scroll Progress Indicator -->
     <div id="scroll-progress"></div>
@@ -311,7 +312,11 @@
                                 <a href="mystall.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-white bg-orange-500/15 transition">
                                     <span><i class="fa-solid fa-cash-register text-orange-400 w-4 mr-1"></i>App Overview</span>
                                 </a>
-                                <a href="mystall/watch.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-emerald-300 hover:text-white hover:bg-orange-500/15 transition">
+                                <button type="button" data-qr-app="mystallpos" class="w-full sm:w-auto px-5 py-4 text-sm font-bold glass-card hover:bg-slate-800/80 rounded-2xl border border-orange-500/40 hover:border-orange-400 text-orange-300 transition-all duration-300 text-center flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-qrcode text-lg"></i> Scan QR for Phone
+                        </button>
+
+                        <a href="mystall/watch.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-emerald-300 hover:text-white hover:bg-orange-500/15 transition">
                                     <span><i class="fa-solid fa-circle-play text-emerald-400 w-4 mr-1"></i>Watch Video Demo</span>
                                 </a>
                                 <a href="mystall/guide.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-cyan-300 hover:text-white hover:bg-orange-500/15 transition">
@@ -423,6 +428,8 @@
         </div>
     </header>
 
+    <main id="main-content">
+
     <!-- ==========================================================================
          MYSTALL POS HERO SECTION
          ========================================================================== -->
@@ -479,7 +486,7 @@
 
                     <!-- Primary Action Buttons -->
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
-                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos" target="_blank" rel="noopener" class="w-full sm:w-auto btn-cyber px-8 py-4 text-base font-extrabold text-slate-950 bg-gradient-to-r from-[#FF6B35] via-amber-400 to-[#00A8CC] rounded-2xl transition-all duration-300 transform hover:-translate-y-1 text-center shadow-[0_10px_30px_-5px_rgba(255,107,53,0.45)] flex items-center justify-center gap-3">
+                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=mystallpos_mystall" target="_blank" rel="noopener" class="w-full sm:w-auto btn-cyber px-8 py-4 text-base font-extrabold text-slate-950 bg-gradient-to-r from-[#FF6B35] via-amber-400 to-[#00A8CC] rounded-2xl transition-all duration-300 transform hover:-translate-y-1 text-center shadow-[0_10px_30px_-5px_rgba(255,107,53,0.45)] flex items-center justify-center gap-3">
                             <i class="fa-brands fa-google-play text-2xl"></i>
                             <div class="text-left leading-tight">
                                 <div class="text-[10px] uppercase tracking-wider font-mono opacity-80">Download Free On</div>
@@ -1039,6 +1046,8 @@
     <!-- ==========================================================================
          FOOTER
          ========================================================================== -->
+        </main>
+
     <footer class="bg-slate-950/95 border-t border-slate-800/80 pt-16 pb-12 text-slate-400 text-sm relative z-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-12 border-b border-slate-800/80">
@@ -1075,21 +1084,21 @@
                 <div class="md:col-span-3 space-y-3">
                     <h4 class="text-xs font-mono font-bold text-white uppercase tracking-wider">Play Store Apps</h4>
                     <div class="flex flex-col gap-2 pt-1 text-xs">
-                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos" target="_blank" rel="noopener" class="bg-slate-900 border border-orange-500/40 px-3 py-2 rounded-xl text-orange-300 hover:border-orange-400 transition flex items-center justify-between">
+                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=mystallpos_mystall" target="_blank" rel="noopener" class="bg-slate-900 border border-orange-500/40 px-3 py-2 rounded-xl text-orange-300 hover:border-orange-400 transition flex items-center justify-between">
                             <span class="flex items-center gap-2">
                                 <img src="images/mystall-icon.png" alt="MyStall POS" class="w-5 h-5 rounded-md bg-white p-0.5">
                                 <span>MyStall: POS &amp; Inventory</span>
                             </span>
                             <i class="fa-brands fa-google-play"></i>
                         </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza" target="_blank" rel="noopener" class="bg-slate-900 border border-slate-800 px-3 py-2 rounded-xl text-emerald-300 hover:border-emerald-400 transition flex items-center justify-between">
+                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=sliptrackerza_mystall" target="_blank" rel="noopener" class="bg-slate-900 border border-slate-800 px-3 py-2 rounded-xl text-emerald-300 hover:border-emerald-400 transition flex items-center justify-between">
                             <span class="flex items-center gap-2">
                                 <img src="images/sliptrackerza-icon.png" alt="Slip Tracker ZA" class="w-5 h-5 rounded-md">
                                 <span>Slip Tracker ZA</span>
                             </span>
                             <i class="fa-brands fa-google-play"></i>
                         </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed" target="_blank" rel="noopener" class="bg-slate-900 border border-slate-800 px-3 py-2 rounded-xl text-cyan-300 hover:border-cyan-400 transition flex items-center justify-between">
+                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=shelfmed_mystall" target="_blank" rel="noopener" class="bg-slate-900 border border-slate-800 px-3 py-2 rounded-xl text-cyan-300 hover:border-cyan-400 transition flex items-center justify-between">
                             <span class="flex items-center gap-2">
                                 <img src="images/shelfmed-icon.png" alt="ShelfMed" class="w-5 h-5 rounded-md">
                                 <span>ShelfMed</span>
@@ -1109,7 +1118,7 @@
     </footer>
 
     <!-- Interactive Effects Script -->
-    <script src="js/effects.js"></script>
+    <script src="js/effects.js" defer></script>
     <script>
         function switchMyStallScreen(index) {
             const screens = document.querySelectorAll('.sim-screen');

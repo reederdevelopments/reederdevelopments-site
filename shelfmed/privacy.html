@@ -89,6 +89,7 @@
     </script>
 </head>
 <body class="antialiased text-slate-200 selection:bg-cyan-500 selection:text-slate-950">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <div id="scroll-progress"></div>
     <div id="cursor-glow"></div>
@@ -345,7 +346,7 @@
         </div>
     </header>
 
-    <main class="relative pt-28 pb-24 z-10">
+    <main id="main-content" class="relative pt-28 pb-24 z-10">
         <div class="absolute top-20 left-1/3 w-[500px] h-[500px] bg-[#227C9D]/20 rounded-full blur-[140px] pointer-events-none"></div>
 
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
@@ -457,7 +458,7 @@
                 <a href="guide.html" class="text-cyan-400 hover:underline">10 Problems Guide</a>
                 <a href="privacy.html" class="text-emerald-400 font-bold hover:underline">Privacy Policy</a>
                 <a href="tos.html" class="text-cyan-400 hover:underline">Terms of Service</a>
-                <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed" target="_blank" rel="noopener" class="text-emerald-400 hover:underline">Google Play Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=shelfmed_shelfmed_privacy" target="_blank" rel="noopener" class="text-emerald-400 hover:underline">Google Play Store</a>
             </div>
         </div>
     </footer>
@@ -510,6 +511,6 @@
             setPolicyLang(initial);
         });
     </script>
-    <script src="../js/effects.js"></script>
+    <script src="../js/effects.js" defer></script>
 </body>
 </html>
