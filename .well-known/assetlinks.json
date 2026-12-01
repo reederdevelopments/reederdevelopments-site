@@ -1,31 +1,46 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.reederdevelopments.shelfmed",
-      "sha256_cert_fingerprints": [
-        "A1:15:07:17:36:B2:37:CD:D9:7A:50:B0:22:FF:4F:13:93:CA:D1:C5:F1:C4:62:06:D7:0C:1F:BD:7A:78:44:F9"
-      ]
-    }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.reederdevelopments.sliptrackerza",
-      "sha256_cert_fingerprints": [
-        "AF:77:CE:DC:93:1A:D2:6E:B1:3F:98:6B:FD:53:88:C6:18:61:2F:3F:33:10:EA:26:40:84:0B:67:99:A3:83:2B"
-      ]
-    }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.reederdevelopments.mystallpos",
       "sha256_cert_fingerprints": [
-        "93:70:C9:E4:B4:BE:6A:F3:09:0C:76:11:CF:3B:91:50:E3:E1:89:2D:A5:44:A4:88:78:D3:2E:FF:F9:81:81:1D"
+        "93:70:C9:E4:B4:BE:6A:F3:09:0C:76:11:CF:3B:91:50:E3:E1:89:2D:A5:44:A4:88:78:D3:2E:FF:F9:81:81:1D",
+        "13:7B:EF:A1:08:70:81:98:20:29:20:45:B8:9B:3F:61:3E:75:69:61:86:5F:4F:52:B1:FA:62:25:FB:4D:55:21",
+        "2E:79:19:F7:84:DC:FD:9D:1F:A0:7E:72:CC:71:F4:93:17:97:F2:41:38:75:9B:D1:56:42:25:17:85:CF:34:5C"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.reederdevelopments.shelfmed",
+      "sha256_cert_fingerprints": [
+        "A1:15:07:17:36:B2:37:CD:D9:7A:50:B0:22:FF:4F:13:93:CA:D1:C5:F1:C4:62:06:D7:0C:1F:BD:7A:78:44:F9",
+        "D1:C6:A4:F1:03:D4:C2:76:E0:35:61:C6:43:B0:56:4E:D6:30:0B:B6:5B:0D:2D:46:D3:B8:08:71:04:78:41:C3",
+        "E2:D4:AE:3A:FA:37:2E:DA:F2:31:EF:EC:09:71:79:72:BA:06:B8:CC:82:A0:7E:5F:CC:1A:62:74:AE:27:46:D6"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.reederdevelopments.sliptrackerza",
+      "sha256_cert_fingerprints": [
+        "AF:77:CE:DC:93:1A:D2:6E:B1:3F:98:6B:FD:53:88:C6:18:61:2F:3F:33:10:EA:26:40:84:0B:67:99:A3:83:2B",
+        "32:95:9C:88:48:5C:9B:F7:15:87:92:B1:8A:49:BA:4F:99:B1:A2:72:E5:52:21:89:0C:FD:D3:51:BE:0A:CB:32",
+        "1C:BD:16:61:F1:63:9B:0B:30:6D:5B:79:1E:69:31:DA:27:1D:DE:6A:20:D4:B1:E5:FE:56:DD:B2:2D:D3:70:4F"
       ]
     }
   }
