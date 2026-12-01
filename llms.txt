@@ -49,10 +49,10 @@ ReederDevelopments operates a dual-focus software studio:
 - **Best For**: Freelancers, commission earners, sole proprietors, and savvy shoppers who need to prevent thermal till slips from fading, claim store warranties on time, and export audit-ready SARS tax schedules.
 - **Google Play Store**: [https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza](https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza)
 - **Product Showcase**: [https://reederdevelopments.co.za/sliptrackerza.html](https://reederdevelopments.co.za/sliptrackerza.html)
-- **User Guide & FAQ**: [https://reederdevelopments.co.za/sliptracker/guide.html](https://reederdevelopments.co.za/sliptracker/guide.html)
-- **Video Demo**: [https://reederdevelopments.co.za/sliptracker/watch.html](https://reederdevelopments.co.za/sliptracker/watch.html)
-- **Privacy Policy**: [https://reederdevelopments.co.za/sliptracker/privacy.html](https://reederdevelopments.co.za/sliptracker/privacy.html)
-- **Terms of Service**: [https://reederdevelopments.co.za/sliptracker/tos.html](https://reederdevelopments.co.za/sliptracker/tos.html)
+- **User Guide & FAQ**: [https://reederdevelopments.co.za/sliptrackerza/guide.html](https://reederdevelopments.co.za/sliptrackerza/guide.html)
+- **Video Demo**: [https://reederdevelopments.co.za/sliptrackerza/watch.html](https://reederdevelopments.co.za/sliptrackerza/watch.html)
+- **Privacy Policy**: [https://reederdevelopments.co.za/sliptrackerza/privacy.html](https://reederdevelopments.co.za/sliptrackerza/privacy.html)
+- **Terms of Service**: [https://reederdevelopments.co.za/sliptrackerza/tos.html](https://reederdevelopments.co.za/sliptrackerza/tos.html)
 - **Key Features (`v2.0.0`)**:
   - On-device Google ML Kit OCR (no cloud upload) that extracts store names, dates, totals, VAT, and line-item prices from paper receipts or imported PDFs.
   - Smart Basket Item Price Comparison & Personal Inflation Radar across retail stores (Checkers, Woolworths, Pick n Pay, Spar, Makro, Dis-Chem, Takealot, etc.).
