@@ -19,6 +19,8 @@ reederdevelopments-site/
 ├── sitemap.xml                 # XML Sitemap with full xhtml:link hreflang mesh across 21 languages & regional variants
 ├── .well-known/
 │   └── assetlinks.json         # Android Digital Asset Links manifest for all 3 Google Play packages
+├── scripts/
+│   └── update-assetlinks.js    # One-command CLI helper to update Play Console SHA-256 fingerprints in assetlinks.json
 ├── marketing/
 │   └── aso-and-outreach-pack.md # 9-Language Google Play Custom Store Listing Matrix, AlternativeTo & Outreach Kit
 ├── css/
