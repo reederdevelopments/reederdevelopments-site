@@ -47,198 +47,308 @@
 
     <!-- Comprehensive Structured Data (JSON-LD): Article, MobileApplication, ItemList, HowTo, FAQPage & BreadcrumbList -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Article",
+      "@id": "https://reederdevelopments.co.za/shelfmed/guide.html#article",
+      "headline": "The Complete Family Medicine Tracking Guide: 10 Common Medication Problems & How ShelfMed Solves Them",
+      "description": "An in-depth research guide into the 10 biggest reasons households struggle with expired medicines, caregiver double-dosing, cloud privacy risks, shift-work schedules, and subscription paywalls—and how ShelfMed v2.0.0 combines a home medicine cabinet inventory with a smart family dosage tracker.",
+      "image": "https://reederdevelopments.co.za/images/shelfmed-feature.png",
+      "datePublished": "2026-11-12T08:00:00+02:00",
+      "dateModified": "2026-11-29T08:55:00+02:00",
+      "author": {
+        "@type": "Organization",
+        "name": "ReederDevelopments",
+        "url": "https://reederdevelopments.co.za/",
+        "@id": "https://reederdevelopments.co.za/#organization",
+        "sameAs": [
+          "https://github.com/reederdevelopments",
+          "https://www.linkedin.com/company/reederdevelopments",
+          "https://www.youtube.com/@ReederDev",
+          "https://www.facebook.com/profile.php?id=61595062584720",
+          "https://www.instagram.com/reederdevelopments/",
+          "https://wa.me/27742625644",
+          "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+          "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
+          "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ReederDevelopments",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://reederdevelopments.co.za/images/ReederDevLogo.jpeg"
+        }
+      },
+      "mainEntityOfPage": "https://reederdevelopments.co.za/shelfmed/guide.html",
+      "about": [
         {
-          "@type": "Article",
-          "@id": "https://reederdevelopments.co.za/shelfmed/guide.html#article",
-          "headline": "The Complete Family Medicine Tracking Guide: 10 Common Medication Problems & How ShelfMed Solves Them",
-          "description": "An in-depth research guide into the 10 biggest reasons households struggle with expired medicines, caregiver double-dosing, cloud privacy risks, shift-work schedules, and subscription paywalls—and how ShelfMed v2.0.0 combines a home medicine cabinet inventory with a smart family dosage tracker.",
-          "image": "https://reederdevelopments.co.za/images/shelfmed-feature.png",
-          "datePublished": "2026-11-12T08:00:00+02:00",
-          "dateModified": "2026-11-29T08:55:00+02:00",
-          "author": {
-            "@type": "Organization",
-            "name": "ReederDevelopments",
-            "url": "https://reederdevelopments.co.za/"
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": "ReederDevelopments",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://reederdevelopments.co.za/images/ReederDevLogo.jpeg"
-            }
-          },
-          "mainEntityOfPage": "https://reederdevelopments.co.za/shelfmed/guide.html",
-          "about": [
-            { "@type": "Thing", "name": "Medication Tracking App" },
-            { "@type": "Thing", "name": "Family Medicine Cabinet Inventory" },
-            { "@type": "Thing", "name": "Medicine Expiration Date Tracking" },
-            { "@type": "Thing", "name": "Medication Adherence & Dosage Log" }
-          ]
+          "@type": "Thing",
+          "name": "Medication Tracking App"
         },
         {
-          "@type": "MobileApplication",
-          "@id": "https://reederdevelopments.co.za/shelfmed.html#app",
-          "name": "ShelfMed: Medicine Tracker",
-          "alternateName": ["ShelfMed", "ShelfMed Medicine Tracking App", "ShelfMed Family Medicine Log"],
-          "operatingSystem": "Android 7.0+",
-          "applicationCategory": "MedicalApplication",
-          "applicationSubCategory": "Medication Tracker & Home Medicine Cabinet Organizer",
-          "softwareVersion": "2.0.0",
-          "description": "Privacy-first, offline-capable family medicine cabinet and dosage tracker. Features AI OCR medicine box scanning, GS1 DataMatrix & barcode lookup, 190+ South African (SAHPRA S0-S6) & global OpenFDA medicines, duplicate active ingredient warnings, FEFO stock deduction, and AES-256 encrypted QR peer-to-peer family sync.",
-          "url": "https://reederdevelopments.co.za/shelfmed.html",
-          "installUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
-          "downloadUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
-          "image": "https://reederdevelopments.co.za/images/shelfmed-icon.png",
-          "screenshot": "https://reederdevelopments.co.za/images/shelfmed-feature.png",
-          "featureList": [
-            "AI OCR Medicine Box & Label Scanner with Manual Cropper",
-            "GS1 DataMatrix & Barcode Expiry/Batch Extraction",
-            "190+ Offline South African Medicines (SAHPRA S0-S6) + OpenFDA & WHO INN Lookup",
-            "Duplicate Active Ingredient Overdose Warnings (e.g. Paracetamol overlap)",
-            "FEFO (First-Expired, First-Out) Automatic Stock Deduction",
-            "Once Opened (PAO) Shelf-Life Tracking for Syrups & Eye Drops",
-            "AES-256 Encrypted Peer-to-Peer QR Family Sync (Zero Cloud Servers)",
-            "Once-off, Daily, and Weekly Medication Reminders with Fractional Doses (0.5 tablet, 2.5 ml)",
-            "Parent PIN Lock & Family Allergy Safety Checks",
-            "Doctor Visit PDF/CSV Export & 24/7 Emergency Poison Helpline Directory"
-          ],
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "ZAR",
-            "availability": "https://schema.org/InStock"
-          },
-          "author": {
-            "@type": "Organization",
-            "name": "ReederDevelopments",
-            "url": "https://reederdevelopments.co.za/"
+          "@type": "Thing",
+          "name": "Family Medicine Cabinet Inventory"
+        },
+        {
+          "@type": "Thing",
+          "name": "Medicine Expiration Date Tracking"
+        },
+        {
+          "@type": "Thing",
+          "name": "Medication Adherence & Dosage Log"
+        }
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://reederdevelopments.co.za/shelfmed.html#app",
+      "name": "ShelfMed: Medicine Tracker",
+      "alternateName": [
+        "ShelfMed",
+        "ShelfMed Medicine Tracking App",
+        "ShelfMed Family Medicine Log"
+      ],
+      "operatingSystem": "Android 7.0+",
+      "applicationCategory": "MedicalApplication",
+      "applicationSubCategory": "Medication Tracker & Home Medicine Cabinet Organizer",
+      "softwareVersion": "2.0.0",
+      "description": "Privacy-first, offline-capable family medicine cabinet and dosage tracker. Features AI OCR medicine box scanning, GS1 DataMatrix & barcode lookup, 190+ South African (SAHPRA S0-S6) & global OpenFDA medicines, duplicate active ingredient warnings, FEFO stock deduction, and AES-256 encrypted QR peer-to-peer family sync.",
+      "url": "https://reederdevelopments.co.za/shelfmed.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+      "image": "https://reederdevelopments.co.za/images/shelfmed-icon.png",
+      "screenshot": "https://reederdevelopments.co.za/images/shelfmed-feature.png",
+      "featureList": [
+        "AI OCR Medicine Box & Label Scanner with Manual Cropper",
+        "GS1 DataMatrix & Barcode Expiry/Batch Extraction",
+        "190+ Offline South African Medicines (SAHPRA S0-S6) + OpenFDA & WHO INN Lookup",
+        "Duplicate Active Ingredient Overdose Warnings (e.g. Paracetamol overlap)",
+        "FEFO (First-Expired, First-Out) Automatic Stock Deduction",
+        "Once Opened (PAO) Shelf-Life Tracking for Syrups & Eye Drops",
+        "AES-256 Encrypted Peer-to-Peer QR Family Sync (Zero Cloud Servers)",
+        "Once-off, Daily, and Weekly Medication Reminders with Fractional Doses (0.5 tablet, 2.5 ml)",
+        "Parent PIN Lock & Family Allergy Safety Checks",
+        "Doctor Visit PDF/CSV Export & 24/7 Emergency Poison Helpline Directory"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "ReederDevelopments",
+        "url": "https://reederdevelopments.co.za/",
+        "@id": "https://reederdevelopments.co.za/#organization",
+        "sameAs": [
+          "https://github.com/reederdevelopments",
+          "https://www.linkedin.com/company/reederdevelopments",
+          "https://www.youtube.com/@ReederDev",
+          "https://www.facebook.com/profile.php?id=61595062584720",
+          "https://www.instagram.com/reederdevelopments/",
+          "https://wa.me/27742625644",
+          "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+          "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
+          "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos"
+        ]
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "10 Biggest Household Medicine Tracking Problems Solved by ShelfMed",
+      "numberOfItems": 10,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Caregiver Double-Dosing & Active Ingredient Overlap (Panado / Calpol / Nurofen)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pill Reminder Apps Ignore Physical Medicine Cabinets & Expiry Dates"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Subscription Paywall Backlash (Free Medisafe Alternative)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Cloud Medical Privacy & Forced Account Sign-Ups"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Tedious Manual Typing & US-Only Drug Databases"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Emergency & Doctor Visit Unpreparedness (24-48h Intake Log & Poison Control)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Once Opened (PAO) Liquid Syrup Expiry, Fractional Doses & Parent PIN Safety"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Past-Midnight & Shift-Work Dosage Rollover Glitches"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Elderly Parent & Chronic Polypharmacy Caregiver Coordination"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Travel, Load-Shedding & Offline First-Aid Kit Readiness"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Track Family Medications and Expiry Dates Offline with ShelfMed",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Scan Your Medicine Cabinet Boxes",
+          "text": "Use ShelfMed's on-device AI OCR camera cropper or GS1 DataMatrix barcode scanner to automatically capture medicine names, SAHPRA schedules (S0-S6), quantities, and expiry dates."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Link Family Devices via Encrypted QR Code",
+          "text": "Create profiles for children, adults, or elderly parents and scan an AES-256 encrypted QR code to sync your cabinet and dose logs peer-to-peer across household phones without a cloud account."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Log Doses & Receive Smart Reminders",
+          "text": "Set Once-off, Daily, or Weekly reminders. When you log a dose, ShelfMed checks for duplicate active ingredients and allergies, then automatically deducts from the earliest-expiring bottle first (FEFO)."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://reederdevelopments.co.za/shelfmed/guide.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the best free medicine tracking app that also tracks expiration dates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ShelfMed is an all-in-one family medicine cabinet and dosage tracking app for Android that tracks both daily medication doses and physical cabinet expiration dates. Unlike standard pill reminder apps that only trigger alarms, ShelfMed tracks remaining tablets or milliliters, alerts you before medications expire, and uses FEFO (First-Expired, First-Out) logic to automatically deduct doses from your earliest-expiring bottle."
           }
         },
         {
-          "@type": "ItemList",
-          "name": "10 Biggest Household Medicine Tracking Problems Solved by ShelfMed",
-          "numberOfItems": 10,
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Caregiver Double-Dosing & Active Ingredient Overlap (Panado / Calpol / Nurofen)" },
-            { "@type": "ListItem", "position": 2, "name": "Pill Reminder Apps Ignore Physical Medicine Cabinets & Expiry Dates" },
-            { "@type": "ListItem", "position": 3, "name": "Subscription Paywall Backlash (Free Medisafe Alternative)" },
-            { "@type": "ListItem", "position": 4, "name": "Cloud Medical Privacy & Forced Account Sign-Ups" },
-            { "@type": "ListItem", "position": 5, "name": "Tedious Manual Typing & US-Only Drug Databases" },
-            { "@type": "ListItem", "position": 6, "name": "Emergency & Doctor Visit Unpreparedness (24-48h Intake Log & Poison Control)" },
-            { "@type": "ListItem", "position": 7, "name": "Once Opened (PAO) Liquid Syrup Expiry, Fractional Doses & Parent PIN Safety" },
-            { "@type": "ListItem", "position": 8, "name": "Past-Midnight & Shift-Work Dosage Rollover Glitches" },
-            { "@type": "ListItem", "position": 9, "name": "Elderly Parent & Chronic Polypharmacy Caregiver Coordination" },
-            { "@type": "ListItem", "position": 10, "name": "Travel, Load-Shedding & Offline First-Aid Kit Readiness" }
-          ]
+          "@type": "Question",
+          "name": "What is the best free offline alternative to Medisafe without a monthly subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ShelfMed is designed as a privacy-first, offline-capable alternative to subscription-locked pill trackers. It requires zero cloud accounts, stores all family medical records locally in an encrypted SQLite database, and lets you sync across household phones for free using AES-256 encrypted QR peer-to-peer sync."
+          }
         },
         {
-          "@type": "HowTo",
-          "name": "How to Track Family Medications and Expiry Dates Offline with ShelfMed",
-          "step": [
-            {
-              "@type": "HowToStep",
-              "position": 1,
-              "name": "Scan Your Medicine Cabinet Boxes",
-              "text": "Use ShelfMed's on-device AI OCR camera cropper or GS1 DataMatrix barcode scanner to automatically capture medicine names, SAHPRA schedules (S0-S6), quantities, and expiry dates."
-            },
-            {
-              "@type": "HowToStep",
-              "position": 2,
-              "name": "Link Family Devices via Encrypted QR Code",
-              "text": "Create profiles for children, adults, or elderly parents and scan an AES-256 encrypted QR code to sync your cabinet and dose logs peer-to-peer across household phones without a cloud account."
-            },
-            {
-              "@type": "HowToStep",
-              "position": 3,
-              "name": "Log Doses & Receive Smart Reminders",
-              "text": "Set Once-off, Daily, or Weekly reminders. When you log a dose, ShelfMed checks for duplicate active ingredients and allergies, then automatically deducts from the earliest-expiring bottle first (FEFO)."
-            }
-          ]
+          "@type": "Question",
+          "name": "How can parents prevent accidental double-dosing of Panado, Calpol, or Nurofen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Accidental double-dosing often happens at night when tired parents don't realize another caregiver already gave a dose, or when mixing brands that share the same active ingredient (such as Panado and Calpol, which both contain Paracetamol). ShelfMed solves both problems with instant peer-to-peer family dose syncing and automatic Duplicate Active Ingredient Warnings before you log a dose."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://reederdevelopments.co.za/shelfmed/guide.html#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is the best free medicine tracking app that also tracks expiration dates?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "ShelfMed is an all-in-one family medicine cabinet and dosage tracking app for Android that tracks both daily medication doses and physical cabinet expiration dates. Unlike standard pill reminder apps that only trigger alarms, ShelfMed tracks remaining tablets or milliliters, alerts you before medications expire, and uses FEFO (First-Expired, First-Out) logic to automatically deduct doses from your earliest-expiring bottle."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the best free offline alternative to Medisafe without a monthly subscription?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "ShelfMed is designed as a privacy-first, offline-capable alternative to subscription-locked pill trackers. It requires zero cloud accounts, stores all family medical records locally in an encrypted SQLite database, and lets you sync across household phones for free using AES-256 encrypted QR peer-to-peer sync."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How can parents prevent accidental double-dosing of Panado, Calpol, or Nurofen?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Accidental double-dosing often happens at night when tired parents don't realize another caregiver already gave a dose, or when mixing brands that share the same active ingredient (such as Panado and Calpol, which both contain Paracetamol). ShelfMed solves both problems with instant peer-to-peer family dose syncing and automatic Duplicate Active Ingredient Warnings before you log a dose."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is there a medicine tracker app that recognizes South African medicines and SAHPRA schedules?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. ShelfMed includes a built-in offline catalog of over 190 South African medications (including SAHPRA Schedules S0 to S6, local OTC syrups, and prescription generics) alongside global OpenFDA and WHO INN clinical lookups, plus an on-device Google ML Kit OCR box scanner."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do I track 'Once Opened' (PAO) expiry dates on liquid syrups and eye drops?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Liquid antibiotic suspensions, pediatric syrups, and eye drops often expire 14 to 30 days after opening even if the printed box expiry date is years away. ShelfMed tracks both the manufacturer expiry date and the 'Once Opened' (PAO) countdown automatically."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Are medication tracking apps safe for medical privacy?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Many cloud-based pill trackers upload your prescription list and health conditions to external servers. ShelfMed follows a strict Zero-Cloud Medical Privacy architecture: your cabinet inventory, family profiles, and dosage history stay 100% on your device, with end-to-end AES-256 encryption when syncing directly between family devices."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Is there a medicine tracker app that recognizes South African medicines and SAHPRA schedules?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ShelfMed includes a built-in offline catalog of over 190 South African medications (including SAHPRA Schedules S0 to S6, local OTC syrups, and prescription generics) alongside global OpenFDA and WHO INN clinical lookups, plus an on-device Google ML Kit OCR box scanner."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "name": "Site Breadcrumbs",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://reederdevelopments.co.za/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "ShelfMed App",
-              "item": "https://reederdevelopments.co.za/shelfmed.html"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Medicine Tracking Guide & App Comparison",
-              "item": "https://reederdevelopments.co.za/shelfmed/guide.html"
-            }
-          ]
+          "@type": "Question",
+          "name": "How do I track 'Once Opened' (PAO) expiry dates on liquid syrups and eye drops?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Liquid antibiotic suspensions, pediatric syrups, and eye drops often expire 14 to 30 days after opening even if the printed box expiry date is years away. ShelfMed tracks both the manufacturer expiry date and the 'Once Opened' (PAO) countdown automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are medication tracking apps safe for medical privacy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many cloud-based pill trackers upload your prescription list and health conditions to external servers. ShelfMed follows a strict Zero-Cloud Medical Privacy architecture: your cabinet inventory, family profiles, and dosage history stay 100% on your device, with end-to-end AES-256 encryption when syncing directly between family devices."
+          }
         }
       ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "name": "Site Breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://reederdevelopments.co.za/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ShelfMed App",
+          "item": "https://reederdevelopments.co.za/shelfmed.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Medicine Tracking Guide & App Comparison",
+          "item": "https://reederdevelopments.co.za/shelfmed/guide.html"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://reederdevelopments.co.za/#organization",
+      "name": "ReederDevelopments",
+      "url": "https://reederdevelopments.co.za/",
+      "logo": "https://reederdevelopments.co.za/images/ReederDevLogo.jpeg",
+      "sameAs": [
+        "https://github.com/reederdevelopments",
+        "https://www.linkedin.com/company/reederdevelopments",
+        "https://www.youtube.com/@ReederDev",
+        "https://www.facebook.com/profile.php?id=61595062584720",
+        "https://www.instagram.com/reederdevelopments/",
+        "https://wa.me/27742625644",
+        "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+        "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
+        "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://reederdevelopments.co.za/#website",
+      "url": "https://reederdevelopments.co.za/",
+      "name": "ReederDevelopments",
+      "alternateName": "Reeder Developments",
+      "description": "ReederDevelopments is a South African & global software, web design, data engineering (GCP & SQL), Jasper BI reporting, Go/Wails desktop, and Flutter mobile app studio — official publisher of ShelfMed, Slip Tracker ZA & MyStall: POS & Inventory.",
+      "publisher": {
+        "@id": "https://reederdevelopments.co.za/#organization"
+      },
+      "inLanguage": "en-ZA"
     }
+  ]
+}
     </script>
 
     <!-- Tailwind CSS -->
@@ -1144,6 +1254,7 @@
     </footer>
 
     <!-- Interactive Effects Script -->
+    <script src="../js/seo-config.js" defer></script>
     <script src="../js/effects.js" defer></script>
     <script>
         function filterProblems(category, activeBtn) {

@@ -14,6 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initInteractiveArchitect();
     initDesktopQrModal();
     initAttributionAnalytics();
+    initCentralSeoAndSocialSync();
 });
 
 /* 1. Top Scroll Progress Bar */
@@ -541,3 +542,17 @@ function initAttributionAnalytics() {
         }
     }, { passive: true });
 }
+
+/* 12. Central SEO & Authority Profile Sync (js/seo-config.js) */
+function initCentralSeoAndSocialSync() {
+    const cfg = window.REEDER_SEO_CONFIG;
+    if (!cfg || typeof cfg.getActiveBadgeLinks !== 'function') return;
+
+    const badges = cfg.getActiveBadgeLinks();
+    document.querySelectorAll('[data-social-badges]').forEach(container => {
+        container.innerHTML = badges
+            .map(b => `<a href="${b.url}" target="_blank" rel="noopener noreferrer" aria-label="${b.label}" title="${b.label}" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 ${b.hoverClass} text-slate-400 flex items-center justify-center transition"><i class="${b.icon}"></i></a>`)
+            .join('');
+    });
+}
+

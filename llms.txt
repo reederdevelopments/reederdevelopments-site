@@ -75,3 +75,16 @@ ReederDevelopments operates a dual-focus software studio:
   - Batch & Expiry Inventory Tracking (FIFO stock control for bakers, food vendors, cosmetics, and makers) with CSV bulk import/export.
   - Branded Digital Receipts via WhatsApp, SMS, or Email, plus 58mm/80mm Bluetooth ESC/POS thermal receipt printer support and customer layby/tabs.
   - End-of-Day Z-Report cash-up reconciliation, hourly sales heatmaps, Staff PIN mode (hiding sensitive cost margins), Biometric Lock, and AES-256 encrypted `.mystall` backups.
+
+---
+
+## 3. Official Authority Profiles & Verified Directories (`sameAs`)
+- https://github.com/reederdevelopments
+- https://www.linkedin.com/company/reederdevelopments
+- https://www.youtube.com/@ReederDev
+- https://www.facebook.com/profile.php?id=61595062584720
+- https://www.instagram.com/reederdevelopments/
+- https://wa.me/27742625644
+- https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed
+- https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza
+- https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos

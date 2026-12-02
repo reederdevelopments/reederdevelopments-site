@@ -110,121 +110,167 @@
 
     <!-- Structured Data (JSON-LD) for MobileApplication, Breadcrumb & FAQPage -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "MobileApplication",
+      "@id": "https://reederdevelopments.co.za/mystall.html#app",
+      "name": "MyStall: POS & Inventory",
+      "operatingSystem": "Android",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Point of Sale & Inventory Management",
+      "softwareVersion": "2.0.1",
+      "url": "https://reederdevelopments.co.za/mystall.html",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos",
+      "image": "https://reederdevelopments.co.za/images/mystall-icon.png",
+      "description": "Offline-first Android Point-of-Sale (POS) and inventory management app built for market stalls, food trucks, craft vendors, spaza shops, and pop-up businesses. Features multi-stall PIN/Biometric profiles, 1-tap rush checkout, 3-tier automated discounts (day-of-week, BOGO/bundle quantity deals, connected item combos), WhatsApp/Email customer receipts, partial/full refunds with stock restoration, outdoor sunlight high-contrast mode, and AES-256 encrypted local backups.",
+      "featureList": [
+        "Stall Command Center with Today & All-Time Revenue, Average Basket, Cash vs. Card Bar & 1-Tap Rush Quick-Add",
+        "End-of-Day Cash-Up (Z-Report) with Opening Cash Float, Exact Total Cash in Till Box & 1-Tap WhatsApp/Email Share",
+        "5-Tab Stall Analytics Suite: Peak Rush Hour & Best Trading Day, Daily/Weekly/Monthly Sales Trends, Promo Deal ROI Leaderboard, Shelf Valuation & Next Market Day Restock Checklist",
+        "Multi-Stall Profile Isolation with PIN, Password & Fingerprint / Biometric Login (4-Tab Profile Hub & 8-Step Guided Tour)",
+        "11 Supported Currencies (ZAR R, USD $, EUR €, GBP £, AUD A$, CAD C$, INR ₹, NGN ₦, KES KSh, BWP P, NAD N$) & Optional VAT / Sales Tax",
+        "3-Tier Automated Promo Engine: Day-of-Week Discounts, Multi-Buy Quantity Rules (BOGO, Bundle Price, % Off, Amount Off) & Priority-Ordered Connected-Item Combos (↑/↓)",
+        "Multi-Level Category Folders (Level 1 & Level 2) with Custom Cropped Photos & 4 Grid/List View Modes",
+        "Tracked Inventory Quantities, Strict Stock Cap vs. Allow Overselling Toggle, Low-Stock Push Notifications & Made-to-Order (∞ Unlimited) Item Toggle",
+        "Swipeable Checkout Cart Dock, Smart Banknote Shortcuts, Sequential Daily Invoices (yyyyMMdd_0001) & Instant WhatsApp / Email Receipts with Custom Marketing Footer",
+        "Partial & Full Itemized Refunds (Cash or Card) with Automatic Inventory Stock Restoration, Outdoor Sunlight High-Contrast Mode & AES-256 Encrypted Local Vault Backups (.mystall)"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "ReederDevelopments",
+        "url": "https://reederdevelopments.co.za/",
+        "@id": "https://reederdevelopments.co.za/#organization",
+        "sameAs": [
+          "https://github.com/reederdevelopments",
+          "https://www.linkedin.com/company/reederdevelopments",
+          "https://www.youtube.com/@ReederDev",
+          "https://www.facebook.com/profile.php?id=61595062584720",
+          "https://www.instagram.com/reederdevelopments/",
+          "https://wa.me/27742625644",
+          "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+          "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
+          "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos"
+        ]
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://reederdevelopments.co.za/mystall.html#interactive-pos-tool",
+      "name": "Instant Market Stall WhatsApp Receipt & Combo Discount Tester",
+      "url": "https://reederdevelopments.co.za/mystall.html#interactive-pos-tool",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "description": "Free interactive web calculator for market stall vendors and food trucks to test 11 currencies (ZAR R, NAD N$, USD $, EUR €, GBP £, KES KSh, NGN ₦, INR ₹), BOGO/combo discount rules, cash change due, and live WhatsApp digital receipt formatting.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "name": "MyStall POS Breadcrumbs",
+      "itemListElement": [
         {
-          "@type": "MobileApplication",
-          "@id": "https://reederdevelopments.co.za/mystall.html#app",
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://reederdevelopments.co.za/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
           "name": "MyStall: POS & Inventory",
-          "operatingSystem": "Android",
-          "applicationCategory": "BusinessApplication",
-          "applicationSubCategory": "Point of Sale & Inventory Management",
-          "softwareVersion": "2.0.1",
-          "url": "https://reederdevelopments.co.za/mystall.html",
-          "downloadUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos",
-          "installUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos",
-          "image": "https://reederdevelopments.co.za/images/mystall-icon.png",
-          "description": "Offline-first Android Point-of-Sale (POS) and inventory management app built for market stalls, food trucks, craft vendors, spaza shops, and pop-up businesses. Features multi-stall PIN/Biometric profiles, 1-tap rush checkout, 3-tier automated discounts (day-of-week, BOGO/bundle quantity deals, connected item combos), WhatsApp/Email customer receipts, partial/full refunds with stock restoration, outdoor sunlight high-contrast mode, and AES-256 encrypted local backups.",
-          "featureList": [
-            "Stall Command Center with Today & All-Time Revenue, Average Basket, Cash vs. Card Bar & 1-Tap Rush Quick-Add",
-            "End-of-Day Cash-Up (Z-Report) with Opening Cash Float, Exact Total Cash in Till Box & 1-Tap WhatsApp/Email Share",
-            "5-Tab Stall Analytics Suite: Peak Rush Hour & Best Trading Day, Daily/Weekly/Monthly Sales Trends, Promo Deal ROI Leaderboard, Shelf Valuation & Next Market Day Restock Checklist",
-            "Multi-Stall Profile Isolation with PIN, Password & Fingerprint / Biometric Login (4-Tab Profile Hub & 8-Step Guided Tour)",
-            "11 Supported Currencies (ZAR R, USD $, EUR €, GBP £, AUD A$, CAD C$, INR ₹, NGN ₦, KES KSh, BWP P, NAD N$) & Optional VAT / Sales Tax",
-            "3-Tier Automated Promo Engine: Day-of-Week Discounts, Multi-Buy Quantity Rules (BOGO, Bundle Price, % Off, Amount Off) & Priority-Ordered Connected-Item Combos (↑/↓)",
-            "Multi-Level Category Folders (Level 1 & Level 2) with Custom Cropped Photos & 4 Grid/List View Modes",
-            "Tracked Inventory Quantities, Strict Stock Cap vs. Allow Overselling Toggle, Low-Stock Push Notifications & Made-to-Order (∞ Unlimited) Item Toggle",
-            "Swipeable Checkout Cart Dock, Smart Banknote Shortcuts, Sequential Daily Invoices (yyyyMMdd_0001) & Instant WhatsApp / Email Receipts with Custom Marketing Footer",
-            "Partial & Full Itemized Refunds (Cash or Card) with Automatic Inventory Stock Restoration, Outdoor Sunlight High-Contrast Mode & AES-256 Encrypted Local Vault Backups (.mystall)"
-          ],
-          "author": {
-            "@type": "Organization",
-            "name": "ReederDevelopments",
-            "url": "https://reederdevelopments.co.za/"
-          },
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "ZAR"
+          "item": "https://reederdevelopments.co.za/mystall.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://reederdevelopments.co.za/mystall.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does MyStall: POS & Inventory work offline at outdoor markets without Wi-Fi or mobile data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. MyStall POS is 100% offline-first. All stall profiles, product catalogs, cropped photos, combo discount rules, and daily sales invoices (yyyyMMdd_0001) are stored locally in an on-device SQLite database so you can ring up customers anywhere with zero internet."
           }
         },
         {
-          "@type": "WebApplication",
-          "@id": "https://reederdevelopments.co.za/mystall.html#interactive-pos-tool",
-          "name": "Instant Market Stall WhatsApp Receipt & Combo Discount Tester",
-          "url": "https://reederdevelopments.co.za/mystall.html#interactive-pos-tool",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "All",
-          "description": "Free interactive web calculator for market stall vendors and food trucks to test 11 currencies (ZAR R, NAD N$, USD $, EUR €, GBP £, KES KSh, NGN ₦, INR ₹), BOGO/combo discount rules, cash change due, and live WhatsApp digital receipt formatting.",
-          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "ZAR" }
+          "@type": "Question",
+          "name": "Can I run multiple different stalls or businesses on the same phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. MyStall supports unlimited isolated Stall Profiles on one device. Each stall has its own custom logo, currency (R, $, €, £, etc.), optional VAT/Sales Tax rate, product catalog, categories, invoice sequence, and private PIN, Password, or Fingerprint lock."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "name": "MyStall POS Breadcrumbs",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://reederdevelopments.co.za/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "MyStall: POS & Inventory",
-              "item": "https://reederdevelopments.co.za/mystall.html"
-            }
-          ]
+          "@type": "Question",
+          "name": "How do automated combo discounts, BOGO deals, and bundle pricing work in MyStall?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MyStall includes a 3-tier automated promotion engine: (1) Day-of-Week Discounts (e.g., 10% off every Saturday), (2) Multi-Buy Quantity Deals (Buy X Get Y Free, X for R50 bundle price, Buy X+ Get % Off, or Buy X+ Get R Off), and (3) Connected-Item Combo Rules (e.g., Burger + Drink = 15% Off). Discounts apply automatically in the checkout cart."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://reederdevelopments.co.za/mystall.html#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Does MyStall: POS & Inventory work offline at outdoor markets without Wi-Fi or mobile data?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. MyStall POS is 100% offline-first. All stall profiles, product catalogs, cropped photos, combo discount rules, and daily sales invoices (yyyyMMdd_0001) are stored locally in an on-device SQLite database so you can ring up customers anywhere with zero internet."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I run multiple different stalls or businesses on the same phone?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. MyStall supports unlimited isolated Stall Profiles on one device. Each stall has its own custom logo, currency (R, $, €, £, etc.), optional VAT/Sales Tax rate, product catalog, categories, invoice sequence, and private PIN, Password, or Fingerprint lock."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do automated combo discounts, BOGO deals, and bundle pricing work in MyStall?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "MyStall includes a 3-tier automated promotion engine: (1) Day-of-Week Discounts (e.g., 10% off every Saturday), (2) Multi-Buy Quantity Deals (Buy X Get Y Free, X for R50 bundle price, Buy X+ Get % Off, or Buy X+ Get R Off), and (3) Connected-Item Combo Rules (e.g., Burger + Drink = 15% Off). Discounts apply automatically in the checkout cart."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I send digital receipts to customers via WhatsApp or Email without a thermal printer?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Immediately after completing a sale, tap WhatsApp or Email on the receipt screen. Enter the customer's number and MyStall automatically formats a clean itemized receipt showing items, discounts saved, VAT/tax, payment method, and change due."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do partial refunds and stock returns work?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Open any completed invoice in the Sales tab and tap Refund Items / Sale. You can select specific items and quantities to refund (or Select All), choose whether the refund was paid via Cash or Card, and automatically return refunded items back into your inventory stock count."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Can I send digital receipts to customers via WhatsApp or Email without a thermal printer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Immediately after completing a sale, tap WhatsApp or Email on the receipt screen. Enter the customer's number and MyStall automatically formats a clean itemized receipt showing items, discounts saved, VAT/tax, payment method, and change due."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do partial refunds and stock returns work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open any completed invoice in the Sales tab and tap Refund Items / Sale. You can select specific items and quantities to refund (or Select All), choose whether the refund was paid via Cash or Card, and automatically return refunded items back into your inventory stock count."
+          }
         }
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://reederdevelopments.co.za/#organization",
+      "name": "ReederDevelopments",
+      "url": "https://reederdevelopments.co.za/",
+      "logo": "https://reederdevelopments.co.za/images/ReederDevLogo.jpeg",
+      "sameAs": [
+        "https://github.com/reederdevelopments",
+        "https://www.linkedin.com/company/reederdevelopments",
+        "https://www.youtube.com/@ReederDev",
+        "https://www.facebook.com/profile.php?id=61595062584720",
+        "https://www.instagram.com/reederdevelopments/",
+        "https://wa.me/27742625644",
+        "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+        "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
+        "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://reederdevelopments.co.za/#website",
+      "url": "https://reederdevelopments.co.za/",
+      "name": "ReederDevelopments",
+      "alternateName": "Reeder Developments",
+      "description": "ReederDevelopments is a South African & global software, web design, data engineering (GCP & SQL), Jasper BI reporting, Go/Wails desktop, and Flutter mobile app studio — official publisher of ShelfMed, Slip Tracker ZA & MyStall: POS & Inventory.",
+      "publisher": {
+        "@id": "https://reederdevelopments.co.za/#organization"
+      },
+      "inLanguage": "en-ZA"
     }
+  ]
+}
     </script>
 
     <!-- Tailwind CSS -->
@@ -1399,6 +1445,7 @@
     </footer>
 
     <!-- Interactive Effects Script -->
+    <script src="js/seo-config.js" defer></script>
     <script src="js/effects.js" defer></script>
     <script>
 

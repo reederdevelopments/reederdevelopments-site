@@ -111,99 +111,149 @@
 
     <!-- Structured Data (JSON-LD) for MobileApplication, FAQPage, VideoObject & Breadcrumb -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "MobileApplication",
+      "name": "ShelfMed: Medicine Tracker",
+      "alternateName": [
+        "ShelfMed",
+        "ShelfMed Medicine Tracking App",
+        "ShelfMed Family Medicine Log"
+      ],
+      "operatingSystem": "Android 7.0+",
+      "applicationCategory": "MedicalApplication",
+      "applicationSubCategory": "Medicine Tracking App, Pill Reminder & Home Medicine Cabinet",
+      "softwareVersion": "2.0.0",
+      "description": "Privacy-first, offline-capable family medicine tracker, pill reminder, and home medicine cabinet organizer with AI OCR box scanning, 190+ South African (SAHPRA S0-S7) and global medicines, 80+ active ingredient interaction & duplicate checks, 37+ allergy dictionary with fuzzy typo helper, Doctor Visit PDF/CSV export, expiry & Once Opened (PAO) alerts, and 3-way AES-256 encrypted family sync (Camera QR, Gallery QR image, or manual Invite Code).",
+      "url": "https://reederdevelopments.co.za/shelfmed.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+      "image": "https://reederdevelopments.co.za/images/shelfmed-icon.png",
+      "screenshot": "https://reederdevelopments.co.za/images/shelfmed-feature.png",
+      "featureList": [
+        "Smart Home Medicine Cabinet & Expiry Date Tracker (SAHPRA S0-S7)",
+        "Unified Medicine Type & Dosage Unit Selector with Fractional Doses (0.5 tablet, 2.5 ml, puffs, drops, sachets, patches, units)",
+        "Once Opened (PAO) Shelf-Life Tracking for Syrups, Suspensions & Eye Drops",
+        "AI Camera OCR & GS1 DataMatrix Barcode Medicine Scanner",
+        "80+ Active Ingredient Drug Interaction & Duplicate Paracetamol/NSAID Overdose Checker",
+        "Smart Family Allergy Dictionary (37+ Allergens + MPR Search with Typo-Tolerant Fuzzy Autocomplete) & Pediatric Age Profiles",
+        "3-Way Zero-Cloud AES-256 Family Linking (Live Camera QR, Gallery QR Image via WhatsApp, or Manual Family Invite Code)",
+        "Printable Emergency Household Recovery Kit PDF (Room ID & Master AES-256 Recovery Key) in Documents/ShelfMed",
+        "Native Multi-Page Doctor Visit Summary PDF with Custom Family Doctor/Practice Header & Clinical CSV Export",
+        "4 Theme & Contrast Modes (System, Light Clinical, Dark Mode & High-Contrast Senior Accessibility) + Interactive Notification Actions (Log, Skip, Snooze 15m)",
+        "24/7 Emergency & Poison Control Hub (SA 0861 555 777, US 1-800-222-1222, UK 111/999, EU 112) + 24-48h Paramedic Log"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "ReederDevelopments",
+        "url": "https://reederdevelopments.co.za/",
+        "@id": "https://reederdevelopments.co.za/#organization",
+        "sameAs": [
+          "https://github.com/reederdevelopments",
+          "https://www.linkedin.com/company/reederdevelopments",
+          "https://www.youtube.com/@ReederDev",
+          "https://www.facebook.com/profile.php?id=61595062584720",
+          "https://www.instagram.com/reederdevelopments/",
+          "https://wa.me/27742625644",
+          "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+          "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
+          "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos"
+        ]
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
         {
-          "@type": "MobileApplication",
-          "name": "ShelfMed: Medicine Tracker",
-          "alternateName": ["ShelfMed", "ShelfMed Medicine Tracking App", "ShelfMed Family Medicine Log"],
-          "operatingSystem": "Android 7.0+",
-          "applicationCategory": "MedicalApplication",
-          "applicationSubCategory": "Medicine Tracking App, Pill Reminder & Home Medicine Cabinet",
-          "softwareVersion": "2.0.0",
-          "description": "Privacy-first, offline-capable family medicine tracker, pill reminder, and home medicine cabinet organizer with AI OCR box scanning, 190+ South African (SAHPRA S0-S7) and global medicines, 80+ active ingredient interaction & duplicate checks, 37+ allergy dictionary with fuzzy typo helper, Doctor Visit PDF/CSV export, expiry & Once Opened (PAO) alerts, and 3-way AES-256 encrypted family sync (Camera QR, Gallery QR image, or manual Invite Code).",
-          "url": "https://reederdevelopments.co.za/shelfmed.html",
-          "installUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
-          "downloadUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
-          "image": "https://reederdevelopments.co.za/images/shelfmed-icon.png",
-          "screenshot": "https://reederdevelopments.co.za/images/shelfmed-feature.png",
-          "featureList": [
-            "Smart Home Medicine Cabinet & Expiry Date Tracker (SAHPRA S0-S7)",
-            "Unified Medicine Type & Dosage Unit Selector with Fractional Doses (0.5 tablet, 2.5 ml, puffs, drops, sachets, patches, units)",
-            "Once Opened (PAO) Shelf-Life Tracking for Syrups, Suspensions & Eye Drops",
-            "AI Camera OCR & GS1 DataMatrix Barcode Medicine Scanner",
-            "80+ Active Ingredient Drug Interaction & Duplicate Paracetamol/NSAID Overdose Checker",
-            "Smart Family Allergy Dictionary (37+ Allergens + MPR Search with Typo-Tolerant Fuzzy Autocomplete) & Pediatric Age Profiles",
-            "3-Way Zero-Cloud AES-256 Family Linking (Live Camera QR, Gallery QR Image via WhatsApp, or Manual Family Invite Code)",
-            "Printable Emergency Household Recovery Kit PDF (Room ID & Master AES-256 Recovery Key) in Documents/ShelfMed",
-            "Native Multi-Page Doctor Visit Summary PDF with Custom Family Doctor/Practice Header & Clinical CSV Export",
-            "4 Theme & Contrast Modes (System, Light Clinical, Dark Mode & High-Contrast Senior Accessibility) + Interactive Notification Actions (Log, Skip, Snooze 15m)",
-            "24/7 Emergency & Poison Control Hub (SA 0861 555 777, US 1-800-222-1222, UK 111/999, EU 112) + 24-48h Paramedic Log"
-          ],
-          "author": {
-            "@type": "Organization",
-            "name": "ReederDevelopments",
-            "url": "https://reederdevelopments.co.za/"
-          },
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "ZAR",
-            "availability": "https://schema.org/InStock"
+          "@type": "Question",
+          "name": "What makes ShelfMed different from standard pill reminder apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unlike standard pill reminder apps that only ring alarms, ShelfMed tracks both your daily medication dosages and your physical home medicine cabinet inventory—including remaining pills/ml, expiration dates, 'Once Opened' (PAO) syrup shelf-life, and automatic FEFO (First-Expired, First-Out) stock deduction."
           }
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What makes ShelfMed different from standard pill reminder apps?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Unlike standard pill reminder apps that only ring alarms, ShelfMed tracks both your daily medication dosages and your physical home medicine cabinet inventory—including remaining pills/ml, expiration dates, 'Once Opened' (PAO) syrup shelf-life, and automatic FEFO (First-Expired, First-Out) stock deduction."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does ShelfMed work offline without a cloud subscription?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. ShelfMed is 100% offline-capable with zero cloud servers and no forced account sign-ups. Your family's health data stays in encrypted local storage on your phone and syncs directly between household devices via AES-256 encrypted QR codes."
-              }
-            }
-          ]
-        },
-        {
-          "@type": "WebApplication",
-          "@id": "https://reederdevelopments.co.za/shelfmed.html#interactive-pao-tool",
-          "name": "Opened Syrup Expiry (PAO) & Safe Medication Dose Interval Calculator",
-          "url": "https://reederdevelopments.co.za/shelfmed.html#interactive-pao-tool",
-          "applicationCategory": "HealthApplication",
-          "operatingSystem": "All",
-          "description": "Free interactive family medication calculator to compute exact Discard Dates for opened liquid syrups, antibiotic suspensions, and eye drops (Period After Opening / PAO) and plan safe 4h/6h/8h/12h daily dosing schedules.",
-          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "ZAR" }
-        },
-        {
-          "@type": "BreadcrumbList",
-          "name": "ShelfMed Breadcrumbs",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://reederdevelopments.co.za/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "ShelfMed: Medicine Tracking App",
-              "item": "https://reederdevelopments.co.za/shelfmed.html"
-            }
-          ]
+          "@type": "Question",
+          "name": "Does ShelfMed work offline without a cloud subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ShelfMed is 100% offline-capable with zero cloud servers and no forced account sign-ups. Your family's health data stays in encrypted local storage on your phone and syncs directly between household devices via AES-256 encrypted QR codes."
+          }
         }
       ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://reederdevelopments.co.za/shelfmed.html#interactive-pao-tool",
+      "name": "Opened Syrup Expiry (PAO) & Safe Medication Dose Interval Calculator",
+      "url": "https://reederdevelopments.co.za/shelfmed.html#interactive-pao-tool",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "All",
+      "description": "Free interactive family medication calculator to compute exact Discard Dates for opened liquid syrups, antibiotic suspensions, and eye drops (Period After Opening / PAO) and plan safe 4h/6h/8h/12h daily dosing schedules.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "name": "ShelfMed Breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://reederdevelopments.co.za/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ShelfMed: Medicine Tracking App",
+          "item": "https://reederdevelopments.co.za/shelfmed.html"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://reederdevelopments.co.za/#organization",
+      "name": "ReederDevelopments",
+      "url": "https://reederdevelopments.co.za/",
+      "logo": "https://reederdevelopments.co.za/images/ReederDevLogo.jpeg",
+      "sameAs": [
+        "https://github.com/reederdevelopments",
+        "https://www.linkedin.com/company/reederdevelopments",
+        "https://www.youtube.com/@ReederDev",
+        "https://www.facebook.com/profile.php?id=61595062584720",
+        "https://www.instagram.com/reederdevelopments/",
+        "https://wa.me/27742625644",
+        "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+        "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
+        "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://reederdevelopments.co.za/#website",
+      "url": "https://reederdevelopments.co.za/",
+      "name": "ReederDevelopments",
+      "alternateName": "Reeder Developments",
+      "description": "ReederDevelopments is a South African & global software, web design, data engineering (GCP & SQL), Jasper BI reporting, Go/Wails desktop, and Flutter mobile app studio — official publisher of ShelfMed, Slip Tracker ZA & MyStall: POS & Inventory.",
+      "publisher": {
+        "@id": "https://reederdevelopments.co.za/#organization"
+      },
+      "inLanguage": "en-ZA"
     }
+  ]
+}
     </script>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -1223,18 +1273,24 @@
                         <div><i class="fa-solid fa-envelope text-cyan-400 mr-2"></i> <a href="mailto:reederdevelopments@gmail.com" class="text-cyan-400 hover:underline">reederdevelopments@gmail.com</a></div>
                         <div><i class="fa-brands fa-whatsapp text-green-400 mr-2"></i> <a href="https://wa.me/27742625644" target="_blank" class="text-green-400 hover:underline">+27 74 262 5644</a></div>
                     </div>
-                    <div class="flex items-center gap-2.5 pt-1">
-                        <a href="https://www.youtube.com/@ReederDev" target="_blank" rel="noopener" aria-label="YouTube" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-rose-500/50 text-slate-400 hover:text-rose-400 flex items-center justify-center transition">
-                            <i class="fa-brands fa-youtube"></i>
+                    <div class="flex flex-wrap items-center gap-2.5 pt-1" data-social-badges>
+                        <a href="https://github.com/reederdevelopments" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-slate-400/50 hover:text-white text-slate-400 flex items-center justify-center transition">
+                            <i class="fa-brands fa-github"></i>
                         </a>
-                        <a href="https://www.linkedin.com/company/reederdevelopments" target="_blank" rel="noopener" aria-label="LinkedIn" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-sky-500/50 text-slate-400 hover:text-sky-400 flex items-center justify-center transition">
+                        <a href="https://www.linkedin.com/company/reederdevelopments" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-sky-500/50 hover:text-sky-400 text-slate-400 flex items-center justify-center transition">
                             <i class="fa-brands fa-linkedin-in"></i>
                         </a>
-                        <a href="https://www.facebook.com/profile.php?id=61595062584720" target="_blank" rel="noopener" aria-label="Facebook" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-blue-500/50 text-slate-400 hover:text-blue-400 flex items-center justify-center transition">
+                        <a href="https://www.youtube.com/@ReederDev" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-rose-500/50 hover:text-rose-400 text-slate-400 flex items-center justify-center transition">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61595062584720" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-blue-500/50 hover:text-blue-400 text-slate-400 flex items-center justify-center transition">
                             <i class="fa-brands fa-facebook-f"></i>
                         </a>
-                        <a href="https://www.instagram.com/reederdevelopments/" target="_blank" rel="noopener" aria-label="Instagram" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-pink-500/50 text-slate-400 hover:text-pink-400 flex items-center justify-center transition">
+                        <a href="https://www.instagram.com/reederdevelopments/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-pink-500/50 hover:text-pink-400 text-slate-400 flex items-center justify-center transition">
                             <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed" target="_blank" rel="noopener noreferrer" aria-label="Google Play (ShelfMed)" title="Google Play (ShelfMed)" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-500/50 hover:text-emerald-400 text-slate-400 flex items-center justify-center transition">
+                            <i class="fa-brands fa-google-play"></i>
                         </a>
                     </div>
                 </div>
@@ -1285,6 +1341,7 @@
     </footer>
 
     <!-- Interactive Effects Script -->
+    <script src="js/seo-config.js" defer></script>
     <script src="js/effects.js" defer></script>
     <script>
 

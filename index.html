@@ -39,214 +39,232 @@
 
     <!-- Structured Data (JSON-LD) for Google Search Rich Snippets -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "WebSite",
+      "@id": "https://reederdevelopments.co.za/#website",
+      "url": "https://reederdevelopments.co.za/",
+      "name": "ReederDevelopments",
+      "alternateName": "Reeder Developments",
+      "description": "Futuristic Software, Web Design, Data Engineering & Business Intelligence Studio",
+      "publisher": {
+        "@id": "https://reederdevelopments.co.za/#organization"
+      },
+      "inLanguage": "en-ZA"
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "Organization"
+      ],
+      "@id": "https://reederdevelopments.co.za/#organization",
+      "name": "ReederDevelopments",
+      "url": "https://reederdevelopments.co.za/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://reederdevelopments.co.za/images/ReederDevLogo.jpeg",
+        "width": 2048,
+        "height": 2048
+      },
+      "image": "https://reederdevelopments.co.za/images/ReederDevLogo.jpeg",
+      "description": "Next-generation software, web design, and data engineering studio offering custom websites, SQL & GCP data architectures, Jasper BI reporting, Go/Wails desktop software, and Flutter mobile applications.",
+      "email": "reederdevelopments@gmail.com",
+      "telephone": "+27-74-262-5644",
+      "priceRange": "$",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://reederdevelopments.co.za/#founder",
+        "name": "Neil Reeder",
+        "jobTitle": "Principal Software, Data & BI Architect",
+        "url": "https://reederdevelopments.co.za/"
+      },
+      "knowsAbout": [
+        "Custom Software Engineering",
+        "SQL Database Optimization",
+        "Google Cloud Platform (GCP) & BigQuery",
+        "Jaspersoft Studio & JasperReports BI",
+        "Flutter Cross-Platform Mobile Development",
+        "Golang & Wails Native Desktop Applications",
+        "Offline-First SQLite & AES-256 Cryptography"
+      ],
+      "areaServed": [
         {
-          "@type": "WebSite",
-          "@id": "https://reederdevelopments.co.za/#website",
-          "url": "https://reederdevelopments.co.za/",
-          "name": "ReederDevelopments",
-          "alternateName": "Reeder Developments",
-          "description": "Futuristic Software, Web Design, Data Engineering & Business Intelligence Studio",
-          "publisher": {
-            "@id": "https://reederdevelopments.co.za/#organization"
-          },
-          "inLanguage": "en-ZA"
+          "@type": "Country",
+          "name": "South Africa"
         },
         {
-          "@type": ["ProfessionalService", "Organization"],
-          "@id": "https://reederdevelopments.co.za/#organization",
-          "name": "ReederDevelopments",
-          "url": "https://reederdevelopments.co.za/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://reederdevelopments.co.za/images/ReederDevLogo.jpeg",
-            "width": 2048,
-            "height": 2048
-          },
-          "image": "https://reederdevelopments.co.za/images/ReederDevLogo.jpeg",
-          "description": "Next-generation software, web design, and data engineering studio offering custom websites, SQL & GCP data architectures, Jasper BI reporting, Go/Wails desktop software, and Flutter mobile applications.",
-          "email": "reederdevelopments@gmail.com",
-          "telephone": "+27-74-262-5644",
-          "priceRange": "$",
-          "founder": {
-            "@type": "Person",
-            "@id": "https://reederdevelopments.co.za/#founder",
-            "name": "Neil Reeder",
-            "jobTitle": "Principal Software, Data & BI Architect",
-            "url": "https://reederdevelopments.co.za/"
-          },
-          "knowsAbout": [
-            "Custom Software Engineering",
-            "SQL Database Optimization",
-            "Google Cloud Platform (GCP) & BigQuery",
-            "Jaspersoft Studio & JasperReports BI",
-            "Flutter Cross-Platform Mobile Development",
-            "Golang & Wails Native Desktop Applications",
-            "Offline-First SQLite & AES-256 Cryptography"
-          ],
-          "areaServed": [
-            {
-              "@type": "Country",
-              "name": "South Africa"
-            },
-            {
-              "@type": "Place",
-              "name": "Global"
+          "@type": "Place",
+          "name": "Global"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+27-74-262-5644",
+        "email": "reederdevelopments@gmail.com",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://github.com/reederdevelopments",
+        "https://www.linkedin.com/company/reederdevelopments",
+        "https://www.youtube.com/@ReederDev",
+        "https://www.facebook.com/profile.php?id=61595062584720",
+        "https://www.instagram.com/reederdevelopments/",
+        "https://wa.me/27742625644",
+        "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+        "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
+        "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Software, Web & Data Engineering Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Website Design & Full-Stack Web Development"
             }
-          ],
-          "contactPoint": {
-            "@type": "ContactPoint",
-            "telephone": "+27-74-262-5644",
-            "email": "reederdevelopments@gmail.com",
-            "contactType": "customer service",
-            "availableLanguage": ["English"]
           },
-          "sameAs": [
-            "https://wa.me/27742625644",
-            "https://www.linkedin.com/company/reederdevelopments",
-            "https://www.facebook.com/profile.php?id=61595062584720",
-            "https://www.instagram.com/reederdevelopments/",
-            "https://www.youtube.com/@ReederDev",
-            "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
-            "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
-            "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos"
-          ],
-          "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Software, Web & Data Engineering Services",
-            "itemListElement": [
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Custom Website Design & Full-Stack Web Development"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Data Engineering, SQL Databases & Google Cloud Platform (GCP) Pipelines"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Business Intelligence (BI) Dashboards & Jasper Reports Automation"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Cross-Platform Desktop Software (Go / Wails) & Flutter Mobile Apps"
-                }
-              }
-            ]
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Engineering, SQL Databases & Google Cloud Platform (GCP) Pipelines"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Business Intelligence (BI) Dashboards & Jasper Reports Automation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cross-Platform Desktop Software (Go / Wails) & Flutter Mobile Apps"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "ShelfMed: Medicine Tracker",
+      "operatingSystem": "Android 7.0+",
+      "applicationCategory": "MedicalApplication",
+      "softwareVersion": "2.0.0",
+      "url": "https://reederdevelopments.co.za/shelfmed.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
+      "featureList": [
+        "100% Offline SQLite Household Medicine Inventory & Expiry Alerts",
+        "On-Device AI OCR Box Scanner & Barcode Lookup",
+        "80+ Drug Interaction & Duplicate Active Ingredient Warnings",
+        "Chronic Repeat Prescription & Family Dose Adherence Matrix",
+        "Doctor Visit PDF Report & Printable Emergency Recovery Kit",
+        "3-Way AES-256 Encrypted QR & Invite Family Sync"
+      ],
+      "description": "Privacy-first family medicine tracking app, pill reminder, and home medicine cabinet organizer with AI OCR scanning, expiry & Once Opened (PAO) tracking, 80+ active ingredient interaction & duplicate overdose alerts, 37+ allergy dictionary with typo helper, Printable Emergency Household Recovery Kit PDF, Doctor Visit PDF export with custom practice header, 4 theme/contrast modes, and 3-way AES-256 QR/invite sync.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Slip Tracker ZA",
+      "operatingSystem": "Android 7.0+",
+      "applicationCategory": "FinanceApplication",
+      "softwareVersion": "2.0.0",
+      "url": "https://reederdevelopments.co.za/sliptrackerza.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
+      "featureList": [
+        "100% Offline 2-Pass AI Receipt & Petrol Slip OCR Scanner",
+        "Restaurant Bill Splitter with Waiter Tip & WhatsApp Share",
+        "Live In-Store Shelf Price Tag Scanner & Cart Calculator",
+        "Grocery Basket Price Comparison Across 150+ SA Retailers",
+        "Company Expense Reimbursement & SARS Tax Return PDF/CSV Export",
+        "Warranty Expiry Vault & Rolling AES-256 Local Backups"
+      ],
+      "description": "Free in South Africa: offline shopping & fuel receipt OCR scanner (snap a slip), restaurant bill splitter with tip & WhatsApp share, live shelf price tag cart calculator, company expense reimbursement tracker, printable SARS & HR PDF/HTML claim reports, SARS CSV exporter, automatic rolling local backups, and grocery price comparison across 150+ SA stores.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "MyStall: POS & Inventory",
+      "operatingSystem": "Android 7.0+",
+      "applicationCategory": "BusinessApplication",
+      "softwareVersion": "2.0.1",
+      "url": "https://reederdevelopments.co.za/mystall.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos",
+      "featureList": [
+        "1-Tap Offline Market Stall & Food Truck Rush Checkout",
+        "Multi-Stall Profiles with PIN & Biometric Cashier Security",
+        "3-Tier Automated Promotions (BOGO, Bulk Bundles & Connected Combos)",
+        "End-of-Day Z-Report Cash-Up Reconciliation & Opening Float",
+        "5-Tab Stall Profit, Peak Rush Hour & Restock Analytics",
+        "Instant Branded WhatsApp & Email Digital Receipts"
+      ],
+      "description": "Offline-first market stall, food truck, and pop-up vendor Point-of-Sale (POS) and inventory manager. Features 1-tap rush checkout, End-of-Day Cash-Up (Z-Report) with Opening Cash Float, 5-tab stall analytics (Peak Rush Hour, Promo ROI & Restock Checklist), multi-stall PIN/Biometric profiles, 3-tier automated BOGO/bundle/combo discounts, WhatsApp & Email receipts, itemized refunds, and AES-256 backups.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the best free offline medicine tracking app and family medicine cabinet organizer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ShelfMed (v2.0.0) by ReederDevelopments is a 100% private, offline-capable medicine tracking app and family medicine cabinet organizer for Android. It includes AI OCR label scanning, barcode expiry tracking, 'Once Opened' (PAO) liquid syrup timers, duplicate active ingredient warnings, 190+ South African & global medicines, and AES-256 encrypted QR family sync."
           }
         },
         {
-          "@type": "MobileApplication",
-          "name": "ShelfMed: Medicine Tracker",
-          "operatingSystem": "Android 7.0+",
-          "applicationCategory": "MedicalApplication",
-          "softwareVersion": "2.0.0",
-          "url": "https://reederdevelopments.co.za/shelfmed.html",
-          "installUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
-          "downloadUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed",
-          "featureList": [
-            "100% Offline SQLite Household Medicine Inventory & Expiry Alerts",
-            "On-Device AI OCR Box Scanner & Barcode Lookup",
-            "80+ Drug Interaction & Duplicate Active Ingredient Warnings",
-            "Chronic Repeat Prescription & Family Dose Adherence Matrix",
-            "Doctor Visit PDF Report & Printable Emergency Recovery Kit",
-            "3-Way AES-256 Encrypted QR & Invite Family Sync"
-          ],
-          "description": "Privacy-first family medicine tracking app, pill reminder, and home medicine cabinet organizer with AI OCR scanning, expiry & Once Opened (PAO) tracking, 80+ active ingredient interaction & duplicate overdose alerts, 37+ allergy dictionary with typo helper, Printable Emergency Household Recovery Kit PDF, Doctor Visit PDF export with custom practice header, 4 theme/contrast modes, and 3-way AES-256 QR/invite sync.",
-          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "ZAR" }
+          "@type": "Question",
+          "name": "What is the best free offline Point of Sale (POS) and inventory app for market stalls and food trucks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MyStall: POS & Inventory (v2.0.1) by ReederDevelopments is a 100% free, offline-first Android Point-of-Sale and stock manager built for market stalls, food trucks, craft vendors, spaza shops, and pop-up businesses. It includes 1-tap rush checkout, multi-stall PIN/Biometric profiles, automated BOGO/bundle/combo deals, instant WhatsApp receipts without a printer, itemized partial refunds, and AES-256 backups."
+          }
         },
         {
-          "@type": "MobileApplication",
-          "name": "Slip Tracker ZA",
-          "operatingSystem": "Android 7.0+",
-          "applicationCategory": "FinanceApplication",
-          "softwareVersion": "2.0.0",
-          "url": "https://reederdevelopments.co.za/sliptrackerza.html",
-          "installUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
-          "downloadUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza",
-          "featureList": [
-            "100% Offline 2-Pass AI Receipt & Petrol Slip OCR Scanner",
-            "Restaurant Bill Splitter with Waiter Tip & WhatsApp Share",
-            "Live In-Store Shelf Price Tag Scanner & Cart Calculator",
-            "Grocery Basket Price Comparison Across 150+ SA Retailers",
-            "Company Expense Reimbursement & SARS Tax Return PDF/CSV Export",
-            "Warranty Expiry Vault & Rolling AES-256 Local Backups"
-          ],
-          "description": "Free in South Africa: offline shopping & fuel receipt OCR scanner (snap a slip), restaurant bill splitter with tip & WhatsApp share, live shelf price tag cart calculator, company expense reimbursement tracker, printable SARS & HR PDF/HTML claim reports, SARS CSV exporter, automatic rolling local backups, and grocery price comparison across 150+ SA stores.",
-          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "ZAR" }
+          "@type": "Question",
+          "name": "How can I scan South African till slips, split restaurant bills, and compare grocery prices offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Slip Tracker ZA (v2.0.0) by ReederDevelopments is 100% free in South Africa and scans shopping and fuel receipts offline using 2-pass AI OCR, splits restaurant bills with tip calculation on WhatsApp, checks live shelf price tags against till slips, tracks company expense reimbursements, and compares item prices across 150+ SA retailers."
+          }
         },
         {
-          "@type": "MobileApplication",
-          "name": "MyStall: POS & Inventory",
-          "operatingSystem": "Android 7.0+",
-          "applicationCategory": "BusinessApplication",
-          "softwareVersion": "2.0.1",
-          "url": "https://reederdevelopments.co.za/mystall.html",
-          "installUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos",
-          "downloadUrl": "https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos",
-          "featureList": [
-            "1-Tap Offline Market Stall & Food Truck Rush Checkout",
-            "Multi-Stall Profiles with PIN & Biometric Cashier Security",
-            "3-Tier Automated Promotions (BOGO, Bulk Bundles & Connected Combos)",
-            "End-of-Day Z-Report Cash-Up Reconciliation & Opening Float",
-            "5-Tab Stall Profit, Peak Rush Hour & Restock Analytics",
-            "Instant Branded WhatsApp & Email Digital Receipts"
-          ],
-          "description": "Offline-first market stall, food truck, and pop-up vendor Point-of-Sale (POS) and inventory manager. Features 1-tap rush checkout, End-of-Day Cash-Up (Z-Report) with Opening Cash Float, 5-tab stall analytics (Peak Rush Hour, Promo ROI & Restock Checklist), multi-stall PIN/Biometric profiles, 3-tier automated BOGO/bundle/combo discounts, WhatsApp & Email receipts, itemized refunds, and AES-256 backups.",
-          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "ZAR" }
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is the best free offline medicine tracking app and family medicine cabinet organizer?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "ShelfMed (v2.0.0) by ReederDevelopments is a 100% private, offline-capable medicine tracking app and family medicine cabinet organizer for Android. It includes AI OCR label scanning, barcode expiry tracking, 'Once Opened' (PAO) liquid syrup timers, duplicate active ingredient warnings, 190+ South African & global medicines, and AES-256 encrypted QR family sync."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the best free offline Point of Sale (POS) and inventory app for market stalls and food trucks?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "MyStall: POS & Inventory (v2.0.1) by ReederDevelopments is a 100% free, offline-first Android Point-of-Sale and stock manager built for market stalls, food trucks, craft vendors, spaza shops, and pop-up businesses. It includes 1-tap rush checkout, multi-stall PIN/Biometric profiles, automated BOGO/bundle/combo deals, instant WhatsApp receipts without a printer, itemized partial refunds, and AES-256 backups."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How can I scan South African till slips, split restaurant bills, and compare grocery prices offline?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Slip Tracker ZA (v2.0.0) by ReederDevelopments is 100% free in South Africa and scans shopping and fuel receipts offline using 2-pass AI OCR, splits restaurant bills with tip calculation on WhatsApp, checks live shelf price tags against till slips, tracks company expense reimbursements, and compares item prices across 150+ SA retailers."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What engineering services does ReederDevelopments offer?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "ReederDevelopments provides custom website design, SQL & Google Cloud Platform (GCP BigQuery) data engineering, Jasper Reports Business Intelligence (BI) dashboards, cross-platform Go/Wails desktop software, and native-performance Flutter mobile apps."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "What engineering services does ReederDevelopments offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ReederDevelopments provides custom website design, SQL & Google Cloud Platform (GCP BigQuery) data engineering, Jasper Reports Business Intelligence (BI) dashboards, cross-platform Go/Wails desktop software, and native-performance Flutter mobile apps."
+          }
         }
       ]
     }
+  ]
+}
     </script>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -1591,20 +1609,23 @@
                         <div><i class="fa-solid fa-envelope text-cyan-400 mr-2"></i> <a href="mailto:reederdevelopments@gmail.com" class="text-cyan-400 hover:underline">reederdevelopments@gmail.com</a></div>
                         <div><i class="fa-brands fa-whatsapp text-green-400 mr-2"></i> <a href="https://wa.me/27742625644" target="_blank" class="text-green-400 hover:underline">+27 74 262 5644</a></div>
                     </div>
-                    <div class="flex items-center gap-2.5 pt-1">
-                        <a href="https://www.youtube.com/@ReederDev" target="_blank" rel="noopener" aria-label="YouTube" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-rose-500/50 text-slate-400 hover:text-rose-400 flex items-center justify-center transition">
-                            <i class="fa-brands fa-youtube"></i>
+                    <div class="flex flex-wrap items-center gap-2.5 pt-1" data-social-badges>
+                        <a href="https://github.com/reederdevelopments" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-slate-400/50 hover:text-white text-slate-400 flex items-center justify-center transition">
+                            <i class="fa-brands fa-github"></i>
                         </a>
-                        <a href="https://www.linkedin.com/company/reederdevelopments" target="_blank" rel="noopener" aria-label="LinkedIn" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-sky-500/50 text-slate-400 hover:text-sky-400 flex items-center justify-center transition">
+                        <a href="https://www.linkedin.com/company/reederdevelopments" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-sky-500/50 hover:text-sky-400 text-slate-400 flex items-center justify-center transition">
                             <i class="fa-brands fa-linkedin-in"></i>
                         </a>
-                        <a href="https://www.facebook.com/profile.php?id=61595062584720" target="_blank" rel="noopener" aria-label="Facebook" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-blue-500/50 text-slate-400 hover:text-blue-400 flex items-center justify-center transition">
+                        <a href="https://www.youtube.com/@ReederDev" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-rose-500/50 hover:text-rose-400 text-slate-400 flex items-center justify-center transition">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61595062584720" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-blue-500/50 hover:text-blue-400 text-slate-400 flex items-center justify-center transition">
                             <i class="fa-brands fa-facebook-f"></i>
                         </a>
-                        <a href="https://www.instagram.com/reederdevelopments/" target="_blank" rel="noopener" aria-label="Instagram" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-pink-500/50 text-slate-400 hover:text-pink-400 flex items-center justify-center transition">
+                        <a href="https://www.instagram.com/reederdevelopments/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-pink-500/50 hover:text-pink-400 text-slate-400 flex items-center justify-center transition">
                             <i class="fa-brands fa-instagram"></i>
                         </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=shelfmed_index" target="_blank" rel="noopener" aria-label="Google Play" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-500/50 text-slate-400 hover:text-emerald-400 flex items-center justify-center transition">
+                        <a href="https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed" target="_blank" rel="noopener noreferrer" aria-label="Google Play (ShelfMed)" title="Google Play (ShelfMed)" class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-500/50 hover:text-emerald-400 text-slate-400 flex items-center justify-center transition">
                             <i class="fa-brands fa-google-play"></i>
                         </a>
                     </div>
@@ -1652,6 +1673,7 @@
     </footer>
 
     <!-- Interactive Effects Script -->
+    <script src="js/seo-config.js" defer></script>
     <script src="js/effects.js" defer></script>
 </body>
 </html>
