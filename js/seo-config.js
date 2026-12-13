@@ -37,7 +37,7 @@
     whatsappUrl: 'https://wa.me/27742625644',
     defaultOgImage: 'https://reederdevelopments.co.za/images/ReederDevLogo.jpeg',
     description:
-      'ReederDevelopments is a South African & global software, web design, data engineering (GCP & SQL), Jasper BI reporting, Go/Wails desktop, and Flutter mobile app studio — official publisher of ShelfMed, Slip Tracker ZA & MyStall: POS & Inventory.',
+      'ReederDevelopments is a South African & global software, web design, data engineering (GCP & SQL), Jasper BI reporting, Go/Wails desktop, and Flutter mobile app studio — official publisher of ShelfMed, Slip Tracker ZA, MyStall: POS & Inventory & PartyHub: Local Party Games.',
 
     // IndexNow Key (matches /e4b8c9d2a1f047389c6b5e2d1a0f8e7c.txt in public root)
     indexNowKey: 'e4b8c9d2a1f047389c6b5e2d1a0f8e7c',
@@ -61,6 +61,7 @@
       googlePlayShelfMed: 'https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed',
       googlePlaySlipTrackerZA: 'https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza',
       googlePlayMyStallPOS: 'https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos',
+      googlePlayPartyHub: 'https://play.google.com/store/apps/details?id=com.reederdevelopments.party_games',
 
       // High-DR Social, Launch & SaaS Directories (Paste URLs here as you claim them — empty strings are ignored)
       twitter: '',          // e.g. 'https://x.com/reederdev'

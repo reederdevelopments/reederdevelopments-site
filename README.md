@@ -70,3 +70,8 @@ reederdevelopments-site/
 - **[MBayHoliday — Garden Route Events, Markets, Dining & Accommodation Guide](https://mbayholiday.co.za/)** — Bilingual (AF/EN) tourism portal covering Mossel Bay, Hartenbos, George, Wilderness, Sedgefield, Knysna, Plettenberg Bay & Oudtshoorn ([Events This Weekend](https://mbayholiday.co.za/events-this-weekend.html) | [Town & Travel Guides](https://mbayholiday.co.za/guides.html) | [RSS Feed](https://mbayholiday.co.za/feed.xml)).
 - **[AI / LLM Discovery Index (`llms.txt`)](https://reederdevelopments.co.za/llms.txt)** & **[Full Technical Documentation (`llms-full.txt`)](https://reederdevelopments.co.za/llms-full.txt)**.
 
+
+### 4. PartyHub: Local Party Games (`v1.0.0`)
+- **Package ID:** `com.reederdevelopments.party_games`
+- **Pages:** `partyhub.html`, `partyhub/guide.html`, `partyhub/watch.html`, `partyhub/privacy.html`, `partyhub/tos.html`, and 21 localized pages in `partyhub/lang/*.html`.
+- **Features:** 20 built-in offline party games for 2–20 players, 1-Phone Pass & Play + Offline Bluetooth/Wi-Fi Direct Multiplayer (Host & Join), and an embedded browser 5-Second Rule & Truth/Dare Generator.

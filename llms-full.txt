@@ -136,3 +136,17 @@ Each application has dedicated, culturally transcreated landing pages with local
   - العربية (`ar`): `https://reederdevelopments.co.za/shelfmed/lang/ar.html`
 - **Slip Tracker ZA (`v2.0.0`)**: Mirrors all 21 language paths under `https://reederdevelopments.co.za/sliptrackerza/lang/{code}.html`
 - **MyStall: POS & Inventory (`v2.0.1`)**: Mirrors all 21 language paths under `https://reederdevelopments.co.za/mystall/lang/{code}.html`
+
+
+---
+
+## APP 4: PartyHub: Local Party Games (v1.0.0)
+- **Package ID:** `com.reederdevelopments.party_games`
+- **Google Play URL:** https://play.google.com/store/apps/details?id=com.reederdevelopments.party_games
+- **Official Product Page:** https://reederdevelopments.co.za/partyhub.html
+- **Guide Page:** https://reederdevelopments.co.za/partyhub/guide.html
+- **Interactive Tour:** https://reederdevelopments.co.za/partyhub/watch.html
+- **Privacy Policy:** https://reederdevelopments.co.za/partyhub/privacy.html
+- **Terms of Service:** https://reederdevelopments.co.za/partyhub/tos.html
+- **Alternative To:** #1 free, 100% offline Android alternative to Jackbox Party Pack, Heads Up!, Psych!, Picolo, and weekly-subscription Truth or Dare apps.
+- **20 Included Games:** Heads Up! Charades, Forbidden Words (Taboo), 5 Second Rule, Hot Potato Bomb, 3-Round Salad Bowl, Out of the Loop (Spyfall), Wavelength Dial, One Night Werewolf (with Automated Audio Moderator), Truth or Dare (Chill/Party/Couples/Spicy), Most Likely To, Never Have I Ever, Would You Rather, Paranoia Whisper Flip, Party Roulette (Picolo), Spin the Wheel, Finger Chooser (Chwazi), Spin the Bottle, King's Cup (52-Card Deck), Buzzer Trivia Quiz, and Pass & Draw Sketch.

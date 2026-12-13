@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Printable Adverts (A5, A6, A7, A8 • 4 Variations Each) — ShelfMed, Slip Tracker ZA & MyStall POS | ReederDevelopments</title>
+    <title>Printable Adverts (A5, A6, A7, A8 • 4 Variations Each) — ShelfMed, Slip Tracker ZA, MyStall POS & PartyHub | ReederDevelopments</title>
     <meta name="robots" content="noindex, follow">
     <link rel="icon" href="images/Icon.png" type="image/png">
 
@@ -175,6 +175,29 @@
                         linear-gradient(165deg, #081822 0%, #0F2238 55%, #091424 100%);
         }
 
+        
+        /* PartyHub Party & Game Night Themes (4 Subtle Accent Moods) */
+        .theme-partyhub-1 {
+            background: radial-gradient(circle at 85% 15%, rgba(236, 72, 153, 0.34) 0%, transparent 48%),
+                        radial-gradient(circle at 15% 88%, rgba(139, 92, 246, 0.28) 0%, transparent 48%),
+                        linear-gradient(165deg, #0F0A1C 0%, #1B1230 55%, #0B0714 100%);
+        }
+        .theme-partyhub-2 {
+            background: radial-gradient(circle at 85% 15%, rgba(139, 92, 246, 0.34) 0%, transparent 48%),
+                        radial-gradient(circle at 15% 88%, rgba(6, 182, 212, 0.28) 0%, transparent 48%),
+                        linear-gradient(165deg, #0D0B1E 0%, #171436 55%, #090816 100%);
+        }
+        .theme-partyhub-3 {
+            background: radial-gradient(circle at 85% 15%, rgba(6, 182, 212, 0.32) 0%, transparent 48%),
+                        radial-gradient(circle at 15% 88%, rgba(236, 72, 153, 0.28) 0%, transparent 48%),
+                        linear-gradient(165deg, #091322 0%, #161432 55%, #0B0A1A 100%);
+        }
+        .theme-partyhub-4 {
+            background: radial-gradient(circle at 85% 15%, rgba(245, 158, 11, 0.30) 0%, transparent 48%),
+                        radial-gradient(circle at 15% 88%, rgba(236, 72, 153, 0.28) 0%, transparent 48%),
+                        linear-gradient(165deg, #160D1A 0%, #21122E 55%, #0D0816 100%);
+        }
+
         /* Light / Ink-Saver Mode */
         body.ink-saver [class*="theme-shelfmed"] {
             background: linear-gradient(165deg, #F0FDFA 0%, #FFFFFF 55%, #ECFEFF 100%) !important;
@@ -197,7 +220,12 @@
         }
         body.ink-saver .ink-accent-teal { color: #0D9488 !important; }
         body.ink-saver .ink-accent-emerald { color: #059669 !important; }
+        body.ink-saver [class*="theme-partyhub"] {
+            background: linear-gradient(165deg, #FDF2F8 0%, #FFFFFF 55%, #F5F3FF 100%) !important;
+            color: #0F172A !important;
+        }
         body.ink-saver .ink-accent-orange { color: #EA580C !important; }
+        body.ink-saver .ink-accent-pink { color: #DB2777 !important; }
 
         /* Smart Readability Optimizations for Smaller Sizes (A7 & A8) */
         body.size-a7 .bullet-sub {
@@ -314,7 +342,7 @@
                 <div class="flex flex-wrap items-center gap-2">
                     <!-- App Filter -->
                     <div class="flex items-center bg-slate-900/90 border border-white/10 rounded-lg p-1 text-xs">
-                        <button onclick="setFlyerFilter('both')" id="btn-filter-both" class="px-2.5 py-1.5 rounded-md font-semibold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 transition">All 3 Apps</button>
+                        <button onclick="setFlyerFilter('both')" id="btn-filter-both" class="px-2.5 py-1.5 rounded-md font-semibold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 transition">All 4 Apps</button>
                         <button onclick="setFlyerFilter('shelfmed')" id="btn-filter-shelfmed" class="px-2.5 py-1.5 rounded-md font-semibold text-gray-400 hover:text-white transition">
                             <i class="fa-solid fa-prescription-bottle-medical mr-1 text-teal-400"></i>ShelfMed
                         </button>
@@ -323,6 +351,9 @@
                         </button>
                         <button onclick="setFlyerFilter('mystall')" id="btn-filter-mystall" class="px-2.5 py-1.5 rounded-md font-semibold text-gray-400 hover:text-white transition">
                             <i class="fa-solid fa-cash-register mr-1 text-orange-400"></i>MyStall POS
+                        </button>
+                        <button onclick="setFlyerFilter('partyhub')" id="btn-filter-partyhub" class="px-2.5 py-1.5 rounded-md font-semibold text-gray-400 hover:text-white transition">
+                            <i class="fa-solid fa-gamepad mr-1 text-pink-400"></i>PartyHub
                         </button>
                     </div>
 
@@ -415,7 +446,8 @@
         const PLAY_URLS = {
             shelfmed: 'https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed',
             sliptracker: 'https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza',
-            mystall: 'https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos'
+            mystall: 'https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos',
+            partyhub: 'https://play.google.com/store/apps/details?id=com.reederdevelopments.party_games'
         };
 
         // =====================================================================
@@ -628,6 +660,77 @@
             }
         };
 
+        
+        // =====================================================================
+        // 4 VARIATIONS FOR PARTYHUB: LOCAL PARTY GAMES (PARTIES, BRAAIS & DORM NIGHTS)
+        // =====================================================================
+        const PARTYHUB_VARIATIONS = {
+            '1': {
+                theme: 'theme-partyhub-1',
+                badgeBg: 'bg-pink-500 text-white',
+                badgeIcon: 'fa-gamepad',
+                badgeText: 'HOSTING A PARTY OR BRAAI?',
+                subtitle: '20 Offline Party Games in 1 App',
+                headline: 'Turn Any Couch or Braai Into a 20-Game Party Show.',
+                bullets: [
+                    { icon: 'fa-masks-theater', color: 'bg-pink-500/20 text-pink-400 ink-accent-pink', title: '20 Built-In Group Games', sub: 'Charades, Taboo, 5 Second Rule, Spyfall, Werewolf & Trivia' },
+                    { icon: 'fa-tower-broadcast', color: 'bg-purple-500/20 text-purple-400', title: '1 Phone or Multi-Phone P2P', sub: 'Pass & Play on 1 phone OR link phones via Bluetooth offline' },
+                    { icon: 'fa-wifi', color: 'bg-cyan-400/20 text-cyan-400', title: '100% Offline • Zero Weekly Traps', sub: 'Works during load-shedding & camping • All 20 games free' }
+                ],
+                ctaPill: 'ALL 20 GAMES FREE',
+                ctaTitle: 'Scan to Download',
+                ctaFoot: '2–20 PLAYERS • 100% OFFLINE'
+            },
+            '2': {
+                theme: 'theme-partyhub-2',
+                badgeBg: 'bg-purple-500 text-white',
+                badgeIcon: 'fa-tower-broadcast',
+                badgeText: 'NO WI-FI? LINK PHONES OFFLINE!',
+                subtitle: 'Bluetooth & Wi-Fi Direct Multiplayer',
+                headline: 'Play Multi-Phone Party Games With Zero Internet.',
+                bullets: [
+                    { icon: 'fa-mobile-screen-button', color: 'bg-purple-500/20 text-purple-400', title: 'Tap HOST & JOIN in Seconds', sub: 'Connects nearby Android phones via Bluetooth & Wi-Fi Direct' },
+                    { icon: 'fa-user-secret', color: 'bg-pink-500/20 text-pink-400 ink-accent-pink', title: 'Private Secret Role Screens', sub: 'Spyfall & Werewolf roles dealt privately to each phone' },
+                    { icon: 'fa-bomb', color: 'bg-amber-400/20 text-amber-400', title: 'Live Buzzers & Bomb Toss', sub: 'Tap a friend’s avatar to throw the ticking Hot Potato bomb!' }
+                ],
+                ctaPill: 'OFFLINE MULTIPLAYER',
+                ctaTitle: 'Scan for Free App',
+                ctaFoot: 'NO ROUTER OR DATA NEEDED'
+            },
+            '3': {
+                theme: 'theme-partyhub-3',
+                badgeBg: 'bg-cyan-400 text-slate-950',
+                badgeIcon: 'fa-user-secret',
+                badgeText: 'WHO IS THE UNDERCOVER SPY?',
+                subtitle: 'Social Deduction, Mind Reading & Trivia',
+                headline: 'Spyfall, 1-Night Werewolf & Wavelength in Your Pocket.',
+                bullets: [
+                    { icon: 'fa-magnifying-glass', color: 'bg-cyan-400/20 text-cyan-400', title: 'Out of the Loop & Werewolf', sub: 'Includes automated Night Audio Moderator so everyone plays' },
+                    { icon: 'fa-compass-drafting', color: 'bg-pink-500/20 text-pink-400 ink-accent-pink', title: 'Wavelength & 3-Round Salad Bowl', sub: 'Read your friends’ minds on the hidden spectrum bullseye' },
+                    { icon: 'fa-fire-flame-curved', color: 'bg-amber-400/20 text-amber-400', title: '4 Spice Tiers (Chill to Spicy)', sub: 'Family-safe Chill mode or 18+ Spicy mode for adult parties' }
+                ],
+                ctaPill: 'UNMASK YOUR FRIENDS',
+                ctaTitle: 'Scan to Download',
+                ctaFoot: '20 COMPLETE GAMES INCLUDED'
+            },
+            '4': {
+                theme: 'theme-partyhub-4',
+                badgeBg: 'bg-amber-400 text-slate-950',
+                badgeIcon: 'fa-ban',
+                badgeText: 'DITCH R150/WEEK PARTY APPS!',
+                subtitle: 'Zero Locked Decks • All 20 Games Unlocked',
+                headline: 'Stop Paying Weekly Subscriptions for Party Games.',
+                bullets: [
+                    { icon: 'fa-unlock', color: 'bg-emerald-400/20 text-emerald-400', title: 'All 20 Games Unlocked Free', sub: 'Truth or Dare, Never Have I Ever, King’s Cup & Spin the Wheel' },
+                    { icon: 'fa-hand-point-up', color: 'bg-pink-500/20 text-pink-400 ink-accent-pink', title: '3D Wheel, Chwazi & Bottle Spin', sub: 'Multi-touch finger chooser & 52-card Ring of Fire deck' },
+                    { icon: 'fa-palette', color: 'bg-cyan-400/20 text-cyan-400', title: 'Buzzer Trivia & Pass-and-Draw', sub: '7 quiz categories + digital drawing canvas & leaderboards' }
+                ],
+                ctaPill: '100% FREE DOWNLOAD',
+                ctaTitle: 'Scan to Install',
+                ctaFoot: 'ANDROID • PASS & PLAY + P2P'
+            }
+        };
+
         const SIZE_SPECS = {
             a5: {
                 label: 'A5 (148 × 210 mm)',
@@ -676,6 +779,7 @@
             const shelfBox = document.getElementById('qr-master-shelfmed');
             const slipBox = document.getElementById('qr-master-sliptracker');
             const mystallBox = document.getElementById('qr-master-mystall');
+            const partyhubBox = document.getElementById('qr-master-partyhub');
             if (typeof qrcode === 'undefined') return;
 
             const buildQR = (url, iconSrc) => {
@@ -692,36 +796,42 @@
             if (!shelfBox.innerHTML.trim()) shelfBox.innerHTML = buildQR(PLAY_URLS.shelfmed, 'images/shelfmed-icon.png');
             if (!slipBox.innerHTML.trim()) slipBox.innerHTML = buildQR(PLAY_URLS.sliptracker, 'images/sliptrackerza-icon.png');
             if (mystallBox && !mystallBox.innerHTML.trim()) mystallBox.innerHTML = buildQR(PLAY_URLS.mystall, 'images/mystall-icon.png');
+            if (partyhubBox && !partyhubBox.innerHTML.trim()) partyhubBox.innerHTML = buildQR(PLAY_URLS.partyhub, 'images/partyhub-icon.png');
         }
 
         function buildFlyerSlot(appKey, varKey) {
             const isShelf = (appKey === 'shelfmed');
             const isMyStall = (appKey === 'mystall');
+            const isPartyHub = (appKey === 'partyhub');
             const v = isShelf
                 ? SHELFMED_VARIATIONS[varKey]
-                : (isMyStall ? MYSTALL_VARIATIONS[varKey] : SLIPTRACKER_VARIATIONS[varKey]);
+                : (isMyStall ? MYSTALL_VARIATIONS[varKey] : (isPartyHub ? PARTYHUB_VARIATIONS[varKey] : SLIPTRACKER_VARIATIONS[varKey]));
             const qrMasterId = isShelf
                 ? 'qr-master-shelfmed'
-                : (isMyStall ? 'qr-master-mystall' : 'qr-master-sliptracker');
+                : (isMyStall ? 'qr-master-mystall' : (isPartyHub ? 'qr-master-partyhub' : 'qr-master-sliptracker'));
             const qrHtml = document.getElementById(qrMasterId).innerHTML;
 
-            const accentHex = isShelf ? '#17C3B2' : (isMyStall ? '#FF6B35' : '#34D399');
-            const accentClass = isShelf ? 'ink-accent-teal' : (isMyStall ? 'ink-accent-orange' : 'ink-accent-emerald');
+            const accentHex = isShelf ? '#17C3B2' : (isMyStall ? '#FF6B35' : (isPartyHub ? '#EC4899' : '#34D399'));
+            const accentClass = isShelf ? 'ink-accent-teal' : (isMyStall ? 'ink-accent-orange' : (isPartyHub ? 'ink-accent-pink' : 'ink-accent-emerald'));
             const iconPath = isShelf
                 ? 'images/shelfmed-icon.png'
-                : (isMyStall ? 'images/mystall-icon.png' : 'images/sliptrackerza-icon.png');
+                : (isMyStall ? 'images/mystall-icon.png' : (isPartyHub ? 'images/partyhub-icon.png' : 'images/sliptrackerza-icon.png'));
             const appTitleHtml = isShelf
                 ? `Shelf<span class="text-[#17C3B2] ink-accent-teal">Med</span>`
                 : (isMyStall
                     ? `MyStall <span class="text-[#FF6B35] ink-accent-orange">POS</span>`
-                    : `Slip Tracker <span class="text-[#34D399] ink-accent-emerald">ZA</span>`);
-            const appTitleSize = isShelf ? 'text-[26pt]' : (isMyStall ? 'text-[25pt]' : 'text-[24pt]');
-            const subColor = isShelf ? 'text-teal-200' : (isMyStall ? 'text-orange-200' : 'text-emerald-200');
+                    : (isPartyHub
+                        ? `Party<span class="text-[#EC4899] ink-accent-pink">Hub</span>`
+                        : `Slip Tracker <span class="text-[#34D399] ink-accent-emerald">ZA</span>`));
+            const appTitleSize = isShelf ? 'text-[26pt]' : (isMyStall ? 'text-[25pt]' : (isPartyHub ? 'text-[26pt]' : 'text-[24pt]'));
+            const subColor = isShelf ? 'text-teal-200' : (isMyStall ? 'text-orange-200' : (isPartyHub ? 'text-pink-200' : 'text-emerald-200'));
             const ctaBoxGrad = isShelf
                 ? 'from-[#0E2B3D] to-[#081A26] border-[#17C3B2]'
                 : (isMyStall
                     ? 'from-[#1B2A47] to-[#0B1528] border-[#FF6B35]'
-                    : 'from-[#0B2E22] to-[#071A13] border-[#34D399]');
+                    : (isPartyHub
+                        ? 'from-[#231236] to-[#0F0A1C] border-[#EC4899]'
+                        : 'from-[#0B2E22] to-[#071A13] border-[#34D399]'));
 
             const bulletsHtml = v.bullets.map(b => `
                 <div class="bullet-item flex items-center gap-3.5 p-3 rounded-2xl bg-white/[0.08] border border-white/15 ink-card">
@@ -814,7 +924,7 @@
             document.getElementById('a4-multi-label').textContent = `A4 Cut Sheet (${spec.upCount}-Up)`;
             stage.innerHTML = '';
 
-            const activeApps = (currentFilter === 'both') ? ['shelfmed', 'sliptracker', 'mystall'] : [currentFilter];
+            const activeApps = (currentFilter === 'both') ? ['shelfmed', 'sliptracker', 'mystall', 'partyhub'] : [currentFilter];
             const activeVars = (currentVariation === 'all') ? ['1', '2', '3', '4'] : [currentVariation];
 
             // Build list of (app, variation) pairs
@@ -886,7 +996,7 @@
 
         function setFlyerFilter(which) {
             currentFilter = which;
-            ['both', 'shelfmed', 'sliptracker', 'mystall'].forEach(f => {
+            ['both', 'shelfmed', 'sliptracker', 'mystall', 'partyhub'].forEach(f => {
                 const btn = document.getElementById(`btn-filter-${f}`);
                 if (!btn) return;
                 btn.className = (f === which)

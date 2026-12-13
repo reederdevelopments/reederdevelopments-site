@@ -249,3 +249,20 @@ Test our free *Opened Syrup PAO Expiry & Safe Dose Interval Calculator* online h
 Download ShelfMed free on Google Play:
 📲 https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed
 ```
+
+
+---
+
+## 1D. PartyHub: Local Party Games (`v1.0.0`) — `com.reederdevelopments.party_games`
+
+| Locale | Target Markets | App Title (`<= 30 chars`) | Len | Short Description (`<= 80 chars`) | Len |
+| :--- | :--- | :--- | :---: | :--- | :---: |
+| `en` | Global / ZA / US / UK | `PartyHub: 20 Local Party Games` | 30 | `20 offline party games! 1-phone Pass & Play or Bluetooth P2P multiplayer.` | 73 |
+| `es` | LATAM & Spain | `PartyHub: 20 Juegos de Fiesta` | 29 | `20 juegos de fiesta offline: Charadas, Tabú, Spyfall, Verdad o Reto y P2P.` | 74 |
+| `pt` | Brazil & Portugal | `PartyHub: 20 Jogos de Festa` | 27 | `20 jogos de festa offline: Mímica, Tabu, Spyfall, Verdade ou Desafio e P2P.` | 75 |
+| `fr` | France, BE, CH, CA | `PartyHub: 20 Jeux de Soirée` | 27 | `20 jeux de soirée hors ligne : Mimes, Taboo, Spyfall, Action ou Vérité & P2P.` | 77 |
+| `de` | Germany, AT, CH, NA | `PartyHub: 20 Offline Partyspiele` | 30 | `20 Offline-Partyspiele: Stirnraten, Tabu, Spyfall, Werwolf & Bluetooth-P2P.` | 75 |
+| `nl` | Netherlands & Belgium | `PartyHub: 20 Offline Partygames` | 29 | `20 offline partygames: Hints, Taboe, Spyfall, Weerwolven & Bluetooth-P2P.` | 73 |
+| `sw` | Kenya & Tanzania | `PartyHub: Michezo 20 ya Sherehe` | 29 | `Michezo 20 ya sherehe nje ya mtandao kwa simu 1 au Bluetooth Host & Join!` | 73 |
+| `af` | South Africa & Namibia | `PartyHub: 20 Partytjiespeletjie` | 29 | `20 vanlyn partytjiespeletjies: Charades, Taboo, Spyfall, Weerwolf & Bluetooth.` | 78 |
+| `zu` | South Africa | `PartyHub: Imidlalo Yephathi 20` | 30 | `Imidlalo yephathi engu-20 ngaphandle kwe-inthanethi ne-Bluetooth Host & Join!` | 77 |

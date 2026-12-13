@@ -88,3 +88,4 @@ ReederDevelopments operates a dual-focus software studio:
 - https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed
 - https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza
 - https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos
+- https://play.google.com/store/apps/details?id=com.reederdevelopments.party_games

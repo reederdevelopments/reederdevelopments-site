@@ -43,5 +43,18 @@
         "1C:BD:16:61:F1:63:9B:0B:30:6D:5B:79:1E:69:31:DA:27:1D:DE:6A:20:D4:B1:E5:FE:56:DD:B2:2D:D3:70:4F"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.reederdevelopments.party_games",
+      "sha256_cert_fingerprints": [
+        "93:70:C9:E4:B4:BE:6A:F3:09:0C:76:11:CF:3B:91:50:E3:E1:89:2D:A5:44:A4:88:78:D3:2E:FF:F9:81:81:1D"
+      ]
+    }
   }
 ]

@@ -1,7 +1,7 @@
 {
-  "name": "ReederDevelopments — Software, Data Engineering & Mobile Apps (ShelfMed, Slip Tracker ZA & MyStall POS)",
+  "name": "ReederDevelopments — Software, Data Engineering & Mobile Apps (ShelfMed, Slip Tracker ZA, MyStall POS & PartyHub)",
   "short_name": "ReederDev",
-  "description": "Official hub for ReederDevelopments, ShelfMed: Medicine Tracker (v2.0.0), Slip Tracker ZA (v2.0.0), and MyStall: POS & Inventory (v2.0.1).",
+  "description": "Official hub for ReederDevelopments, ShelfMed: Medicine Tracker (v2.0.0), Slip Tracker ZA (v2.0.0), MyStall: POS & Inventory (v2.0.1), and PartyHub: Local Party Games (v1.0.0).",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#060913",
@@ -19,6 +19,11 @@
     },
     {
       "src": "/images/mystall-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/partyhub-icon.png",
       "sizes": "512x512",
       "type": "image/png"
     }

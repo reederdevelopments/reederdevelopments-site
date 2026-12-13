@@ -34,6 +34,9 @@ const DEFAULT_FINGERPRINTS = {
   ],
   'com.reederdevelopments.mystallpos': [
     // e.g. '12:34:56:78:90:AB:CD:EF:12:34:56:78:90:AB:CD:EF:12:34:56:78:90:AB:CD:EF:12:34:56:78:90:AB:CD:EF'
+  ],
+  'com.reederdevelopments.party_games': [
+    // e.g. '12:34:56:78:90:AB:CD:EF:12:34:56:78:90:AB:CD:EF:12:34:56:78:90:AB:CD:EF:12:34:56:78:90:AB:CD:EF'
   ]
 };
 
@@ -42,7 +45,9 @@ const CLI_MAP = {
   '--sliptracker': 'com.reederdevelopments.sliptrackerza',
   '--sliptrackerza': 'com.reederdevelopments.sliptrackerza',
   '--mystall': 'com.reederdevelopments.mystallpos',
-  '--mystallpos': 'com.reederdevelopments.mystallpos'
+  '--mystallpos': 'com.reederdevelopments.mystallpos',
+  '--partyhub': 'com.reederdevelopments.party_games',
+  '--party_games': 'com.reederdevelopments.party_games'
 };
 
 const SHA256_REGEX = /^([0-9A-F]{2}:){31}[0-9A-F]{2}$/;
@@ -101,7 +106,8 @@ function run() {
   const packageOrder = [
     'com.reederdevelopments.shelfmed',
     'com.reederdevelopments.sliptrackerza',
-    'com.reederdevelopments.mystallpos'
+    'com.reederdevelopments.mystallpos',
+    'com.reederdevelopments.party_games'
   ];
 
   // Index existing entries by package_name
