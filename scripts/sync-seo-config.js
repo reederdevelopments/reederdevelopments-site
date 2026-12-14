@@ -28,7 +28,7 @@ const EXCLUDED_HTML = new Set(['adverts-a5.html', 'business-card.html', 'documen
 
 function getAllHtmlFiles(dir, list = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name.startsWith('.') || entry.name === 'node_modules' || entry.name === 'scratch') continue;
+    if (entry.name.startsWith('.') || entry.name === 'node_modules' || entry.name === 'scratch' || entry.name === 'print-studio') continue;
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) getAllHtmlFiles(full, list);
     else if (entry.name.endsWith('.html')) list.push(full);

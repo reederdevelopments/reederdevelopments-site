@@ -433,161 +433,176 @@
                         <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-300 group-hover/apps:rotate-180"></i>
                     </button>
 
-                    <!-- Dropdown Panel -->
-                    <div class="absolute right-0 mt-2 w-80 rounded-2xl bg-slate-950/95 backdrop-blur-xl border border-cyan-500/30 shadow-[0_20px_50px_rgba(0,0,0,0.9)] opacity-0 invisible group-hover/apps:opacity-100 group-hover/apps:visible transition-all duration-200 transform origin-top translate-y-2 group-hover/apps:translate-y-0 z-50 p-2.5">
-                        <div class="px-3 py-1.5 text-[10px] font-mono uppercase tracking-widest text-slate-400 border-b border-slate-800/80 mb-1.5 flex items-center justify-between">
-                            <span>Google Play Store Apps</span>
-                            <i class="fa-brands fa-android text-emerald-400"></i>
-                        </div>
-
-                        <!-- 1st App: ShelfMed (Hover to reveal Guide, Privacy Policy, Terms of Service) -->
-                        <div class="relative group/shelfmed rounded-xl hover:bg-slate-900/60 transition p-1">
-                            <a href="../shelfmed.html" class="flex items-start gap-3 p-2 rounded-xl hover:bg-emerald-500/15 border border-transparent hover:border-emerald-500/30 transition">
-                                <img src="../images/shelfmed-icon.png" alt="ShelfMed" class="w-10 h-10 rounded-xl object-cover shrink-0 shadow-[0_0_15px_rgba(34,124,157,0.45)] border border-cyan-500/30">
-                                <div class="flex-grow min-w-0">
-                                    <div class="flex items-center justify-between gap-1">
-                                        <span class="text-sm font-bold text-white group-hover/shelfmed:text-emerald-300 transition">ShelfMed</span>
-                                        <div class="flex items-center gap-1.5">
-                                            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">v2.0.0</span>
-                                            <i class="fa-solid fa-chevron-down text-[9px] text-slate-400 group-hover/shelfmed:text-cyan-300 group-hover/shelfmed:rotate-180 transition-transform duration-200"></i>
-                                        </div>
-                                    </div>
-                                    <p class="text-[11px] text-slate-400 leading-tight mt-0.5">Family Medicine Cabinet &amp; Dosage Tracker</p>
-                                </div>
-                            </a>
-
-                            <!-- ShelfMed Hover Subpages -->
-                            <div class="max-h-0 opacity-0 overflow-hidden group-hover/shelfmed:max-h-48 group-hover/shelfmed:opacity-100 group-hover/shelfmed:mt-1.5 group-hover/shelfmed:mb-1 transition-all duration-300 pl-3 ml-5 border-l-2 border-cyan-500/40 space-y-1">
-                                <a href="../shelfmed.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-cyan-500/15 transition">
-                                    <span><i class="fa-solid fa-mobile-screen-button text-cyan-400 w-4 mr-1"></i>App Overview</span>
-                                </a>
-                                <a href="../shelfmed/watch.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-emerald-300 hover:text-white hover:bg-cyan-500/15 transition">
-                                    <span><i class="fa-solid fa-circle-play text-emerald-400 w-4 mr-1"></i>Watch Video Demo</span>
-                                </a>
-                                <a href="../shelfmed/guide.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-cyan-300 hover:text-white hover:bg-cyan-500/15 transition">
-                                    <span><i class="fa-solid fa-book-medical text-emerald-400 w-4 mr-1"></i>Medicine Tracking Guide</span>
-                                    <span class="text-[9px] px-1.5 py-0.5 rounded bg-cyan-500/20 text-cyan-200">10 Problems</span>
-                                </a>
-                                <a href="../shelfmed/privacy.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-cyan-500/15 transition">
-                                    <span><i class="fa-solid fa-user-shield text-emerald-400 w-4 mr-1"></i>Privacy Policy</span>
-                                    <span class="text-[9px] text-slate-500">9 Langs</span>
-                                </a>
-                                <a href="../shelfmed/tos.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-cyan-500/15 transition">
-                                    <span><i class="fa-solid fa-file-contract text-amber-400 w-4 mr-1"></i>Terms of Service</span>
-                                    <span class="text-[9px] text-slate-500">9 Langs</span>
-                                </a>
+                    <!-- Dropdown Panel (Zero-Layout-Shift Side Flyout Architecture) -->
+                    <div class="absolute right-0 top-full pt-2 z-50 opacity-0 invisible group-hover/apps:opacity-100 group-hover/apps:visible transition-all duration-200 transform origin-top translate-y-1 group-hover/apps:translate-y-0">
+                        <div class="w-80 rounded-2xl bg-slate-950/95 backdrop-blur-xl border border-cyan-500/30 shadow-[0_20px_50px_rgba(0,0,0,0.9)] p-2.5">
+                            <div class="px-3 py-1.5 text-[10px] font-mono uppercase tracking-widest text-slate-400 border-b border-slate-800/80 mb-1.5 flex items-center justify-between">
+                                <span>Google Play Store Apps (4)</span>
+                                <i class="fa-brands fa-android text-emerald-400"></i>
                             </div>
-                        </div>
 
-                        <!-- 2nd App: Slip Tracker ZA (Hover to reveal Privacy Policy, Terms of Service) -->
-                        <div class="relative group/sliptracker rounded-xl hover:bg-slate-900/60 transition p-1 mt-1">
-                            <a href="../sliptrackerza.html" class="flex items-start gap-3 p-2 rounded-xl hover:bg-emerald-500/15 border border-transparent hover:border-emerald-500/30 transition">
-                                <img src="../images/sliptrackerza-icon.png" alt="Slip Tracker ZA" class="w-10 h-10 rounded-xl object-cover shrink-0 shadow-[0_0_15px_rgba(52,211,153,0.45)] border border-emerald-500/30">
-                                <div class="flex-grow min-w-0">
-                                    <div class="flex items-center justify-between gap-1">
-                                        <span class="text-sm font-bold text-white group-hover/sliptracker:text-emerald-300 transition">Slip Tracker ZA</span>
-                                        <div class="flex items-center gap-1.5">
-                                            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">v2.0.0</span>
-                                            <i class="fa-solid fa-chevron-down text-[9px] text-slate-400 group-hover/sliptracker:text-emerald-300 group-hover/sliptracker:rotate-180 transition-transform duration-200"></i>
+                            <!-- 1st App: ShelfMed -->
+                            <div class="relative group/shelfmed rounded-xl hover:bg-slate-900/60 transition p-1">
+                                <a href="../shelfmed.html" class="flex items-start gap-3 p-2 rounded-xl hover:bg-emerald-500/15 border border-transparent hover:border-emerald-500/30 transition">
+                                    <img src="../images/shelfmed-icon.png" alt="ShelfMed" class="w-10 h-10 rounded-xl object-cover shrink-0 shadow-[0_0_15px_rgba(34,124,157,0.45)] border border-cyan-500/30">
+                                    <div class="flex-grow min-w-0">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-sm font-bold text-white group-hover/shelfmed:text-emerald-300 transition">ShelfMed</span>
+                                            <div class="flex items-center gap-1.5">
+                                                <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">v2.0.0</span>
+                                                <i class="fa-solid fa-chevron-left text-[9px] text-slate-400 group-hover/shelfmed:text-cyan-300 group-hover/shelfmed:-translate-x-0.5 transition-transform duration-200"></i>
+                                            </div>
                                         </div>
+                                        <p class="text-[11px] text-slate-400 leading-tight mt-0.5">Family Medicine Cabinet &amp; Dosage Tracker</p>
                                     </div>
-                                    <p class="text-[11px] text-slate-400 leading-tight mt-0.5">SA Receipt OCR, Budget &amp; Price Compare</p>
+                                </a>
+                                <!-- Side Flyout Subpages (Zero vertical shift!) -->
+                                <div class="absolute right-full top-0 pr-2 w-64 opacity-0 invisible translate-x-2 group-hover/shelfmed:opacity-100 group-hover/shelfmed:visible group-hover/shelfmed:translate-x-0 transition-all duration-200 z-50">
+                                    <div class="rounded-2xl bg-slate-950/95 backdrop-blur-xl border border-cyan-500/40 shadow-[0_20px_50px_rgba(0,0,0,0.95)] p-2 space-y-1">
+                                        <div class="px-2.5 py-1 text-[10px] font-mono uppercase tracking-wider text-cyan-400 border-b border-slate-800/80 mb-1">ShelfMed Pages</div>
+                                        <a href="../shelfmed.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-200 hover:text-white hover:bg-cyan-500/15 transition">
+                                            <span><i class="fa-solid fa-mobile-screen-button text-cyan-400 w-4 mr-1.5"></i>App Overview</span>
+                                        </a>
+                                        <a href="../shelfmed/watch.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-emerald-300 hover:text-white hover:bg-cyan-500/15 transition">
+                                            <span><i class="fa-solid fa-circle-play text-emerald-400 w-4 mr-1.5"></i>Watch Video Demo</span>
+                                        </a>
+                                        <a href="../shelfmed/guide.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-cyan-300 hover:text-white hover:bg-cyan-500/15 transition">
+                                            <span><i class="fa-solid fa-book-medical text-emerald-400 w-4 mr-1.5"></i>Medicine Guide</span>
+                                            <span class="text-[9px] px-1.5 py-0.5 rounded bg-cyan-500/20 text-cyan-200">10</span>
+                                        </a>
+                                        <a href="../shelfmed/privacy.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-cyan-500/15 transition">
+                                            <span><i class="fa-solid fa-user-shield text-emerald-400 w-4 mr-1.5"></i>Privacy Policy</span>
+                                            <span class="text-[9px] text-slate-500">9 Langs</span>
+                                        </a>
+                                        <a href="../shelfmed/tos.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-cyan-500/15 transition">
+                                            <span><i class="fa-solid fa-file-contract text-amber-400 w-4 mr-1.5"></i>Terms of Service</span>
+                                            <span class="text-[9px] text-slate-500">9 Langs</span>
+                                        </a>
+                                    </div>
                                 </div>
-                            </a>
-
-                            <!-- Slip Tracker ZA Hover Subpages -->
-                            <div class="max-h-0 opacity-0 overflow-hidden group-hover/sliptracker:max-h-52 group-hover/sliptracker:opacity-100 group-hover/sliptracker:mt-1.5 group-hover/sliptracker:mb-1 transition-all duration-300 pl-3 ml-5 border-l-2 border-emerald-500/40 space-y-1">
-                                <a href="../sliptrackerza.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-emerald-500/15 transition">
-                                    <span><i class="fa-solid fa-receipt text-emerald-400 w-4 mr-1"></i>App Overview</span>
-                                </a>
-                                <a href="../sliptrackerza/watch.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-emerald-300 hover:text-white hover:bg-emerald-500/15 transition">
-                                    <span><i class="fa-solid fa-circle-play text-emerald-400 w-4 mr-1"></i>Watch Video Demo</span>
-                                </a>
-                                <a href="../sliptrackerza/guide.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-cyan-300 hover:text-white hover:bg-emerald-500/15 transition">
-                                    <span><i class="fa-solid fa-book-open text-emerald-400 w-4 mr-1"></i>Grocery &amp; Receipt Guide</span>
-                                    <span class="text-[9px] px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-200">10 Problems</span>
-                                </a>
-                                <a href="../sliptrackerza/privacy.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-emerald-500/15 transition">
-                                    <span><i class="fa-solid fa-user-shield text-cyan-400 w-4 mr-1"></i>Privacy Policy</span>
-                                    <span class="text-[9px] text-slate-500">9 Langs</span>
-                                </a>
-                                <a href="../sliptrackerza/tos.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-emerald-500/15 transition">
-                                    <span><i class="fa-solid fa-file-contract text-amber-400 w-4 mr-1"></i>Terms of Service</span>
-                                    <span class="text-[9px] text-slate-500">9 Langs</span>
-                                </a>
                             </div>
-                        </div>
 
-                        <!-- 3rd App: MyStall: POS & Inventory -->
-                        <div class="relative group/mystall rounded-xl hover:bg-slate-900/60 transition p-1 mt-1">
-                            <a href="../mystall.html" class="flex items-start gap-3 p-2 rounded-xl hover:bg-orange-500/15 border border-transparent hover:border-orange-500/30 transition">
-                                <img src="../images/mystall-icon.png" alt="MyStall: POS & Inventory" class="w-10 h-10 rounded-xl object-cover bg-white p-0.5 shrink-0 shadow-[0_0_15px_rgba(255,107,53,0.45)] border border-orange-500/30">
-                                <div class="flex-grow min-w-0">
-                                    <div class="flex items-center justify-between gap-1">
-                                        <span class="text-sm font-bold text-white group-hover/mystall:text-orange-300 transition">MyStall POS</span>
-                                        <div class="flex items-center gap-1.5">
-                                            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-orange-500/20 text-orange-300 border border-orange-500/30">v2.0.1</span>
-                                            <i class="fa-solid fa-chevron-down text-[9px] text-slate-400 group-hover/mystall:text-orange-300 group-hover/mystall:rotate-180 transition-transform duration-200"></i>
+                            <!-- 2nd App: Slip Tracker ZA -->
+                            <div class="relative group/sliptracker rounded-xl hover:bg-slate-900/60 transition p-1 mt-1">
+                                <a href="../sliptrackerza.html" class="flex items-start gap-3 p-2 rounded-xl hover:bg-emerald-500/15 border border-transparent hover:border-emerald-500/30 transition">
+                                    <img src="../images/sliptrackerza-icon.png" alt="Slip Tracker ZA" class="w-10 h-10 rounded-xl object-cover shrink-0 shadow-[0_0_15px_rgba(52,211,153,0.45)] border border-emerald-500/30">
+                                    <div class="flex-grow min-w-0">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-sm font-bold text-white group-hover/sliptracker:text-emerald-300 transition">Slip Tracker ZA</span>
+                                            <div class="flex items-center gap-1.5">
+                                                <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">v2.0.0</span>
+                                                <i class="fa-solid fa-chevron-left text-[9px] text-slate-400 group-hover/sliptracker:text-emerald-300 group-hover/sliptracker:-translate-x-0.5 transition-transform duration-200"></i>
+                                            </div>
                                         </div>
+                                        <p class="text-[11px] text-slate-400 leading-tight mt-0.5">SA Receipt OCR, Bill Split &amp; Price Compare</p>
                                     </div>
-                                    <p class="text-[11px] text-slate-400 leading-tight mt-0.5">Market Stall POS, Stock &amp; Combo Deals</p>
+                                </a>
+                                <!-- Side Flyout Subpages -->
+                                <div class="absolute right-full top-0 pr-2 w-64 opacity-0 invisible translate-x-2 group-hover/sliptracker:opacity-100 group-hover/sliptracker:visible group-hover/sliptracker:translate-x-0 transition-all duration-200 z-50">
+                                    <div class="rounded-2xl bg-slate-950/95 backdrop-blur-xl border border-emerald-500/40 shadow-[0_20px_50px_rgba(0,0,0,0.95)] p-2 space-y-1">
+                                        <div class="px-2.5 py-1 text-[10px] font-mono uppercase tracking-wider text-emerald-400 border-b border-slate-800/80 mb-1">Slip Tracker ZA Pages</div>
+                                        <a href="../sliptrackerza.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-200 hover:text-white hover:bg-emerald-500/15 transition">
+                                            <span><i class="fa-solid fa-receipt text-emerald-400 w-4 mr-1.5"></i>App Overview</span>
+                                        </a>
+                                        <a href="../sliptrackerza/watch.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-emerald-300 hover:text-white hover:bg-emerald-500/15 transition">
+                                            <span><i class="fa-solid fa-circle-play text-emerald-400 w-4 mr-1.5"></i>Watch Video Demo</span>
+                                        </a>
+                                        <a href="../sliptrackerza/guide.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-cyan-300 hover:text-white hover:bg-emerald-500/15 transition">
+                                            <span><i class="fa-solid fa-book-open text-emerald-400 w-4 mr-1.5"></i>Shopping &amp; Slip Guide</span>
+                                            <span class="text-[9px] px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-200">14</span>
+                                        </a>
+                                        <a href="../sliptrackerza/privacy.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-emerald-500/15 transition">
+                                            <span><i class="fa-solid fa-user-shield text-cyan-400 w-4 mr-1.5"></i>Privacy Policy</span>
+                                            <span class="text-[9px] text-slate-500">9 Langs</span>
+                                        </a>
+                                        <a href="../sliptrackerza/tos.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-emerald-500/15 transition">
+                                            <span><i class="fa-solid fa-file-contract text-amber-400 w-4 mr-1.5"></i>Terms of Service</span>
+                                            <span class="text-[9px] text-slate-500">9 Langs</span>
+                                        </a>
+                                    </div>
                                 </div>
-                            </a>
-                            <div class="max-h-0 opacity-0 overflow-hidden group-hover/mystall:max-h-48 group-hover/mystall:opacity-100 group-hover/mystall:mt-1.5 group-hover/mystall:mb-1 transition-all duration-300 pl-3 ml-5 border-l-2 border-orange-500/40 space-y-1">
-                                <a href="../mystall.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-orange-500/15 transition">
-                                    <span><i class="fa-solid fa-cash-register text-orange-400 w-4 mr-1"></i>App Overview</span>
-                                </a>
-                                <a href="../mystall/watch.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-emerald-300 hover:text-white hover:bg-orange-500/15 transition">
-                                    <span><i class="fa-solid fa-circle-play text-emerald-400 w-4 mr-1"></i>Watch Video Demo</span>
-                                </a>
-                                <a href="../mystall/guide.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-cyan-300 hover:text-white hover:bg-orange-500/15 transition">
-                                    <span><i class="fa-solid fa-store text-orange-400 w-4 mr-1"></i>Stall &amp; Vendor POS Guide</span>
-                                    <span class="text-[9px] px-1.5 py-0.5 rounded bg-orange-500/20 text-orange-200">12 Problems</span>
-                                </a>
-                                <a href="../mystall/privacy.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-orange-500/15 transition">
-                                    <span><i class="fa-solid fa-user-shield text-cyan-400 w-4 mr-1"></i>Privacy Policy</span>
-                                    <span class="text-[9px] text-slate-500">9 Langs</span>
-                                </a>
-                                <a href="../mystall/tos.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-orange-500/15 transition">
-                                    <span><i class="fa-solid fa-file-contract text-amber-400 w-4 mr-1"></i>Terms of Service</span>
-                                    <span class="text-[9px] text-slate-500">9 Langs</span>
-                                </a>
                             </div>
-                        </div>
-                        <!-- 4th App: PartyHub: Local Party Games -->
-                        <div class="relative group/partyhub rounded-xl hover:bg-slate-900/60 transition p-1 mt-1">
-                            <a href="../partyhub.html" class="flex items-start gap-3 p-2 rounded-xl hover:bg-pink-500/15 border border-transparent hover:border-pink-500/30 transition">
-                                <img src="../images/partyhub-icon.png" alt="PartyHub: Local Party Games" class="w-10 h-10 rounded-xl object-cover shrink-0 shadow-[0_0_15px_rgba(236,72,153,0.45)] border border-pink-500/30">
-                                <div class="flex-grow min-w-0">
-                                    <div class="flex items-center justify-between gap-1">
-                                        <span class="text-sm font-bold text-white group-hover/partyhub:text-pink-300 transition">PartyHub</span>
-                                        <div class="flex items-center gap-1.5">
-                                            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-pink-500/20 text-pink-300 border border-pink-500/30">v1.0.0</span>
-                                            <i class="fa-solid fa-chevron-down text-[9px] text-slate-400 group-hover/partyhub:text-pink-300 group-hover/partyhub:rotate-180 transition-transform duration-200"></i>
+
+                            <!-- 3rd App: MyStall: POS & Inventory -->
+                            <div class="relative group/mystall rounded-xl hover:bg-slate-900/60 transition p-1 mt-1">
+                                <a href="../mystall.html" class="flex items-start gap-3 p-2 rounded-xl hover:bg-orange-500/15 border border-transparent hover:border-orange-500/30 transition">
+                                    <img src="../images/mystall-icon.png" alt="MyStall: POS & Inventory" class="w-10 h-10 rounded-xl object-cover bg-white p-0.5 shrink-0 shadow-[0_0_15px_rgba(255,107,53,0.45)] border border-orange-500/30">
+                                    <div class="flex-grow min-w-0">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-sm font-bold text-white group-hover/mystall:text-orange-300 transition">MyStall POS</span>
+                                            <div class="flex items-center gap-1.5">
+                                                <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-orange-500/20 text-orange-300 border border-orange-500/30">v2.0.1</span>
+                                                <i class="fa-solid fa-chevron-left text-[9px] text-slate-400 group-hover/mystall:text-orange-300 group-hover/mystall:-translate-x-0.5 transition-transform duration-200"></i>
+                                            </div>
                                         </div>
+                                        <p class="text-[11px] text-slate-400 leading-tight mt-0.5">Market Stall POS, Stock &amp; Combo Deals</p>
                                     </div>
-                                    <p class="text-[11px] text-slate-400 leading-tight mt-0.5">20 Offline Party Games &amp; P2P Multiplayer</p>
+                                </a>
+                                <!-- Side Flyout Subpages -->
+                                <div class="absolute right-full top-0 pr-2 w-64 opacity-0 invisible translate-x-2 group-hover/mystall:opacity-100 group-hover/mystall:visible group-hover/mystall:translate-x-0 transition-all duration-200 z-50">
+                                    <div class="rounded-2xl bg-slate-950/95 backdrop-blur-xl border border-orange-500/40 shadow-[0_20px_50px_rgba(0,0,0,0.95)] p-2 space-y-1">
+                                        <div class="px-2.5 py-1 text-[10px] font-mono uppercase tracking-wider text-orange-400 border-b border-slate-800/80 mb-1">MyStall POS Pages</div>
+                                        <a href="../mystall.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-200 hover:text-white hover:bg-orange-500/15 transition">
+                                            <span><i class="fa-solid fa-cash-register text-orange-400 w-4 mr-1.5"></i>App Overview</span>
+                                        </a>
+                                        <a href="../mystall/watch.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-emerald-300 hover:text-white hover:bg-orange-500/15 transition">
+                                            <span><i class="fa-solid fa-circle-play text-emerald-400 w-4 mr-1.5"></i>Watch Video Demo</span>
+                                        </a>
+                                        <a href="../mystall/guide.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-cyan-300 hover:text-white hover:bg-orange-500/15 transition">
+                                            <span><i class="fa-solid fa-store text-orange-400 w-4 mr-1.5"></i>Vendor POS Guide</span>
+                                            <span class="text-[9px] px-1.5 py-0.5 rounded bg-orange-500/20 text-orange-200">12</span>
+                                        </a>
+                                        <a href="../mystall/privacy.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-orange-500/15 transition">
+                                            <span><i class="fa-solid fa-user-shield text-cyan-400 w-4 mr-1.5"></i>Privacy Policy</span>
+                                            <span class="text-[9px] text-slate-500">9 Langs</span>
+                                        </a>
+                                        <a href="../mystall/tos.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-orange-500/15 transition">
+                                            <span><i class="fa-solid fa-file-contract text-amber-400 w-4 mr-1.5"></i>Terms of Service</span>
+                                            <span class="text-[9px] text-slate-500">9 Langs</span>
+                                        </a>
+                                    </div>
                                 </div>
-                            </a>
-                            <div class="max-h-0 opacity-0 overflow-hidden group-hover/partyhub:max-h-48 group-hover/partyhub:opacity-100 group-hover/partyhub:mt-1.5 group-hover/partyhub:mb-1 transition-all duration-300 pl-3 ml-5 border-l-2 border-pink-500/40 space-y-1">
-                                <a href="../partyhub.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-pink-500/15 transition">
-                                    <span><i class="fa-solid fa-gamepad text-pink-400 w-4 mr-1"></i>App Overview</span>
+                            </div>
+
+                            <!-- 4th App: PartyHub: Local Party Games -->
+                            <div class="relative group/partyhub rounded-xl hover:bg-slate-900/60 transition p-1 mt-1">
+                                <a href="../partyhub.html" class="flex items-start gap-3 p-2 rounded-xl hover:bg-pink-500/15 border border-transparent hover:border-pink-500/30 transition">
+                                    <img src="../images/partyhub-icon.png" alt="PartyHub: Local Party Games" class="w-10 h-10 rounded-xl object-cover shrink-0 shadow-[0_0_15px_rgba(236,72,153,0.45)] border border-pink-500/30">
+                                    <div class="flex-grow min-w-0">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-sm font-bold text-white group-hover/partyhub:text-pink-300 transition">PartyHub</span>
+                                            <div class="flex items-center gap-1.5">
+                                                <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-pink-500/20 text-pink-300 border border-pink-500/30">v1.0.0</span>
+                                                <i class="fa-solid fa-chevron-left text-[9px] text-slate-400 group-hover/partyhub:text-pink-300 group-hover/partyhub:-translate-x-0.5 transition-transform duration-200"></i>
+                                            </div>
+                                        </div>
+                                        <p class="text-[11px] text-slate-400 leading-tight mt-0.5">20 Offline Party Games &amp; P2P Multiplayer</p>
+                                    </div>
                                 </a>
-                                <a href="../partyhub/watch.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-emerald-300 hover:text-white hover:bg-pink-500/15 transition">
-                                    <span><i class="fa-solid fa-circle-play text-emerald-400 w-4 mr-1"></i>Interactive Feature Tour</span>
-                                </a>
-                                <a href="../partyhub/guide.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-cyan-300 hover:text-white hover:bg-pink-500/15 transition">
-                                    <span><i class="fa-solid fa-dice text-pink-400 w-4 mr-1"></i>20 Party Games Guide</span>
-                                    <span class="text-[9px] px-1.5 py-0.5 rounded bg-pink-500/20 text-pink-200">12 Problems</span>
-                                </a>
-                                <a href="../partyhub/privacy.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-pink-500/15 transition">
-                                    <span><i class="fa-solid fa-user-shield text-cyan-400 w-4 mr-1"></i>Privacy Policy</span>
-                                    <span class="text-[9px] text-slate-500">9 Langs</span>
-                                </a>
-                                <a href="../partyhub/tos.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-pink-500/15 transition">
-                                    <span><i class="fa-solid fa-file-contract text-amber-400 w-4 mr-1"></i>Terms of Service</span>
-                                    <span class="text-[9px] text-slate-500">9 Langs</span>
-                                </a>
+                                <!-- Side Flyout Subpages -->
+                                <div class="absolute right-full bottom-0 pr-2 w-64 opacity-0 invisible translate-x-2 group-hover/partyhub:opacity-100 group-hover/partyhub:visible group-hover/partyhub:translate-x-0 transition-all duration-200 z-50">
+                                    <div class="rounded-2xl bg-slate-950/95 backdrop-blur-xl border border-pink-500/40 shadow-[0_20px_50px_rgba(0,0,0,0.95)] p-2 space-y-1">
+                                        <div class="px-2.5 py-1 text-[10px] font-mono uppercase tracking-wider text-pink-400 border-b border-slate-800/80 mb-1">PartyHub Pages</div>
+                                        <a href="../partyhub.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-200 hover:text-white hover:bg-pink-500/15 transition">
+                                            <span><i class="fa-solid fa-gamepad text-pink-400 w-4 mr-1.5"></i>App Overview</span>
+                                        </a>
+                                        <a href="../partyhub/watch.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-emerald-300 hover:text-white hover:bg-pink-500/15 transition">
+                                            <span><i class="fa-solid fa-circle-play text-emerald-400 w-4 mr-1.5"></i>Interactive Feature Tour</span>
+                                        </a>
+                                        <a href="../partyhub/guide.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-cyan-300 hover:text-white hover:bg-pink-500/15 transition">
+                                            <span><i class="fa-solid fa-dice text-pink-400 w-4 mr-1.5"></i>20 Party Games Guide</span>
+                                            <span class="text-[9px] px-1.5 py-0.5 rounded bg-pink-500/20 text-pink-200">12</span>
+                                        </a>
+                                        <a href="../partyhub/privacy.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-pink-500/15 transition">
+                                            <span><i class="fa-solid fa-user-shield text-cyan-400 w-4 mr-1.5"></i>Privacy Policy</span>
+                                            <span class="text-[9px] text-slate-500">9 Langs</span>
+                                        </a>
+                                        <a href="../partyhub/tos.html" class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 hover:text-white hover:bg-pink-500/15 transition">
+                                            <span><i class="fa-solid fa-file-contract text-amber-400 w-4 mr-1.5"></i>Terms of Service</span>
+                                            <span class="text-[9px] text-slate-500">9 Langs</span>
+                                        </a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
