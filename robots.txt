@@ -1,10 +1,14 @@
 # ReederDevelopments — robots.txt
-# Optimized for Traditional Search Engines (Google, Bing, Apple) & AI Search Agents (SAO/GEO/AEO)
+# Optimized for Traditional Search Engines (Google, Bing, Apple) & AI Search / Answer Engines (GEO / AEO / SAO)
 
 User-agent: *
 Allow: /
 Disallow: /.git/
 Disallow: /scratch/
+Disallow: /print-studio/
+Disallow: /adverts-a5.html
+Disallow: /business-card.html
+Disallow: /document-cover.html
 
 # Traditional Search Engines
 User-agent: Googlebot
@@ -28,32 +32,45 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-# AI Search & Answer Engines (SAO / GEO / AEO)
-User-agent: GPTBot
-Allow: /
-
+# OpenAI Search & Training Crawlers (OAI-SearchBot governs ChatGPT Search citability)
 User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+# Anthropic Search & Training Crawlers (Claude-SearchBot governs Claude Search citability)
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: Claude-Web
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
+# Perplexity AI Search & User Fetchers
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+# Google Gemini, Vertex AI & Apple Intelligence Grounding
 User-agent: Google-Extended
 Allow: /
 
+User-agent: Google-CloudVertexBot
+Allow: /
+
 User-agent: Applebot-Extended
+Allow: /
+
+# Additional Answer Engine & Ecosystem Crawlers
+User-agent: DuckAssistBot
 Allow: /
 
 User-agent: Amazonbot
@@ -62,13 +79,7 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
-User-agent: Cohere-ai
-Allow: /
-
-User-agent: DuckAssistBot
+User-agent: cohere-ai
 Allow: /
 
 Sitemap: https://reederdevelopments.co.za/sitemap.xml
-# AI Context Indices:
-# https://reederdevelopments.co.za/llms.txt
-# https://reederdevelopments.co.za/llms-full.txt

@@ -5,6 +5,7 @@
 > 1. **ShelfMed (`v2.0.0`)** — `com.reederdevelopments.shelfmed`
 > 2. **MyStall: POS & Inventory (`v2.0.1`)** — `com.reederdevelopments.mystallpos`
 > 3. **Slip Tracker ZA (`v2.0.0`)** — `com.reederdevelopments.sliptrackerza`
+> 4. **PartyHub: Local Party Games (`v1.0.0`)** — `com.reederdevelopments.party_games`
 
 ---
 
@@ -128,9 +129,95 @@ Try the live WhatsApp Receipt Tester at: https://reederdevelopments.co.za/mystal
 | **`nl` (Dutch)** | `Slip Tracker ZA: Kassabon OCR` | `29` | `100% offline AI kassabonscanner, WhatsApp-rekeningdeler en prijsvergelijker.` | `76` |
 | **`sw` (Swahili)** | `Slip Tracker ZA: Risiti OCR` | `27` | `Kichanganuzi cha risiti 100% nje ya mtandao, kigawanya bili WhatsApp na bei.` | `76` |
 
+#### Slip Tracker ZA Full Description Template (Copy-Paste Ready for Play Console)
+
+##### English (`en-ZA` / `en-NA`)
+```text
+Slip Tracker ZA (v2.0.0) is the 100% offline, zero-bank-login AI OCR receipt scanner, restaurant bill splitter, and grocery price comparator built for South Africa (R ZAR) and Namibia (N$ NAD).
+
+Stop giving third-party budget apps your banking passwords or losing SARS / NamRA tax deductions and appliance warranties when thermal paper till slips fade! Slip Tracker ZA processes every slip locally on your phone using Google ML Kit OCR.
+
+KEY FEATURES IN SLIP TRACKER ZA v2.0.0:
+• 100% Offline AI Receipt & Till Slip OCR Scanner: Snap any slip to automatically extract store name, date, line items, 15% VAT, loyalty savings (Xtra Savings, Smart Shopper, WRewards, Clicks ClubCard), and fuel slip litres/odometer readings.
+• 150+ South African & Namibian Retailers Supported: Works seamlessly with Checkers, Pick n Pay, Woolworths, SPAR, Shoprite, Dis-Chem, Clicks, Makro, Game, Builders, Engen, Shell, BP, TotalEnergies, Sasol, Woermann Brock, and local pharmacies.
+• Instant WhatsApp Restaurant Bill, VAT & Tip Splitter: Snap a restaurant bill, tap items per friend, add a 10%–15% tip, and share a clean itemized split summary directly to WhatsApp.
+• Personal Inflation Radar & Basket Price Comparison: Track how milk, bread, eggs, meat, and fuel prices change over time across stores in your area.
+• Live Shelf Price Tag vs. Till Overcharge Checker: Scan shelf price tags while walking the aisles to keep a running basket total and verify till accuracy at checkout.
+• Warranty Expiry Vault & SARS / NamRA Tax Exporter: Preserve high-contrast digital slip proofs for electronics/appliances and export categorized CSV/PDF tax schedules for medical out-of-pocket expenses, home office, and business travel logbooks.
+
+100% Free Core • Zero Bank Logins • Built by ReederDevelopments (https://reederdevelopments.co.za/sliptrackerza.html)
+```
+
 ---
 
-### 1.4 Google Play Console Custom Store Listing Country-Targeting Setup Guide
+### 1.4 PartyHub: Local Party Games (`v1.0.0`) — `com.reederdevelopments.party_games`
+
+| Locale | App Title (`<= 30 chars`) | Chars | Short Description (`<= 80 chars`) | Chars |
+| :--- | :--- | :---: | :--- | :---: |
+| **`en` (Global / ZA / NA / US / UK)** | `PartyHub: 20 Local Party Games` | `30` | `Offline charades, taboo, spyfall & trivia! 1-phone Pass & Play or Bluetooth P2P.` | `80` |
+| **`es` (Spain & LATAM)** | `PartyHub: 20 Juegos de Fiesta` | `29` | `Charadas, Tabú, Spyfall, Impostor y Trivia 100% offline en 1 móvil o Bluetooth.` | `79` |
+| **`pt` (Brazil, Portugal, AO, MZ)** | `PartyHub: 20 Jogos de Festa` | `27` | `Mímica, Tabu, Spyfall, Impostor e Trivia 100% offline em 1 celular ou Bluetooth.` | `80` |
+| **`fr` (France, BE, CH, Canada, Africa)** | `PartyHub: 20 Jeux de Soirée` | `27` | `Mimes, Taboo, Spyfall, Loup-Garou et Quiz 100% hors ligne sur 1 téléphone.` | `74` |
+| **`de` (DACH & Namibia `de-NA`)** | `PartyHub: 20 Offline-Spiele` | `27` | `Stirnraten, Tabu, Spyfall, Werwolf & Quiz offline per Pass & Play oder Bluetooth` | `80` |
+| **`nl` (Netherlands & Belgium)** | `PartyHub: 20 Offline Partyspel` | `30` | `Hints, Taboe, Spyfall, Weerwolven & Quiz 100% offline op 1 telefoon of Bluetooth` | `80` |
+| **`sw` (Kenya, Tanzania, East Africa)** | `PartyHub: Michezo 20 ya Chama` | `29` | `Charades, Taboo, Spyfall na Trivia 100% nje ya mtandao kwa simu 1 au Bluetooth.` | `79` |
+| **`af` (South Africa & Namibia)** | `PartyHub: 20 Partytjie-Spele` | `28` | `100% vanlyn Charades, Taboo, Spyfall, Weerwolf & Vasvra op 1 foon of Bluetooth.` | `79` |
+| **`zu` (South Africa)** | `PartyHub: Imidlalo Yephathi 20` | `30` | `Charades, Taboo, Spyfall ne-Trivia esebenza 100% offline ngocingo 1 noma P2P.` | `77` |
+
+#### PartyHub Full Description Templates (Copy-Paste Ready for Play Console)
+
+##### English (`en-ZA` / `en-NA` / `en-US` / `en-GB`)
+```text
+PartyHub: Local Party Games (v1.0.0) packs 20 complete offline multiplayer party games into one lightweight Android app—playable on a single shared phone (Pass & Play) or across up to 16 phones using zero-data P2P Wi-Fi Direct & Bluetooth Host & Join.
+
+No internet required. No user accounts. No recurring monthly subscriptions like Heads Up! or Psych!, and no TV or Steam console required like Jackbox Party Pack. Whether you are at a South African braai during load-shedding, a student house party, a camping trip, a road trip, or family game night, PartyHub turns any circle of friends into an instant game room.
+
+ALL 20 OFFLINE PARTY GAMES INCLUDED:
+1. Charades (Tilt-to-Score): Hold the phone to your forehead! Tilt DOWN for Correct, Tilt UP to Pass with auto-calibrated accelerometer controls.
+2. Forbidden Words (Taboo-Style): Describe the target word to your team without speaking any of the 5 forbidden taboo words before the buzzer sounds.
+3. Who Am I? (Forehead Guessing): Ask yes/no questions to deduce the celebrity, character, or animal on your forehead.
+4. Spyfall (Find the Undercover Spy): Everyone receives the same secret location except the Spy. Ask clever questions to expose the Spy before they guess the location!
+5. Mafia / Werewolf (Social Deduction): Automated narrator guides Night actions (Werewolves, Doctor, Detective) and Day village elimination votes.
+6. Impostor / Chameleon: Blend in with a single clue word when everyone else knows the secret topic—or catch the Chameleon hiding in your group.
+7. Rapid Fire (5 Second Rule): Name 3 things in the category before the 5-second countdown hits zero!
+8. Trivia Showdown: Multi-category buzzer quiz across Pop Culture, Science, Geography, History, Sports, and Music.
+9. Truth or Dare (4 Intensity Tiers): Switch between Family Safe, Teen, Party, and Spicy 18+ decks so every group plays comfortably.
+10. Never Have I Ever: Classic icebreaker and confession prompts filtered by group vibe.
+11. Most Likely To: Point on the count of 3 and vote on who in the room fits the prompt best.
+12. Would You Rather: Hilarious dilemma debates where players guess the majority room vote.
+13. Hot Potato (Pass the Bomb): Think fast and pass the phone before the randomized ticking bomb explodes!
+14. Drawing & Sketch Relay: Draw secret prompts on the touch canvas and guess what your friends sketched.
+15. Category Chain (Word Bomb): Name a valid item in the category before the fuse burns out—no repeats allowed.
+16. Liar's Dice / Bluffing: Out-bluff the table in high-stakes hidden probability rounds.
+17. Two Truths & A Lie: Craft two real facts and one convincing lie—score points for fooling the room.
+18. Wavelength / Mind Meld: Align your clue on the spectrum scale so your team dials into the exact hidden target zone.
+19. Emoji Decoder: Race to decode movies, songs, idioms, and pop culture phrases written entirely in emojis.
+20. Sound & Accent Mimic: Replicate hilarious sound effects, impressions, and accents judged by the room.
+
+DUAL MULTIPLAYER ENGINE & CUSTOM DECK STUDIO:
+• 1-Phone Pass & Play + Tilt-to-Score: Zero setup—just type player names and pass one phone around the couch or campfire.
+• P2P Host & Join (Zero Internet / Zero Mobile Data): One player taps Host Room and friends scan a QR code or enter a 4-letter PIN over Google Nearby Connections (Bluetooth + peer-to-peer Wi-Fi Direct) to receive secret roles (Spy, Werewolf, Impostor) and vote from their own screens.
+• Custom Deck Builder: Create unlimited custom word lists, local slang decks, inside jokes, bridal shower prompts, or classroom vocabulary cards.
+
+17 Generous Free Games • Optional 1-Time Lifetime Pro Unlock (No Subscriptions!) • Built by ReederDevelopments (https://reederdevelopments.co.za/partyhub.html)
+```
+
+---
+
+### 1.5 Google Play Console 8-Screenshot Caption Storyboard & Category Matrix (All 4 Apps)
+
+Per Google Play ASO best practices, upload 8 vertical (`9:16`) screenshots per app with short, high-contrast benefit captions in the top 25% of each frame:
+
+| App | Primary Category | Secondary Tags | 8-Screenshot Caption Storyboard (Slots 1 to 8) |
+| :--- | :--- | :--- | :--- |
+| **ShelfMed (`v2.0.0`)** | `Medical` (or `Health & Fitness`) | `Medicine Reminder`, `Pill Tracker`, `Health`, `Family`, `Offline` | **1.** 100% Offline Family Medicine Cabinet & Pill Log<br>**2.** "Once Opened" (PAO) Syrup & Eye Drop Discard Timer<br>**3.** 80+ Active Ingredient Overdose & Allergy Shield<br>**4.** FEFO Expiry Radar (90 / 60 / 30-Day Alerts)<br>**5.** On-Device AI OCR & SAHPRA S0–S6 Medicine Scanner<br>**6.** Zero-Cloud AES-256 QR Family Cabinet Sync<br>**7.** 1-Tap Doctor Visit PDF & Chronic Script Tracker<br>**8.** Senior High-Contrast & Dark Clinical Modes |
+| **MyStall POS (`v2.0.1`)** | `Business` | `Point of Sale`, `Inventory`, `Small Business`, `Invoicing`, `Offline` | **1.** 100% Offline POS for Market Stalls & Food Trucks<br>**2.** 1-Tap Rush Checkout & Smart Cash Change Calculator<br>**3.** Instant WhatsApp & Email Receipts (No Printer Needed)<br>**4.** 3-Tier Automated BOGO, Bundle & Combo Discounts<br>**5.** 10-Second End-of-Day Cash-Up (Z-Report) & Float<br>**6.** 5-Tab Stall Analytics & Next-Market Restock List<br>**7.** Multi-Stall PIN Profiles & 11 Global Currencies<br>**8.** Outdoor Sunlight High-Contrast & AES-256 Backups |
+| **Slip Tracker ZA (`v2.0.0`)** | `Finance` | `Expense Tracker`, `Receipt Scanner`, `Budget`, `Bill Splitter`, `Tax` | **1.** 100% Offline AI Receipt Scanner (Zero Bank Logins)<br>**2.** Instant WhatsApp Restaurant Bill, VAT & Tip Splitter<br>**3.** Compare Grocery Prices Across 150+ SA & NA Stores<br>**4.** Personal Inflation Radar & Monthly Category Budgets<br>**5.** Live Shelf Price Tag vs. Till Overcharge Checker<br>**6.** Never Lose a Faded Slip: Warranty Expiry Vault<br>**7.** 1-Tap SARS & NamRA Tax Deduction Schedule Export<br>**8.** Fuel Logbook: Track Litres, Odometer & Cost/km |
+| **PartyHub (`v1.0.0`)** | `Games -> Party` (or `Board`) | `Party Game`, `Charades`, `Trivia`, `Offline Multiplayer`, `Word Game` | **1.** 20 Offline Party Games in 1 App (Zero Wi-Fi Needed)<br>**2.** 1-Phone Pass & Play OR Multi-Phone Bluetooth P2P<br>**3.** Tilt-to-Score Forehead Charades & Rapid Fire<br>**4.** Spyfall, Werewolf & Impostor Secret Role Reveal<br>**5.** Forbidden Words (Taboo) & Trivia Buzzer Showdown<br>**6.** 4 Intensity Filters: Family Safe to Spicy 18+ Mode<br>**7.** Build Custom Word Decks for Inside Jokes & Events<br>**8.** 17 Free Games + 1-Time Lifetime Unlock (No Subs!) |
+
+---
+
+### 1.6 Google Play Console Custom Store Listing Country-Targeting Setup Guide
 
 In **Google Play Console $\rightarrow$ Grow users $\rightarrow$ Store presence $\rightarrow$ Custom store listings**, create the following **5 high-converting regional custom listings** for each app:
 
@@ -155,7 +242,7 @@ In **Google Play Console $\rightarrow$ Grow users $\rightarrow$ Store presence $
 
 ## PART 2: AlternativeTo.net Submission Pack (High-Authority SEO Backlinks & AI Entity Seeding)
 
-Submitting your 3 apps to [AlternativeTo.net](https://alternativeto.net/) is one of the fastest ways to earn high-DR dofollow/citation links and train AI search models (Perplexity, ChatGPT Search, Google AI Overviews) on your exact competitor relationships.
+Submitting your 4 apps to [AlternativeTo.net](https://alternativeto.net/) is one of the fastest ways to earn high-DR dofollow/citation links and train AI search models (Perplexity, ChatGPT Search, Google AI Overviews) on your exact competitor relationships.
 
 ### 2.1 ShelfMed Submission (`https://reederdevelopments.co.za/shelfmed.html`)
 - **App Name:** `ShelfMed: Medicine Tracker`
@@ -183,6 +270,15 @@ Submitting your 3 apps to [AlternativeTo.net](https://alternativeto.net/) is one
 - **Tags:** `receipt-scanner`, `ocr`, `budget-tracker`, `bill-splitter`, `price-comparison`, `offline-first`
 - **250-Char Summary:**
   > 100% offline, zero-bank-login AI OCR receipt and fuel slip scanner, WhatsApp restaurant bill & tip splitter, live shelf price tag cart calculator, SARS/NamRA tax exporter, and price comparison across 150+ South African & Namibian stores.
+
+### 2.4 PartyHub: Local Party Games Submission (`https://reederdevelopments.co.za/partyhub.html`)
+- **App Name:** `PartyHub: Local Party Games`
+- **License:** `Freemium` (17 Free Games + Optional 1-Time Lifetime Pro Unlock)
+- **Platforms:** `Android`, `Android Tablet`
+- **Primary "Alternative To" Targets:** `Jackbox Party Pack`, `Heads Up!`, `Psych! Outwit Your Friends`, `Picolo`, `Kahoot!`, `Out of the Loop`, `Triple Agent`, `Undercover`
+- **Tags:** `party-game`, `local-multiplayer`, `offline-games`, `charades`, `social-deduction`, `bluetooth-multiplayer`
+- **250-Char Summary:**
+  > 20 offline local multiplayer party games in 1 Android app—including Tilt Charades, Taboo, Spyfall, Werewolf, Impostor, Trivia, and Truth or Dare. Play on 1 phone (Pass & Play) or connect up to 16 phones offline via P2P Wi-Fi Direct & Bluetooth.
 
 ---
 
@@ -250,19 +346,20 @@ Download ShelfMed free on Google Play:
 📲 https://play.google.com/store/apps/details?id=com.reederdevelopments.shelfmed
 ```
 
+### 3.4 Student Societies, Braai Groups, Camping & Board Game Café Outreach (`PartyHub: Local Party Games`)
+**Target Audience:** University residences & student societies (Stellenbosch, UCT, UP/Tuks, Wits, UFS, UNAM), camping/overlanding groups in South Africa & Namibia, board game cafés, and Reddit (`r/AndroidGaming`, `r/localmultiplayergames`, `r/southafrica`).
 
----
+#### WhatsApp / Community Post Template
+```text
+🎉 No Wi-Fi at the braai, campsite, or load-shedding game night? I built *PartyHub: Local Party Games (v1.0.0)*—an offline Android party game suite with 20 games in 1 app!
 
-## 1D. PartyHub: Local Party Games (`v1.0.0`) — `com.reederdevelopments.party_games`
+Instead of paying weekly subscriptions for Heads Up! or needing a TV and fast Wi-Fi for Jackbox, PartyHub works two ways:
+📱 *1-Phone Pass & Play:* Tilt-to-score Forehead Charades, Forbidden Words (Taboo), 5-Second Rapid Fire, Hot Potato & Trivia Showdown on a single shared phone.
+📡 *Zero-Data P2P Host & Join (2–16 Phones):* One player hosts a room and friends join via QR code or 4-letter PIN over Bluetooth & Wi-Fi Direct—so everyone gets secret Spyfall, Werewolf, or Impostor roles and votes on their own screen with ZERO internet or mobile data!
 
-| Locale | Target Markets | App Title (`<= 30 chars`) | Len | Short Description (`<= 80 chars`) | Len |
-| :--- | :--- | :--- | :---: | :--- | :---: |
-| `en` | Global / ZA / US / UK | `PartyHub: 20 Local Party Games` | 30 | `20 offline party games! 1-phone Pass & Play or Bluetooth P2P multiplayer.` | 73 |
-| `es` | LATAM & Spain | `PartyHub: 20 Juegos de Fiesta` | 29 | `20 juegos de fiesta offline: Charadas, Tabú, Spyfall, Verdad o Reto y P2P.` | 74 |
-| `pt` | Brazil & Portugal | `PartyHub: 20 Jogos de Festa` | 27 | `20 jogos de festa offline: Mímica, Tabu, Spyfall, Verdade ou Desafio e P2P.` | 75 |
-| `fr` | France, BE, CH, CA | `PartyHub: 20 Jeux de Soirée` | 27 | `20 jeux de soirée hors ligne : Mimes, Taboo, Spyfall, Action ou Vérité & P2P.` | 77 |
-| `de` | Germany, AT, CH, NA | `PartyHub: 20 Offline Partyspiele` | 30 | `20 Offline-Partyspiele: Stirnraten, Tabu, Spyfall, Werwolf & Bluetooth-P2P.` | 75 |
-| `nl` | Netherlands & Belgium | `PartyHub: 20 Offline Partygames` | 29 | `20 offline partygames: Hints, Taboe, Spyfall, Weerwolven & Bluetooth-P2P.` | 73 |
-| `sw` | Kenya & Tanzania | `PartyHub: Michezo 20 ya Sherehe` | 29 | `Michezo 20 ya sherehe nje ya mtandao kwa simu 1 au Bluetooth Host & Join!` | 73 |
-| `af` | South Africa & Namibia | `PartyHub: 20 Partytjiespeletjie` | 29 | `20 vanlyn partytjiespeletjies: Charades, Taboo, Spyfall, Weerwolf & Bluetooth.` | 78 |
-| `zu` | South Africa | `PartyHub: Imidlalo Yephathi 20` | 30 | `Imidlalo yephathi engu-20 ngaphandle kwe-inthanethi ne-Bluetooth Host & Join!` | 77 |
+Try our free *Interactive Game Night Picker & Live 5-Second Rapid Fire Demo* in your browser:
+👉 https://reederdevelopments.co.za/partyhub.html#interactive-party-tool
+
+Or download PartyHub free on Google Play (17 free games, zero subscriptions):
+📲 https://play.google.com/store/apps/details?id=com.reederdevelopments.party_games
+```
