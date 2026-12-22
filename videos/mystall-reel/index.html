@@ -1,0 +1,1201 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --bg-night: #080d21;
+        --bg-window: #111a3a;
+        --brand-orange: #f97316;
+        --brand-blue: #2563eb;
+        --brand-emerald: #10b981;
+        --brand-gold: #f59e0b;
+        --ink-dark: #0f172a;
+        --ink-muted: #334155;
+        --card-white: #ffffff;
+        --font-main: "Outfit", sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--bg-night);
+        font-family: var(--font-main);
+        -webkit-font-smoothing: antialiased;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+      .clip {
+        position: absolute;
+        inset: 0;
+      }
+
+      /* 1. 3D STUDIO ENVIRONMENT & CHARACTERS (Layer z-index: 1) */
+      #studio-stage {
+        z-index: 1;
+      }
+      #studio-world {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at 50% 38%, #1d2856 0%, #0b112c 58%, #060919 100%);
+      }
+      #camera-rig {
+        position: absolute;
+        inset: 0;
+      }
+      /* Skyscraper Night Window Grid */
+      .window-frame {
+        position: absolute;
+        top: 50px;
+        left: 50px;
+        width: 980px;
+        height: 1020px;
+        border: 14px solid #1e293b;
+        border-radius: 24px;
+        background: linear-gradient(180deg, #0b1330 0%, #172554 100%);
+        overflow: hidden;
+        box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.75);
+      }
+      .window-mullion-v1 {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 320px;
+        width: 14px;
+        background: #1e293b;
+        z-index: 4;
+      }
+      .window-mullion-v2 {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 650px;
+        width: 14px;
+        background: #1e293b;
+        z-index: 4;
+      }
+      .window-mullion-h1 {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 460px;
+        height: 14px;
+        background: #1e293b;
+        z-index: 4;
+      }
+      .building {
+        position: absolute;
+        bottom: 0;
+        background: linear-gradient(180deg, #1e295b 0%, #0f1738 100%);
+        border-top: 3px solid #334155;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+        padding: 22px;
+      }
+      .b-win {
+        height: 26px;
+        border-radius: 4px;
+        background: #fde047;
+        box-shadow: 0 0 12px rgba(253, 224, 71, 0.6);
+      }
+      .b-win.cyan {
+        background: #38bdf8;
+        box-shadow: 0 0 12px rgba(56, 189, 248, 0.5);
+      }
+      .b-win.off {
+        background: #1e293b;
+        box-shadow: none;
+      }
+
+      /* 3D Wooden Executive Podcast Desk */
+      .studio-desk {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 1020px;
+        bottom: 0;
+        background: linear-gradient(180deg, #c87d4d 0%, #9a5830 20%, #6e3b1c 62%, #47240f 100%);
+        border-top: 14px solid #e2a87f;
+        box-shadow: 0 -24px 60px rgba(0, 0, 0, 0.65);
+        z-index: 10;
+      }
+      .desk-grain {
+        position: absolute;
+        inset: 0;
+        background: repeating-linear-gradient(
+          0deg,
+          rgba(255, 255, 255, 0.03) 0px,
+          rgba(255, 255, 255, 0.03) 4px,
+          rgba(0, 0, 0, 0.06) 4px,
+          rgba(0, 0, 0, 0.06) 11px
+        );
+      }
+
+      /* CHARACTER 1: NEIL (3D Stylized Founder on Left) */
+      #char-neil {
+        position: absolute;
+        left: 45px;
+        top: 465px;
+        width: 440px;
+        height: 580px;
+        z-index: 6;
+      }
+      /* CHARACTER 2: MYSTALL AI (3D Glossy Orange Mascot with Headphones on Right) */
+      #char-bot {
+        position: absolute;
+        left: 505px;
+        top: 505px;
+        width: 440px;
+        height: 540px;
+        z-index: 7;
+      }
+
+      /* 2. FLOATING 3D SPEECH BUBBLE (Safe Zone: x 130..770, y 320..500) */
+      .speech-clip {
+        z-index: 30;
+      }
+      .speech-card {
+        position: absolute;
+        left: 130px;
+        top: 322px;
+        width: 640px;
+        min-height: 168px;
+        background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+        border-radius: 34px;
+        padding: 32px 34px 26px 34px;
+        box-shadow:
+          0 24px 48px rgba(4, 9, 26, 0.58),
+          0 0 0 4px rgba(255, 255, 255, 0.92),
+          inset 0 -6px 0 #cbd5e1;
+      }
+      .speaker-pill {
+        position: absolute;
+        top: -22px;
+        left: 34px;
+        padding: 6px 22px;
+        border-radius: 999px;
+        font-size: 28px;
+        font-weight: 900;
+        letter-spacing: 0.04em;
+        color: #ffffff;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.32);
+      }
+      .speaker-pill.neil {
+        background: #b45309;
+      }
+      .speaker-pill.bot {
+        background: #c2410c;
+        left: auto;
+        right: 34px;
+      }
+      .speech-tail {
+        position: absolute;
+        bottom: -20px;
+        width: 36px;
+        height: 36px;
+        background: #f1f5f9;
+        border-radius: 6px;
+        box-shadow: 6px 6px 12px rgba(4, 9, 26, 0.25);
+      }
+      .speech-tail.left {
+        left: 115px;
+      }
+      .speech-tail.right {
+        right: 115px;
+      }
+      .speech-words {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 10px;
+        align-items: baseline;
+      }
+      .w-token {
+        display: inline-block;
+        font-size: 32px;
+        font-weight: 800;
+        line-height: 1.24;
+        color: #0f172a;
+        padding: 2px 7px;
+        border-radius: 10px;
+      }
+
+      /* 3. 3D DESK TABLET MONITOR ON WOODEN DESK (Layer z-index: 20) */
+      .tablet-clip {
+        z-index: 20;
+      }
+      .tablet-frame {
+        position: absolute;
+        left: 130px;
+        top: 880px;
+        width: 650px;
+        height: 675px;
+        background: #0f172a;
+        border-radius: 38px;
+        padding: 18px;
+        box-shadow:
+          0 38px 72px rgba(0, 0, 0, 0.78),
+          0 0 0 7px #334155,
+          inset 0 2px 4px rgba(255, 255, 255, 0.25);
+      }
+      .tablet-stand {
+        position: absolute;
+        left: 292px;
+        bottom: -28px;
+        width: 66px;
+        height: 38px;
+        background: linear-gradient(90deg, #1e293b, #475569, #0f172a);
+        border-radius: 10px;
+        box-shadow: 0 14px 24px rgba(0, 0, 0, 0.65);
+      }
+      .tablet-screen {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
+        border-radius: 24px;
+        overflow: hidden;
+        padding: 22px 24px;
+      }
+      .tablet-topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 16px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid #cbd5e1;
+      }
+      .brand-chip {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 28px;
+        font-weight: 900;
+        color: #0f172a;
+      }
+      .brand-dot {
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        background: #ea580c;
+      }
+      .status-pill {
+        background: #b91c1c;
+        color: #ffffff;
+        font-size: 24px;
+        font-weight: 800;
+        padding: 6px 18px;
+        border-radius: 999px;
+      }
+      .status-pill.emerald {
+        background: #047857;
+      }
+
+      /* Screen Panels inside Tablet */
+      .t-panel {
+        position: absolute;
+        left: 24px;
+        right: 24px;
+        top: 88px;
+        bottom: 22px;
+      }
+      .notif-card {
+        background: #ffffff;
+        border-radius: 20px;
+        padding: 15px 20px;
+        margin-bottom: 13px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.09);
+        border: 2px solid #cbd5e1;
+      }
+      .notif-left {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .notif-badge {
+        width: 56px;
+        height: 56px;
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 26px;
+        font-weight: 900;
+        color: #ffffff;
+      }
+      .notif-title {
+        font-size: 28px;
+        font-weight: 800;
+        color: #0f172a;
+      }
+      .notif-sub {
+        font-size: 22px;
+        font-weight: 700;
+        color: #334155;
+      }
+      .notif-time {
+        font-size: 24px;
+        font-weight: 800;
+        color: #1d4ed8;
+      }
+
+      /* Screen 2: POS Grid */
+      .pos-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin-bottom: 16px;
+      }
+      .pos-tile {
+        background: #ffffff;
+        border-radius: 20px;
+        padding: 16px 18px;
+        border: 3px solid #cbd5e1;
+        box-shadow: 0 8px 18px rgba(15, 23, 42, 0.07);
+      }
+      .pos-tile-name {
+        font-size: 28px;
+        font-weight: 800;
+        color: #0f172a;
+        margin-bottom: 4px;
+      }
+      .pos-tile-price {
+        font-size: 30px;
+        font-weight: 900;
+        color: #c2410c;
+        font-family: var(--font-mono);
+      }
+      .pos-qty-badge {
+        display: inline-block;
+        background: #1d4ed8;
+        color: #ffffff;
+        font-size: 22px;
+        font-weight: 800;
+        padding: 4px 14px;
+        border-radius: 999px;
+        margin-top: 6px;
+      }
+      .combo-banner {
+        background: #047857;
+        color: #ffffff;
+        border-radius: 20px;
+        padding: 18px 22px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0 14px 28px rgba(4, 120, 87, 0.35);
+      }
+      .combo-title {
+        font-size: 28px;
+        font-weight: 900;
+      }
+      .combo-save {
+        background: #ffffff;
+        color: #065f46;
+        font-size: 26px;
+        font-weight: 900;
+        padding: 6px 16px;
+        border-radius: 12px;
+      }
+
+      /* Screen 3: Cash Change Calculator */
+      .calc-box {
+        background: #0f172a;
+        color: #ffffff;
+        border-radius: 24px;
+        padding: 22px 24px;
+        margin-bottom: 16px;
+      }
+      .calc-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 14px;
+      }
+      .calc-label {
+        font-size: 26px;
+        font-weight: 700;
+        color: #cbd5e1;
+      }
+      .calc-val {
+        font-size: 34px;
+        font-weight: 900;
+        font-family: var(--font-mono);
+      }
+      .note-pills {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+      .note-pill {
+        flex: 1;
+        text-align: center;
+        padding: 12px;
+        border-radius: 14px;
+        background: #1e293b;
+        color: #f8fafc;
+        font-size: 26px;
+        font-weight: 800;
+      }
+      .note-pill.active {
+        background: #c2410c;
+        color: #ffffff;
+        box-shadow: 0 8px 20px rgba(194, 65, 12, 0.45);
+      }
+      .change-highlight {
+        background: #047857;
+        border-radius: 20px;
+        padding: 20px 24px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .change-title {
+        font-size: 28px;
+        font-weight: 800;
+        color: #ffffff;
+      }
+      .change-amount {
+        font-size: 44px;
+        font-weight: 900;
+        color: #ffffff;
+        font-family: var(--font-mono);
+      }
+
+      /* Screen 4: WhatsApp Receipt + Z-Report + Play Store CTA */
+      .cta-card {
+        background: #0f172a;
+        color: #ffffff;
+        border-radius: 24px;
+        padding: 22px 24px;
+        margin-top: 12px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        border: 4px solid #f97316;
+        box-shadow: 0 16px 34px rgba(249, 115, 22, 0.28);
+      }
+      .cta-icon {
+        width: 84px;
+        height: 84px;
+        border-radius: 20px;
+        background: #c2410c;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 34px;
+        font-weight: 900;
+        color: #ffffff;
+        flex-shrink: 0;
+      }
+      .cta-title {
+        font-size: 30px;
+        font-weight: 900;
+        color: #ffffff;
+        margin-bottom: 4px;
+      }
+      .cta-sub {
+        font-size: 24px;
+        font-weight: 700;
+        color: #fdba74;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="24"
+      data-width="1080"
+      data-height="1920"
+    >
+      <!-- AUDIO TRACKS -->
+      <audio
+        id="vo-track"
+        class="clip"
+        src="assets/voiceover.mp3"
+        data-start="0"
+        data-duration="24"
+        data-volume="1"
+        data-track-index="1"
+      ></audio>
+      <audio
+        id="bgm-track"
+        class="clip"
+        src="assets/bgm.mp3"
+        data-start="0"
+        data-duration="24"
+        data-volume="0.65"
+        data-fade-in="0.4"
+        data-fade-out="1.0"
+        data-track-index="2"
+      ></audio>
+
+      <!-- 3D STUDIO ROOM & CHARACTERS -->
+      <div
+        id="studio-stage"
+        class="clip"
+        data-start="0"
+        data-duration="24"
+        data-track-index="0"
+        data-layout-ignore
+      >
+        <div id="studio-world">
+          <div id="camera-rig">
+            <!-- Night City Skyscraper Window -->
+            <div class="window-frame">
+              <div class="window-mullion-v1"></div>
+              <div class="window-mullion-v2"></div>
+              <div class="window-mullion-h1"></div>
+
+              <!-- Skyscraper 1 -->
+              <div class="building" style="left: 40px; width: 210px; height: 860px">
+                <div class="b-win"></div><div class="b-win off"></div><div class="b-win"></div>
+                <div class="b-win cyan"></div><div class="b-win"></div><div class="b-win off"></div>
+                <div class="b-win off"></div><div class="b-win"></div><div class="b-win"></div>
+                <div class="b-win"></div><div class="b-win cyan"></div><div class="b-win off"></div>
+                <div class="b-win"></div><div class="b-win off"></div><div class="b-win"></div>
+                <div class="b-win off"></div><div class="b-win"></div><div class="b-win cyan"></div>
+              </div>
+              <!-- Skyscraper 2 -->
+              <div class="building" style="left: 365px; width: 250px; height: 960px">
+                <div class="b-win cyan"></div><div class="b-win"></div><div class="b-win"></div>
+                <div class="b-win off"></div><div class="b-win cyan"></div><div class="b-win off"></div>
+                <div class="b-win"></div><div class="b-win"></div><div class="b-win off"></div>
+                <div class="b-win off"></div><div class="b-win"></div><div class="b-win cyan"></div>
+                <div class="b-win"></div><div class="b-win off"></div><div class="b-win"></div>
+                <div class="b-win cyan"></div><div class="b-win"></div><div class="b-win off"></div>
+              </div>
+              <!-- Skyscraper 3 -->
+              <div class="building" style="left: 700px; width: 220px; height: 800px">
+                <div class="b-win"></div><div class="b-win"></div><div class="b-win off"></div>
+                <div class="b-win off"></div><div class="b-win cyan"></div><div class="b-win"></div>
+                <div class="b-win"></div><div class="b-win off"></div><div class="b-win"></div>
+                <div class="b-win cyan"></div><div class="b-win"></div><div class="b-win off"></div>
+                <div class="b-win off"></div><div class="b-win"></div><div class="b-win"></div>
+              </div>
+            </div>
+
+            <!-- CHARACTER 1: NEIL (3D Stylized Founder Avatar) -->
+            <div id="char-neil">
+              <svg viewBox="0 0 440 600" width="440" height="580">
+                <defs>
+                  <radialGradient id="skinGrad" cx="45%" cy="38%" r="60%">
+                    <stop offset="0%" stop-color="#f5cba7" />
+                    <stop offset="70%" stop-color="#e0a97e" />
+                    <stop offset="100%" stop-color="#b97d54" />
+                  </radialGradient>
+                  <linearGradient id="jacketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#1e293b" />
+                    <stop offset="100%" stop-color="#0f172a" />
+                  </linearGradient>
+                  <linearGradient id="hairGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#4a3222" />
+                    <stop offset="100%" stop-color="#271910" />
+                  </linearGradient>
+                  <linearGradient id="goldFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#fde047" />
+                    <stop offset="100%" stop-color="#ca8a04" />
+                  </linearGradient>
+                </defs>
+                <rect x="45" y="180" width="350" height="400" rx="48" fill="#1e1b4b" stroke="#312e81" stroke-width="6" />
+                <path d="M30 590 C30 430, 110 385, 220 385 C330 385, 410 430, 410 590 Z" fill="url(#jacketGrad)" />
+                <polygon points="150,385 220,475 290,385" fill="#f8fafc" />
+                <rect x="182" y="320" width="76" height="85" rx="28" fill="url(#skinGrad)" />
+                <g id="neil-head">
+                  <circle cx="102" cy="235" r="26" fill="url(#skinGrad)" />
+                  <circle cx="338" cy="235" r="26" fill="url(#skinGrad)" />
+                  <rect x="108" y="105" width="224" height="255" rx="95" fill="url(#skinGrad)" />
+                  <path d="M108 235 C108 335, 155 375, 220 375 C285 375, 332 335, 332 235 C315 265, 275 275, 220 275 C165 275, 125 265, 108 235 Z" fill="url(#hairGrad)" />
+                  <path d="M162 282 Q220 262 278 282 Q265 304 220 296 Q175 304 162 282 Z" fill="#271910" />
+                  <rect id="neil-mouth" x="188" y="294" width="64" height="22" rx="11" fill="#ffffff" />
+                  <path d="M220 198 L206 254 Q220 264 234 254 Z" fill="#d4966a" />
+                  <rect x="122" y="176" width="84" height="62" rx="14" fill="#1e293b" stroke="url(#goldFrame)" stroke-width="8" />
+                  <rect x="234" y="176" width="84" height="62" rx="14" fill="#1e293b" stroke="url(#goldFrame)" stroke-width="8" />
+                  <line x1="206" y1="202" x2="234" y2="202" stroke="url(#goldFrame)" stroke-width="8" />
+                  <polygon points="134,186 164,186 144,226 130,226" fill="rgba(255,255,255,0.22)" />
+                  <polygon points="246,186 276,186 256,226 242,226" fill="rgba(255,255,255,0.22)" />
+                  <path d="M96 190 C88 105, 145 64, 220 64 C295 64, 352 105, 344 190 C315 142, 275 132, 220 132 C165 132, 125 142, 96 190 Z" fill="url(#hairGrad)" />
+                </g>
+              </svg>
+            </div>
+
+            <!-- CHARACTER 2: MYSTALL AI (3D Glossy Orange Mascot with Blue Studio Headphones) -->
+            <div id="char-bot">
+              <svg viewBox="0 0 440 560" width="440" height="540">
+                <defs>
+                  <radialGradient id="orangeBotGrad" cx="38%" cy="32%" r="65%">
+                    <stop offset="0%" stop-color="#fdba74" />
+                    <stop offset="35%" stop-color="#f97316" />
+                    <stop offset="80%" stop-color="#ea580c" />
+                    <stop offset="100%" stop-color="#9a3412" />
+                  </radialGradient>
+                  <linearGradient id="headphoneBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#3b82f6" />
+                    <stop offset="100%" stop-color="#1d4ed8" />
+                  </linearGradient>
+                </defs>
+                <rect x="65" y="470" width="310" height="36" rx="10" fill="#2563eb" />
+                <rect x="80" y="438" width="280" height="34" rx="10" fill="#ef4444" />
+                <g id="bot-body">
+                  <line x1="220" y1="68" x2="220" y2="128" stroke="#1e293b" stroke-width="12" stroke-linecap="round" />
+                  <circle cx="220" cy="58" r="18" fill="#f97316" />
+                  <path d="M68 275 C68 115, 372 115, 372 275" fill="none" stroke="url(#headphoneBlue)" stroke-width="28" stroke-linecap="round" />
+                  <path d="M220 120 C318 120, 368 205, 368 325 C368 418, 310 448, 220 448 C130 448, 72 418, 72 325 C72 205, 122 120, 220 120 Z" fill="url(#orangeBotGrad)" />
+                  <ellipse cx="175" cy="172" rx="48" ry="22" fill="rgba(255,255,255,0.32)" />
+                  <rect x="42" y="220" width="44" height="108" rx="22" fill="url(#headphoneBlue)" />
+                  <rect x="354" y="220" width="44" height="108" rx="22" fill="url(#headphoneBlue)" />
+                  <ellipse cx="168" cy="272" rx="34" ry="42" fill="#ffffff" />
+                  <ellipse cx="272" cy="272" rx="34" ry="42" fill="#ffffff" />
+                  <circle cx="174" cy="276" r="22" fill="#0f172a" />
+                  <circle cx="266" cy="276" r="22" fill="#0f172a" />
+                  <circle cx="166" cy="264" r="8" fill="#ffffff" />
+                  <circle cx="182" cy="286" r="4" fill="#ffffff" />
+                  <circle cx="258" cy="264" r="8" fill="#ffffff" />
+                  <circle cx="274" cy="286" r="4" fill="#ffffff" />
+                  <ellipse cx="122" cy="322" rx="22" ry="12" fill="rgba(239, 68, 68, 0.42)" />
+                  <ellipse cx="318" cy="322" rx="22" ry="12" fill="rgba(239, 68, 68, 0.42)" />
+                  <ellipse id="bot-mouth" cx="220" cy="336" rx="24" ry="14" fill="#7c2d12" />
+                </g>
+              </svg>
+            </div>
+
+            <!-- 3D Wooden Desk Foreground -->
+            <div class="studio-desk">
+              <div class="desk-grain"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPEECH BUBBLE 1: NEIL (0.0s - 4.55s) -->
+      <div
+        id="bubble-1"
+        class="clip speech-clip"
+        data-start="0"
+        data-duration="4.55"
+        data-track-index="3"
+        data-track-kind="captions"
+      >
+        <div id="bubble-1-box" class="speech-card">
+          <div class="speaker-pill neil" data-layout-allow-safe-zone>NEIL • FOUNDER</div>
+          <div class="speech-tail left"></div>
+          <div class="speech-words">
+            <span id="w1-0" class="w-token">Wait,</span>
+            <span id="w1-1" class="w-token">you</span>
+            <span id="w1-2" class="w-token">cleared</span>
+            <span id="w1-3" class="w-token">148</span>
+            <span id="w1-4" class="w-token">market</span>
+            <span id="w1-5" class="w-token">orders</span>
+            <span id="w1-6" class="w-token">with</span>
+            <span id="w1-7" class="w-token">ZERO</span>
+            <span id="w1-8" class="w-token">Wi-Fi</span>
+            <span id="w1-9" class="w-token">and</span>
+            <span id="w1-10" class="w-token">ZERO</span>
+            <span id="w1-11" class="w-token">cash</span>
+            <span id="w1-12" class="w-token">mistakes?!</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPEECH BUBBLE 2: MYSTALL AI (4.55s - 12.4s) -->
+      <div
+        id="bubble-2"
+        class="clip speech-clip"
+        data-start="4.55"
+        data-duration="7.85"
+        data-track-index="3"
+        data-track-kind="captions"
+      >
+        <div id="bubble-2-box" class="speech-card">
+          <div class="speaker-pill bot" data-layout-allow-safe-zone>MYSTALL AI</div>
+          <div class="speech-tail right"></div>
+          <div class="speech-words">
+            <span id="w2-0" class="w-token">Easy!</span>
+            <span id="w2-1" class="w-token">I</span>
+            <span id="w2-2" class="w-token">turned</span>
+            <span id="w2-3" class="w-token">your</span>
+            <span id="w2-4" class="w-token">phone</span>
+            <span id="w2-5" class="w-token">into</span>
+            <span id="w2-6" class="w-token">MyStall</span>
+            <span id="w2-7" class="w-token">POS.</span>
+            <span id="w2-8" class="w-token">Tap</span>
+            <span id="w2-9" class="w-token">items</span>
+            <span id="w2-10" class="w-token">once</span>
+            <span id="w2-11" class="w-token">&amp;</span>
+            <span id="w2-12" class="w-token">I</span>
+            <span id="w2-13" class="w-token">calculate</span>
+            <span id="w2-14" class="w-token">3-for-R100</span>
+            <span id="w2-15" class="w-token">combos</span>
+            <span id="w2-16" class="w-token">automatically!</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPEECH BUBBLE 3: NEIL (12.4s - 15.75s) -->
+      <div
+        id="bubble-3"
+        class="clip speech-clip"
+        data-start="12.4"
+        data-duration="3.35"
+        data-track-index="3"
+        data-track-kind="captions"
+      >
+        <div id="bubble-3-box" class="speech-card">
+          <div class="speaker-pill neil" data-layout-allow-safe-zone>NEIL • FOUNDER</div>
+          <div class="speech-tail left"></div>
+          <div class="speech-words">
+            <span id="w3-0" class="w-token">Even</span>
+            <span id="w3-1" class="w-token">when</span>
+            <span id="w3-2" class="w-token">6</span>
+            <span id="w3-3" class="w-token">customers</span>
+            <span id="w3-4" class="w-token">hand</span>
+            <span id="w3-5" class="w-token">my</span>
+            <span id="w3-6" class="w-token">helper</span>
+            <span id="w3-7" class="w-token">R200</span>
+            <span id="w3-8" class="w-token">notes</span>
+            <span id="w3-9" class="w-token">in</span>
+            <span id="w3-10" class="w-token">the</span>
+            <span id="w3-11" class="w-token">lunch</span>
+            <span id="w3-12" class="w-token">rush?</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPEECH BUBBLE 4: MYSTALL AI (15.75s - 24.0s) -->
+      <div
+        id="bubble-4"
+        class="clip speech-clip"
+        data-start="15.75"
+        data-duration="8.25"
+        data-track-index="3"
+        data-track-kind="captions"
+      >
+        <div id="bubble-4-box" class="speech-card">
+          <div class="speaker-pill bot" data-layout-allow-safe-zone>MYSTALL AI</div>
+          <div class="speech-tail right"></div>
+          <div class="speech-words">
+            <span id="w4-0" class="w-token">One</span>
+            <span id="w4-1" class="w-token">tap</span>
+            <span id="w4-2" class="w-token">shows</span>
+            <span id="w4-3" class="w-token">exact</span>
+            <span id="w4-4" class="w-token">change,</span>
+            <span id="w4-5" class="w-token">sends</span>
+            <span id="w4-6" class="w-token">a</span>
+            <span id="w4-7" class="w-token">WhatsApp</span>
+            <span id="w4-8" class="w-token">receipt,</span>
+            <span id="w4-9" class="w-token">&amp;</span>
+            <span id="w4-10" class="w-token">balances</span>
+            <span id="w4-11" class="w-token">your</span>
+            <span id="w4-12" class="w-token">cash-up.</span>
+            <span id="w4-13" class="w-token">Download</span>
+            <span id="w4-14" class="w-token">MyStall</span>
+            <span id="w4-15" class="w-token">FREE</span>
+            <span id="w4-16" class="w-token">on</span>
+            <span id="w4-17" class="w-token">Google</span>
+            <span id="w4-18" class="w-token">Play!</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESK TABLET MOCKUP: SCREEN 1 (0.0s - 4.55s) -->
+      <div
+        id="tablet-s1"
+        class="clip tablet-clip"
+        data-start="0"
+        data-duration="4.55"
+        data-track-index="4"
+        data-track-kind="graphics"
+        data-layout-ignore
+      >
+        <div id="tablet-s1-box" class="tablet-frame">
+          <div class="tablet-stand"></div>
+          <div class="tablet-screen">
+            <div class="tablet-topbar">
+              <div class="brand-chip">
+                <div class="brand-dot"></div>
+                <span>MyStall POS • v2.0.1</span>
+              </div>
+              <div class="status-pill">+148 Orders Today</div>
+            </div>
+            <div class="t-panel">
+              <div id="n-card-1" class="notif-card">
+                <div class="notif-left">
+                  <div class="notif-badge" style="background: #2563eb">148</div>
+                  <div>
+                    <div class="notif-title">Saturday Market Rush</div>
+                    <div class="notif-sub">148 orders ringed up in 1 tap</div>
+                  </div>
+                </div>
+                <div class="notif-time">now</div>
+              </div>
+              <div id="n-card-2" class="notif-card">
+                <div class="notif-left">
+                  <div class="notif-badge" style="background: #059669">OFF</div>
+                  <div>
+                    <div class="notif-title">100% Offline Mode</div>
+                    <div class="notif-sub">Zero Wi-Fi or mobile data used</div>
+                  </div>
+                </div>
+                <div class="notif-time">now</div>
+              </div>
+              <div id="n-card-3" class="notif-card">
+                <div class="notif-left">
+                  <div class="notif-badge" style="background: #ea580c">R0</div>
+                  <div>
+                    <div class="notif-title">Zero Cash Tin Mistakes</div>
+                    <div class="notif-sub">Every R50/R100/R200 note balanced</div>
+                  </div>
+                </div>
+                <div class="notif-time">now</div>
+              </div>
+              <div id="n-card-4" class="notif-card">
+                <div class="notif-left">
+                  <div class="notif-badge" style="background: #7c3aed">3x</div>
+                  <div>
+                    <div class="notif-title">Auto Multi-Buy Combos</div>
+                    <div class="notif-sub">3-for-R100 deals applied instantly</div>
+                  </div>
+                </div>
+                <div class="notif-time">now</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESK TABLET MOCKUP: SCREEN 2 (4.55s - 12.4s) -->
+      <div
+        id="tablet-s2"
+        class="clip tablet-clip"
+        data-start="4.55"
+        data-duration="7.85"
+        data-track-index="4"
+        data-track-kind="graphics"
+        data-layout-ignore
+      >
+        <div id="tablet-s2-box" class="tablet-frame">
+          <div class="tablet-stand"></div>
+          <div class="tablet-screen">
+            <div class="tablet-topbar">
+              <div class="brand-chip">
+                <div class="brand-dot"></div>
+                <span>1-Tap Rush Checkout</span>
+              </div>
+              <div class="status-pill emerald">Auto-Combo Active</div>
+            </div>
+            <div class="t-panel">
+              <div class="pos-grid">
+                <div id="tile-1" class="pos-tile">
+                  <div class="pos-tile-name">Artisan Biltong</div>
+                  <div class="pos-tile-price">R35.00</div>
+                  <div class="pos-qty-badge">Tapped x1</div>
+                </div>
+                <div id="tile-2" class="pos-tile">
+                  <div class="pos-tile-name">Samoosas (4pc)</div>
+                  <div class="pos-tile-price">R35.00</div>
+                  <div class="pos-qty-badge">Tapped x1</div>
+                </div>
+                <div id="tile-3" class="pos-tile">
+                  <div class="pos-tile-name">Homemade Fudge</div>
+                  <div class="pos-tile-price">R35.00</div>
+                  <div class="pos-qty-badge">Tapped x1</div>
+                </div>
+                <div id="tile-4" class="pos-tile">
+                  <div class="pos-tile-name">Iced Coffee</div>
+                  <div class="pos-tile-price">R35.00</div>
+                  <div class="pos-qty-badge">In Stock: 42</div>
+                </div>
+              </div>
+              <div id="combo-pop" class="combo-banner">
+                <div>
+                  <div class="combo-title">3-for-R100 Bundle Applied!</div>
+                  <div style="font-size: 22px; font-weight: 700; opacity: 0.94">Zero mental math • Total: R100.00</div>
+                </div>
+                <div class="combo-save">Saved R5</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESK TABLET MOCKUP: SCREEN 3 (12.4s - 15.75s) -->
+      <div
+        id="tablet-s3"
+        class="clip tablet-clip"
+        data-start="12.4"
+        data-duration="3.35"
+        data-track-index="4"
+        data-track-kind="graphics"
+        data-layout-ignore
+      >
+        <div id="tablet-s3-box" class="tablet-frame">
+          <div class="tablet-stand"></div>
+          <div class="tablet-screen">
+            <div class="tablet-topbar">
+              <div class="brand-chip">
+                <div class="brand-dot"></div>
+                <span>Instant Rand Change</span>
+              </div>
+              <div class="status-pill">Lunch Queue: 6</div>
+            </div>
+            <div class="t-panel">
+              <div class="calc-box">
+                <div class="calc-row">
+                  <span class="calc-label">Order Total (Combo + Coffee)</span>
+                  <span class="calc-val">R135.00</span>
+                </div>
+                <div class="calc-row" style="margin-bottom: 0">
+                  <span class="calc-label">Customer Hands Helper</span>
+                  <span class="calc-val" style="color: #fdba74">R200.00</span>
+                </div>
+              </div>
+              <div class="note-pills">
+                <div class="note-pill">R50</div>
+                <div class="note-pill">R100</div>
+                <div id="r200-btn" class="note-pill active">R200 Note ✓</div>
+              </div>
+              <div id="change-box" class="change-highlight">
+                <div>
+                  <div class="change-title">Exact Change Due</div>
+                  <div style="font-size: 22px; font-weight: 700; color: #d1fae5">1x R50 + 1x R10 + 1x R5</div>
+                </div>
+                <div class="change-amount">R65.00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESK TABLET MOCKUP: SCREEN 4 (15.75s - 24.0s) -->
+      <div
+        id="tablet-s4"
+        class="clip tablet-clip"
+        data-start="15.75"
+        data-duration="8.25"
+        data-track-index="4"
+        data-track-kind="graphics"
+        data-layout-ignore
+      >
+        <div id="tablet-s4-box" class="tablet-frame">
+          <div class="tablet-stand"></div>
+          <div class="tablet-screen">
+            <div class="tablet-topbar">
+              <div class="brand-chip">
+                <div class="brand-dot"></div>
+                <span>Receipts &amp; Cash-Up</span>
+              </div>
+              <div class="status-pill emerald">100% Free App</div>
+            </div>
+            <div class="t-panel">
+              <div id="s4-card-1" class="notif-card" style="margin-bottom: 12px">
+                <div class="notif-left">
+                  <div class="notif-badge" style="background: #059669">WA</div>
+                  <div>
+                    <div class="notif-title">WhatsApp Receipt Sent ✓</div>
+                    <div class="notif-sub">Printer-free digital slip to customer</div>
+                  </div>
+                </div>
+                <div class="notif-time">Done</div>
+              </div>
+              <div id="s4-card-2" class="notif-card" style="margin-bottom: 14px">
+                <div class="notif-left">
+                  <div class="notif-badge" style="background: #2563eb">Z</div>
+                  <div>
+                    <div class="notif-title">End-of-Day Cash-Up Balanced</div>
+                    <div class="notif-sub">Cash: R3,250 • Card/EFT: R1,600</div>
+                  </div>
+                </div>
+                <div class="notif-time">R4,850</div>
+              </div>
+              <div id="s4-cta" class="cta-card">
+                <div class="cta-icon">POS</div>
+                <div>
+                  <div class="cta-title">MyStall: POS &amp; Inventory</div>
+                  <div class="cta-sub">Download 100% Free on Google Play</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      gsap.set(".speech-tail", { rotation: 45 });
+
+      const wordTimings = [
+        // Line 1 (Neil: 0.0 - 4.4s)
+        { id: "#w1-0", s: 0.05, e: 0.34 },
+        { id: "#w1-1", s: 0.58, e: 0.70 },
+        { id: "#w1-2", s: 0.70, e: 0.94 },
+        { id: "#w1-3", s: 0.94, e: 1.42 },
+        { id: "#w1-4", s: 1.42, e: 2.12 },
+        { id: "#w1-5", s: 2.12, e: 2.44 },
+        { id: "#w1-6", s: 2.44, e: 2.68 },
+        { id: "#w1-7", s: 2.68, e: 2.96 },
+        { id: "#w1-8", s: 2.96, e: 3.32 },
+        { id: "#w1-9", s: 3.32, e: 3.46 },
+        { id: "#w1-10", s: 3.46, e: 3.70 },
+        { id: "#w1-11", s: 3.70, e: 3.86 },
+        { id: "#w1-12", s: 3.86, e: 4.38 },
+
+        // Line 2 (MyStall AI: 4.55 - 12.3s)
+        { id: "#w2-0", s: 4.56, e: 4.90 },
+        { id: "#w2-1", s: 5.65, e: 5.88 },
+        { id: "#w2-2", s: 5.88, e: 6.12 },
+        { id: "#w2-3", s: 6.12, e: 6.26 },
+        { id: "#w2-4", s: 6.26, e: 6.50 },
+        { id: "#w2-5", s: 6.50, e: 6.80 },
+        { id: "#w2-6", s: 6.80, e: 7.26 },
+        { id: "#w2-7", s: 7.26, e: 7.65 },
+        { id: "#w2-8", s: 8.08, e: 8.26 },
+        { id: "#w2-9", s: 8.26, e: 8.48 },
+        { id: "#w2-10", s: 8.48, e: 8.98 },
+        { id: "#w2-11", s: 9.46, e: 9.66 },
+        { id: "#w2-12", s: 9.66, e: 9.76 },
+        { id: "#w2-13", s: 9.76, e: 9.98 },
+        { id: "#w2-14", s: 9.98, e: 10.98 },
+        { id: "#w2-15", s: 10.98, e: 11.34 },
+        { id: "#w2-16", s: 11.34, e: 12.15 },
+
+        // Line 3 (Neil: 12.4 - 15.66s)
+        { id: "#w3-0", s: 12.46, e: 12.60 },
+        { id: "#w3-1", s: 12.60, e: 12.76 },
+        { id: "#w3-2", s: 12.76, e: 12.96 },
+        { id: "#w3-3", s: 12.96, e: 13.22 },
+        { id: "#w3-4", s: 13.22, e: 13.58 },
+        { id: "#w3-5", s: 13.58, e: 13.76 },
+        { id: "#w3-6", s: 13.76, e: 13.94 },
+        { id: "#w3-7", s: 13.94, e: 14.68 },
+        { id: "#w3-8", s: 14.68, e: 14.90 },
+        { id: "#w3-9", s: 14.90, e: 15.06 },
+        { id: "#w3-10", s: 15.06, e: 15.16 },
+        { id: "#w3-11", s: 15.16, e: 15.32 },
+        { id: "#w3-12", s: 15.32, e: 15.60 },
+
+        // Line 4 (MyStall AI: 15.75 - 23.4s)
+        { id: "#w4-0", s: 15.80, e: 16.00 },
+        { id: "#w4-1", s: 16.00, e: 16.20 },
+        { id: "#w4-2", s: 16.20, e: 16.48 },
+        { id: "#w4-3", s: 16.48, e: 16.72 },
+        { id: "#w4-4", s: 16.72, e: 17.20 },
+        { id: "#w4-5", s: 17.70, e: 17.90 },
+        { id: "#w4-6", s: 17.90, e: 18.10 },
+        { id: "#w4-7", s: 18.10, e: 18.28 },
+        { id: "#w4-8", s: 18.28, e: 18.65 },
+        { id: "#w4-9", s: 19.22, e: 19.38 },
+        { id: "#w4-10", s: 19.38, e: 19.66 },
+        { id: "#w4-11", s: 19.66, e: 20.02 },
+        { id: "#w4-12", s: 20.02, e: 20.48 },
+        { id: "#w4-13", s: 21.16, e: 21.50 },
+        { id: "#w4-14", s: 21.50, e: 22.18 },
+        { id: "#w4-15", s: 22.18, e: 22.42 },
+        { id: "#w4-16", s: 22.42, e: 22.68 },
+        { id: "#w4-17", s: 22.68, e: 22.92 },
+        { id: "#w4-18", s: 22.92, e: 23.45 }
+      ];
+
+      wordTimings.forEach((w) => {
+        tl.fromTo(
+          w.id,
+          { backgroundColor: "rgba(37, 99, 235, 0)", color: "#0f172a", scale: 1 },
+          { backgroundColor: "#1d4ed8", color: "#ffffff", scale: 1.07, duration: 0.08, ease: "back.out(2)" },
+          w.s
+        );
+        tl.to(
+          w.id,
+          { backgroundColor: "rgba(29, 78, 216, 0.14)", color: "#1e3a8a", scale: 1, duration: 0.12, ease: "power2.out" },
+          w.e
+        );
+      });
+
+      // Speech bubble entrance pops
+      tl.fromTo("#bubble-1-box", { y: 18, scale: 0.94 }, { y: 0, scale: 1, duration: 0.25, ease: "back.out(1.8)" }, 0);
+      tl.fromTo("#bubble-2-box", { y: 22, scale: 0.92 }, { y: 0, scale: 1, duration: 0.25, ease: "back.out(1.8)" }, 4.55);
+      tl.fromTo("#bubble-3-box", { y: 22, scale: 0.92 }, { y: 0, scale: 1, duration: 0.25, ease: "back.out(1.8)" }, 12.4);
+      tl.fromTo("#bubble-4-box", { y: 22, scale: 0.92 }, { y: 0, scale: 1, duration: 0.25, ease: "back.out(1.8)" }, 15.75);
+
+      // Character Lip-Sync & Acting Rig
+      for (let t = 0.25; t < 4.25; t += 0.22) {
+        tl.to("#neil-mouth", { scaleY: 1.65, duration: 0.1, ease: "sine.inOut" }, t);
+        tl.to("#neil-mouth", { scaleY: 0.55, duration: 0.1, ease: "sine.inOut" }, t + 0.11);
+      }
+      for (let t = 12.48; t < 15.45; t += 0.22) {
+        tl.to("#neil-mouth", { scaleY: 1.65, duration: 0.1, ease: "sine.inOut" }, t);
+        tl.to("#neil-mouth", { scaleY: 0.55, duration: 0.1, ease: "sine.inOut" }, t + 0.11);
+      }
+      tl.fromTo("#neil-head", { rotation: -2, y: 0 }, { rotation: 3, y: -8, duration: 1.1, ease: "sine.inOut" }, 0.3);
+      tl.to("#neil-head", { rotation: 0, y: 0, duration: 1.0, ease: "sine.inOut" }, 1.5);
+      tl.to("#neil-head", { rotation: 3, y: -6, duration: 1.0, ease: "sine.inOut" }, 12.5);
+      tl.to("#neil-head", { rotation: 0, y: 0, duration: 1.0, ease: "sine.inOut" }, 14.0);
+
+      for (let t = 4.6; t < 12.0; t += 0.24) {
+        tl.to("#bot-mouth", { scaleY: 1.85, scaleX: 1.15, duration: 0.11, ease: "sine.inOut" }, t);
+        tl.to("#bot-mouth", { scaleY: 0.45, scaleX: 0.9, duration: 0.11, ease: "sine.inOut" }, t + 0.12);
+      }
+      for (let t = 4.6; t < 12.0; t += 0.6) {
+        tl.to("#bot-body", { y: -14, rotation: 2.5, duration: 0.28, ease: "sine.out" }, t);
+        tl.to("#bot-body", { y: 0, rotation: -1.5, duration: 0.28, ease: "sine.in" }, t + 0.3);
+      }
+      for (let t = 15.8; t < 23.2; t += 0.24) {
+        tl.to("#bot-mouth", { scaleY: 1.85, scaleX: 1.15, duration: 0.11, ease: "sine.inOut" }, t);
+        tl.to("#bot-mouth", { scaleY: 0.45, scaleX: 0.9, duration: 0.11, ease: "sine.inOut" }, t + 0.12);
+      }
+      for (let t = 15.8; t < 23.2; t += 0.6) {
+        tl.to("#bot-body", { y: -14, rotation: -2.5, duration: 0.28, ease: "sine.out" }, t);
+        tl.to("#bot-body", { y: 0, rotation: 1.5, duration: 0.28, ease: "sine.in" }, t + 0.3);
+      }
+
+      // Camera Framing Shifts
+      tl.fromTo("#camera-rig", { scale: 1, x: 0, y: 0 }, { scale: 1.04, x: 18, y: -10, duration: 4.4, ease: "sine.inOut" }, 0);
+      tl.to("#camera-rig", { scale: 1.05, x: -22, y: -12, duration: 0.45, ease: "power3.out" }, 4.55);
+      tl.to("#camera-rig", { scale: 1.02, x: 18, y: -6, duration: 0.45, ease: "power3.out" }, 12.4);
+      tl.to("#camera-rig", { scale: 1.06, x: -20, y: -14, duration: 0.45, ease: "power3.out" }, 15.75);
+
+      // Screen 1 Notification Stack Pop-Ins
+      tl.fromTo("#n-card-1", { y: 20, opacity: 0.2 }, { y: 0, opacity: 1, duration: 0.28, ease: "back.out(1.7)" }, 0.1);
+      tl.fromTo("#n-card-2", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(1.7)" }, 0.95);
+      tl.fromTo("#n-card-3", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(1.7)" }, 1.95);
+      tl.fromTo("#n-card-4", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(1.7)" }, 2.95);
+
+      // Screen 2 1-Tap Tiles & Combo Banner Pop
+      tl.fromTo("#tile-1", { scale: 0.92 }, { scale: 1, borderColor: "#f97316", duration: 0.25, ease: "back.out(2)" }, 5.0);
+      tl.fromTo("#tile-2", { scale: 0.92 }, { scale: 1, borderColor: "#f97316", duration: 0.25, ease: "back.out(2)" }, 6.4);
+      tl.fromTo("#tile-3", { scale: 0.92 }, { scale: 1, borderColor: "#f97316", duration: 0.25, ease: "back.out(2)" }, 8.1);
+      tl.fromTo("#combo-pop", { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.38, ease: "back.out(2)" }, 9.8);
+
+      // Screen 3 R200 Note & Exact Change Pop
+      tl.fromTo("#r200-btn", { scale: 0.88 }, { scale: 1.05, duration: 0.28, ease: "back.out(2)" }, 13.8);
+      tl.fromTo("#change-box", { y: 20, scale: 0.92 }, { y: 0, scale: 1, duration: 0.32, ease: "back.out(1.8)" }, 14.3);
+
+      // Screen 4 WhatsApp Receipt, Z-Report & Play Store CTA
+      tl.fromTo("#s4-card-1", { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(1.7)" }, 17.6);
+      tl.fromTo("#s4-card-2", { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(1.7)" }, 19.3);
+      tl.fromTo("#s4-cta", { y: 26, scale: 0.9, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2)" }, 21.0);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

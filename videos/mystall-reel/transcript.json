@@ -1,0 +1,384 @@
+{
+  "total_duration": 24.02,
+  "lines": [
+    {
+      "id": "line1",
+      "speaker": "NEIL",
+      "text": "Wait, you cleared a hundred and forty-eight market orders with zero Wi-Fi and zero cash mistakes?",
+      "start": 0.25,
+      "end": 4.432,
+      "duration": 4.182
+    },
+    {
+      "id": "line2",
+      "speaker": "MYSTALL AI",
+      "text": "Easy! I turned your phone into MyStall P O S. Tap items once, and I calculate three-for-one-hundred combos automatically!",
+      "start": 4.632,
+      "end": 12.304,
+      "duration": 7.672
+    },
+    {
+      "id": "line3",
+      "speaker": "NEIL",
+      "text": "Even when six customers hand my helper two-hundred-rand notes in the lunch rush?",
+      "start": 12.504,
+      "end": 15.664,
+      "duration": 3.16
+    },
+    {
+      "id": "line4",
+      "speaker": "MYSTALL AI",
+      "text": "One tap shows exact change, sends a WhatsApp receipt, and balances your cash-up. Download MyStall free on Google Play!",
+      "start": 15.864,
+      "end": 23.418,
+      "duration": 7.555
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Wait,",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "you",
+      "start": 0.6,
+      "end": 0.7
+    },
+    {
+      "word": "cleared",
+      "start": 0.7,
+      "end": 0.94
+    },
+    {
+      "word": "148",
+      "start": 0.94,
+      "end": 1.42
+    },
+    {
+      "word": "market",
+      "start": 1.42,
+      "end": 2.12
+    },
+    {
+      "word": "orders",
+      "start": 2.12,
+      "end": 2.44
+    },
+    {
+      "word": "with",
+      "start": 2.44,
+      "end": 2.68
+    },
+    {
+      "word": "0",
+      "start": 2.68,
+      "end": 2.96
+    },
+    {
+      "word": "Wi",
+      "start": 2.96,
+      "end": 3.14
+    },
+    {
+      "word": "-Fi",
+      "start": 3.14,
+      "end": 3.32
+    },
+    {
+      "word": "and",
+      "start": 3.32,
+      "end": 3.46
+    },
+    {
+      "word": "0",
+      "start": 3.46,
+      "end": 3.7
+    },
+    {
+      "word": "cache",
+      "start": 3.7,
+      "end": 3.86
+    },
+    {
+      "word": "mistakes.",
+      "start": 3.86,
+      "end": 4.36
+    },
+    {
+      "word": "Easy.",
+      "start": 4.54,
+      "end": 4.72
+    },
+    {
+      "word": "I",
+      "start": 5.68,
+      "end": 5.88
+    },
+    {
+      "word": "turned",
+      "start": 5.88,
+      "end": 6.12
+    },
+    {
+      "word": "your",
+      "start": 6.12,
+      "end": 6.26
+    },
+    {
+      "word": "phone",
+      "start": 6.26,
+      "end": 6.5
+    },
+    {
+      "word": "into",
+      "start": 6.5,
+      "end": 6.8
+    },
+    {
+      "word": "my",
+      "start": 6.8,
+      "end": 7.02
+    },
+    {
+      "word": "store",
+      "start": 7.02,
+      "end": 7.26
+    },
+    {
+      "word": "POS,",
+      "start": 7.26,
+      "end": 7.52
+    },
+    {
+      "word": "tab",
+      "start": 8.1,
+      "end": 8.26
+    },
+    {
+      "word": "items",
+      "start": 8.26,
+      "end": 8.48
+    },
+    {
+      "word": "once,",
+      "start": 8.48,
+      "end": 8.96
+    },
+    {
+      "word": "and",
+      "start": 9.48,
+      "end": 9.66
+    },
+    {
+      "word": "I",
+      "start": 9.66,
+      "end": 9.76
+    },
+    {
+      "word": "calculate",
+      "start": 9.76,
+      "end": 9.98
+    },
+    {
+      "word": "3",
+      "start": 9.98,
+      "end": 10.46
+    },
+    {
+      "word": "for",
+      "start": 10.46,
+      "end": 10.62
+    },
+    {
+      "word": "100",
+      "start": 10.62,
+      "end": 10.98
+    },
+    {
+      "word": "combos",
+      "start": 10.98,
+      "end": 11.34
+    },
+    {
+      "word": "automatically.",
+      "start": 11.34,
+      "end": 12.06
+    },
+    {
+      "word": "Even",
+      "start": 12.48,
+      "end": 12.6
+    },
+    {
+      "word": "when",
+      "start": 12.6,
+      "end": 12.76
+    },
+    {
+      "word": "6",
+      "start": 12.76,
+      "end": 12.96
+    },
+    {
+      "word": "customers",
+      "start": 12.96,
+      "end": 13.22
+    },
+    {
+      "word": "hand",
+      "start": 13.22,
+      "end": 13.58
+    },
+    {
+      "word": "my",
+      "start": 13.58,
+      "end": 13.76
+    },
+    {
+      "word": "helper",
+      "start": 13.76,
+      "end": 13.94
+    },
+    {
+      "word": "200",
+      "start": 13.94,
+      "end": 14.24
+    },
+    {
+      "word": "ran",
+      "start": 14.24,
+      "end": 14.68
+    },
+    {
+      "word": "notes",
+      "start": 14.68,
+      "end": 14.9
+    },
+    {
+      "word": "in",
+      "start": 14.9,
+      "end": 15.06
+    },
+    {
+      "word": "the",
+      "start": 15.06,
+      "end": 15.16
+    },
+    {
+      "word": "lunch",
+      "start": 15.16,
+      "end": 15.32
+    },
+    {
+      "word": "rush.",
+      "start": 15.32,
+      "end": 15.54
+    },
+    {
+      "word": "One",
+      "start": 15.82,
+      "end": 16.0
+    },
+    {
+      "word": "tab",
+      "start": 16.0,
+      "end": 16.2
+    },
+    {
+      "word": "shows",
+      "start": 16.2,
+      "end": 16.48
+    },
+    {
+      "word": "exact",
+      "start": 16.48,
+      "end": 16.72
+    },
+    {
+      "word": "change,",
+      "start": 16.72,
+      "end": 17.16
+    },
+    {
+      "word": "sends",
+      "start": 17.72,
+      "end": 17.9
+    },
+    {
+      "word": "a",
+      "start": 17.9,
+      "end": 18.1
+    },
+    {
+      "word": "WhatsApp",
+      "start": 18.1,
+      "end": 18.26
+    },
+    {
+      "word": "receipt,",
+      "start": 18.26,
+      "end": 18.58
+    },
+    {
+      "word": "and",
+      "start": 19.24,
+      "end": 19.38
+    },
+    {
+      "word": "balances",
+      "start": 19.38,
+      "end": 19.66
+    },
+    {
+      "word": "your",
+      "start": 19.66,
+      "end": 20.02
+    },
+    {
+      "word": "cache",
+      "start": 20.02,
+      "end": 20.2
+    },
+    {
+      "word": "up.",
+      "start": 20.2,
+      "end": 20.42
+    },
+    {
+      "word": "Download",
+      "start": 21.18,
+      "end": 21.5
+    },
+    {
+      "word": "my",
+      "start": 21.5,
+      "end": 21.9
+    },
+    {
+      "word": "store",
+      "start": 21.9,
+      "end": 22.18
+    },
+    {
+      "word": "free",
+      "start": 22.18,
+      "end": 22.42
+    },
+    {
+      "word": "on",
+      "start": 22.42,
+      "end": 22.68
+    },
+    {
+      "word": "Google",
+      "start": 22.68,
+      "end": 22.92
+    },
+    {
+      "word": "Play.",
+      "start": 22.92,
+      "end": 23.26
+    }
+  ]
+}

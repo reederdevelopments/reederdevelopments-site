@@ -11,6 +11,8 @@ reederdevelopments-site/
 ├── shelfmed.html               # ShelfMed: Medicine Tracker (v2.0.0) official product page + PAO/Dose Calculator
 ├── sliptrackerza.html          # Slip Tracker ZA (v2.0.0) official product page + SA/Namibia Bill & VAT Splitter
 ├── mystall.html                # MyStall: POS & Inventory (v2.0.1) official product page + WhatsApp Receipt Tester
+├── partyhub.html               # PartyHub: Local Party Games (v1.0.0) official product page + 5-Second Rule & Truth/Dare Tester
+├── partyvsdungeon.html         # Party vs Dungeon: Idle RPG (v1.0.0) official product page + Live 11-Tier Chest Forge Simulator
 ├── adverts-a5.html             # Printable A5/A6/A7/A8 marketing flyers (4 variations × 3 apps)
 ├── app-ads.txt                 # IAB Tech Lab / Google AdMob verification file
 ├── robots.txt                  # Search engine & AI crawler directives (Googlebot, OAI-SearchBot, GPTBot, ClaudeBot, PerplexityBot)
@@ -75,3 +77,9 @@ reederdevelopments-site/
 - **Package ID:** `com.reederdevelopments.party_games`
 - **Pages:** `partyhub.html`, `partyhub/guide.html`, `partyhub/watch.html`, `partyhub/privacy.html`, `partyhub/tos.html`, and 21 localized pages in `partyhub/lang/*.html`.
 - **Features:** 20 built-in offline party games for 2–20 players, 1-Phone Pass & Play + Offline Bluetooth/Wi-Fi Direct Multiplayer (Host & Join), and an embedded browser 5-Second Rule & Truth/Dare Generator.
+
+### 5. [Party vs Dungeon: Idle RPG (`v1.0.0`)](https://reederdevelopments.co.za/partyvsdungeon.html) — [Google Play Store](https://play.google.com/store/apps/details?id=com.reederdevelopments.partyvsdungeon) | [Live 11-Tier Chest Forge Simulator](https://reederdevelopments.co.za/partyvsdungeon.html#interactive-forge-tool) | [12 Idle RPG & 11-Tier Rarity Guide](https://reederdevelopments.co.za/partyvsdungeon/guide.html) | [Visual Feature Tour](https://reederdevelopments.co.za/partyvsdungeon/watch.html)
+- **Package ID:** `com.reederdevelopments.partyvsdungeon`
+- **Pages:** `partyvsdungeon.html`, `partyvsdungeon/guide.html`, `partyvsdungeon/watch.html`, `partyvsdungeon/privacy.html`, `partyvsdungeon/tos.html`, and 21 localized pages in `partyvsdungeon/lang/*.html`.
+- **Features:** 100% offline 16-bit pixel 3-Hero Party Idle RPG (Warrior, Archer, Mage), 11 equipment rarity tiers (Common to Godlike) with Full-Set Hero Skin Evolution, Background Auto-Looting (1x–15x multi-pull), 57 skill tree nodes, 400 campaign stages across 4 biomes, and 4 Boss Challenge Dungeons (Red Dragon, Undead Warlock, Cerberus, Demon).
+- **Localized Editions:** [Afrikaans](https://reederdevelopments.co.za/partyvsdungeon/lang/af.html) · [isiZulu](https://reederdevelopments.co.za/partyvsdungeon/lang/zu.html) · [isiXhosa](https://reederdevelopments.co.za/partyvsdungeon/lang/xh.html) · [Kiswahili](https://reederdevelopments.co.za/partyvsdungeon/lang/sw.html) · [Español](https://reederdevelopments.co.za/partyvsdungeon/lang/es.html) · [Français](https://reederdevelopments.co.za/partyvsdungeon/lang/fr.html) · [Deutsch](https://reederdevelopments.co.za/partyvsdungeon/lang/de.html) · [Português](https://reederdevelopments.co.za/partyvsdungeon/lang/pt.html) · [Nederlands](https://reederdevelopments.co.za/partyvsdungeon/lang/nl.html)

@@ -56,5 +56,18 @@
         "93:70:C9:E4:B4:BE:6A:F3:09:0C:76:11:CF:3B:91:50:E3:E1:89:2D:A5:44:A4:88:78:D3:2E:FF:F9:81:81:1D"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.reederdevelopments.partyvsdungeon",
+      "sha256_cert_fingerprints": [
+        "93:70:C9:E4:B4:BE:6A:F3:09:0C:76:11:CF:3B:91:50:E3:E1:89:2D:A5:44:A4:88:78:D3:2E:FF:F9:81:81:1D"
+      ]
+    }
   }
 ]

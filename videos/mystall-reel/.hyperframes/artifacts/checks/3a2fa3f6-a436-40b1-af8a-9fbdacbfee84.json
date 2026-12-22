@@ -1,0 +1,280 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 11,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 690 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split coherent scenes or layers into separate .html files under compositions/, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 9 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"studio-stage\"> is a timeline element that contains nested <div id=\"studio-world\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#studio-stage",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"studio-stage\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"bubble-1\"> is a timeline element that contains nested <div id=\"bubble-1-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#bubble-1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"bubble-1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"bubble-2\"> is a timeline element that contains nested <div id=\"bubble-2-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#bubble-2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"bubble-2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"bubble-3\"> is a timeline element that contains nested <div id=\"bubble-3-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#bubble-3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"bubble-3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"bubble-4\"> is a timeline element that contains nested <div id=\"bubble-4-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#bubble-4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"bubble-4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"tablet-s1\"> is a timeline element that contains nested <div id=\"tablet-s1-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#tablet-s1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"tablet-s1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"tablet-s2\"> is a timeline element that contains nested <div id=\"tablet-s2-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#tablet-s2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"tablet-s2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"tablet-s3\"> is a timeline element that contains nested <div id=\"tablet-s3-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#tablet-s3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"tablet-s3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"tablet-s4\"> is a timeline element that contains nested <div id=\"tablet-s4-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#tablet-s4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"tablet-s4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 24,
+    "samples": [
+      1.333,
+      4,
+      6.667,
+      9.333,
+      12,
+      14.667,
+      17.333,
+      20,
+      22.667,
+      23.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.333,
+      6.667,
+      12,
+      17.333,
+      22.667
+    ],
+    "checked": 90,
+    "passed": 90
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 192
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

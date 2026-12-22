@@ -6,6 +6,7 @@
 > 2. **MyStall: POS & Inventory (`v2.0.1`)** — `com.reederdevelopments.mystallpos`
 > 3. **Slip Tracker ZA (`v2.0.0`)** — `com.reederdevelopments.sliptrackerza`
 > 4. **PartyHub: Local Party Games (`v1.0.0`)** — `com.reederdevelopments.party_games`
+> 5. **Party vs Dungeon: Idle RPG (`v1.0.0`)** — `com.reederdevelopments.partyvsdungeon`
 
 ---
 
@@ -204,7 +205,53 @@ DUAL MULTIPLAYER ENGINE & CUSTOM DECK STUDIO:
 
 ---
 
-### 1.5 Google Play Console 8-Screenshot Caption Storyboard & Category Matrix (All 4 Apps)
+### 1.5 Party vs Dungeon: Idle RPG (`v1.0.0`) — `com.reederdevelopments.partyvsdungeon`
+
+| Locale | App Title (`<= 30 chars`) | Chars | Short Description (`<= 80 chars`) | Chars |
+| :--- | :--- | :---: | :--- | :---: |
+| **`en` (Global / ZA / NA / US / UK)** | `Party vs Dungeon: Idle RPG` | `26` | `Offline 16-bit pixel 3-hero idle RPG! 11-tier chest forge, skills & boss raids.` | `79` |
+| **`es` (Spain & LATAM)** | `Party vs Dungeon: RPG Idle` | `26` | `RPG idle píxel 16-bit 100% offline con 3 héroes, forja de 11 niveles y jefes.` | `77` |
+| **`pt` (Brazil, Portugal, AO, MZ)** | `Party vs Dungeon: RPG Idle` | `26` | `RPG idle pixel 16-bit 100% offline com 3 heróis, forja de 11 níveis e chefes.` | `77` |
+| **`fr` (France, BE, CH, Canada, Africa)** | `Party vs Dungeon: RPG Idle` | `26` | `RPG idle pixel 16-bit 100% hors ligne : 3 héros, forge 11 paliers et 4 boss.` | `76` |
+| **`de` (DACH & Namibia `de-NA`)** | `Party vs Dungeon: Idle-RPG` | `26` | `100% Offline 16-Bit Pixel Idle-RPG mit 3 Helden, 11 Beute-Stufen & Boss-Raids.` | `78` |
+| **`nl` (Netherlands & Belgium)** | `Party vs Dungeon: Idle RPG` | `26` | `100% offline 16-bit pixel idle-RPG met 3 helden, 11 buit-niveaus en eindbazen.` | `78` |
+| **`sw` (Kenya, Tanzania, East Africa)** | `Party vs Dungeon: Idle RPG` | `26` | `RPG ya pikseli 16-bit 100% nje ya mtandao yenye mashujaa 3 na ngazi 11 za bosi.` | `79` |
+| **`af` (South Africa & Namibia)** | `Party vs Dungeon: Idle RPG` | `26` | `100% vanlyn 16-bis piksel-RPG met 3 helde, 11 buit-vlakke en 4 kerkers-base!` | `76` |
+| **`zu` (South Africa)** | `Party vs Dungeon: Idle RPG` | `26` | `I-RPG ye-pixel engu-16-bit esebenza 100% offline namaqhawe ama-3 kanye nama-boss` | `80` |
+
+#### Party vs Dungeon: Idle RPG Full Description Template (Copy-Paste Ready for Play Console)
+
+##### English (`en-ZA` / `en-NA` / `en-US` / `en-GB`)
+```text
+Party vs Dungeon: Idle RPG (v1.0.0) is a 100% offline, retro 16-bit pixel-art Idle Action RPG & Auto-Loot Dungeon Crawler for Android.
+
+Command a simultaneous 3-Hero Party (Warrior, Archer & Mage) through 400 hand-crafted dungeon stages across 4 atmospheric biomes—with zero energy bars, zero mandatory internet connection, and zero predatory pay-to-win walls!
+
+KEY FEATURES IN PARTY VS DUNGEON v1.0.0:
+• Tactical 3-Hero Simultaneous Party Combat:
+  - Warrior (Tank / Cleave): Charges the front line with Sword & Shield, unleashing Whirlwind AoE spins and the screen-shaking Titan Earthshatter Ultimate.
+  - Archer (Ranged Crit / Evasion): Rains piercing arrows from afar with Volley and Starfall Arrow Rain.
+  - Mage (Elemental Burst / Mana Shield):Vaporizes monster waves with Chain Lightning and Arcane Supernova.
+• 11 Equipment Rarity Tiers & Full-Set Hero Skin Evolution:
+  - Level up your Player & Chest Forge from Lv.1 to Lv.100 to unlock 11 distinct rarity tiers: Common, Uncommon, Rare, Epic, Legendary, Mythic, Artifact, Ancient, Immortal, Divine, and Godlike!
+  - Equip 8 slots per hero (24 total slots) with +2% Class Affinity bonuses on matching armor. When all 8 slots on a hero are equipped, their 16-bit top-down sprite automatically evolves to match their lowest equipped rarity tier!
+• Smart Background Auto-Looting (1x to 15x Multi-Pull):
+  - Set your Auto-Loot filter by minimum Rarity, Higher Combat Power, and up to 3 custom SubStats (Crit Chance, Attack Speed, Lifesteal, Double Hit, Dodge, Damage Reduction).
+  - Close the forge and watch your party battle in the dungeon while Background Auto-Loot rolls up to 15 chests per pull and alerts you the moment an upgrade drops.
+• 57-Node Class Skill Trees & Soul Stone Slot Upgrades:
+  - Earn 1 Skill Point per player level (100 SP total) across 3 deep 19-node, 5-tier class skill trees.
+  - Farm Soul Stones to permanently level up your 24 equipment slots (+10% primary stat multiplier per slot level, persisting across gear swaps).
+• 400 Campaign Stages & 4 Boss Challenge Dungeons:
+  - Conquer 4 Difficulties × 100 Stages: Easy (Stone Dungeon), Normal (Frozen Crypt), Hard (Overgrown Ruins), and Impossible (Volcanic Obsidian).
+  - Challenge the Red Dragon (Dragon's Hoard), Undead Warlock (Undead Crypt), Cerberus (Cultist Lair), and Demon (Celestial Ascent)—where a party wipe NEVER consumes your Boss Key!
+
+FREE STARTER REDEEM CODES: Enter DUNGEON100 and PARTY2026 in Settings -> Redeem Code for instant bonus Gold, Crystals, and Chests!
+Test the Live 11-Tier Chest Forge Simulator at: https://reederdevelopments.co.za/partyvsdungeon.html
+```
+
+---
+
+### 1.6 Google Play Console 8-Screenshot Caption Storyboard & Category Matrix (All 5 Apps)
 
 Per Google Play ASO best practices, upload 8 vertical (`9:16`) screenshots per app with short, high-contrast benefit captions in the top 25% of each frame:
 
@@ -214,10 +261,11 @@ Per Google Play ASO best practices, upload 8 vertical (`9:16`) screenshots per a
 | **MyStall POS (`v2.0.1`)** | `Business` | `Point of Sale`, `Inventory`, `Small Business`, `Invoicing`, `Offline` | **1.** 100% Offline POS for Market Stalls & Food Trucks<br>**2.** 1-Tap Rush Checkout & Smart Cash Change Calculator<br>**3.** Instant WhatsApp & Email Receipts (No Printer Needed)<br>**4.** 3-Tier Automated BOGO, Bundle & Combo Discounts<br>**5.** 10-Second End-of-Day Cash-Up (Z-Report) & Float<br>**6.** 5-Tab Stall Analytics & Next-Market Restock List<br>**7.** Multi-Stall PIN Profiles & 11 Global Currencies<br>**8.** Outdoor Sunlight High-Contrast & AES-256 Backups |
 | **Slip Tracker ZA (`v2.0.0`)** | `Finance` | `Expense Tracker`, `Receipt Scanner`, `Budget`, `Bill Splitter`, `Tax` | **1.** 100% Offline AI Receipt Scanner (Zero Bank Logins)<br>**2.** Instant WhatsApp Restaurant Bill, VAT & Tip Splitter<br>**3.** Compare Grocery Prices Across 150+ SA & NA Stores<br>**4.** Personal Inflation Radar & Monthly Category Budgets<br>**5.** Live Shelf Price Tag vs. Till Overcharge Checker<br>**6.** Never Lose a Faded Slip: Warranty Expiry Vault<br>**7.** 1-Tap SARS & NamRA Tax Deduction Schedule Export<br>**8.** Fuel Logbook: Track Litres, Odometer & Cost/km |
 | **PartyHub (`v1.0.0`)** | `Games -> Party` (or `Board`) | `Party Game`, `Charades`, `Trivia`, `Offline Multiplayer`, `Word Game` | **1.** 20 Offline Party Games in 1 App (Zero Wi-Fi Needed)<br>**2.** 1-Phone Pass & Play OR Multi-Phone Bluetooth P2P<br>**3.** Tilt-to-Score Forehead Charades & Rapid Fire<br>**4.** Spyfall, Werewolf & Impostor Secret Role Reveal<br>**5.** Forbidden Words (Taboo) & Trivia Buzzer Showdown<br>**6.** 4 Intensity Filters: Family Safe to Spicy 18+ Mode<br>**7.** Build Custom Word Decks for Inside Jokes & Events<br>**8.** 17 Free Games + 1-Time Lifetime Unlock (No Subs!) |
+| **Party vs Dungeon (`v1.0.0`)** | `Games -> Role Playing` (or `Simulation / Idle`) | `Idle RPG`, `Pixel Art`, `Dungeon Crawler`, `Offline Game`, `Auto Battler` | **1.** Command a 3-Hero 16-Bit Pixel Party (Warrior, Archer, Mage)<br>**2.** Forge 11 Rarity Tiers up to GODLIKE (100,000x Scaling)<br>**3.** Smart Background Auto-Loot (Up to 15x Chest Multi-Pull)<br>**4.** Full-Set 16-Bit Hero Skin Evolution Across 24 Gear Slots<br>**5.** 57 Skill Tree Nodes & Screen-Shaking Tier 5 Ultimates<br>**6.** Conquer 4 Boss Dungeons (Wipes Never Consume Keys!)<br>**7.** 400 Campaign Stages Across 4 Atmospheric Pixel Biomes<br>**8.** 100% Offline Idle Treasury + Free Codes DUNGEON100 & PARTY2026 |
 
 ---
 
-### 1.6 Google Play Console Custom Store Listing Country-Targeting Setup Guide
+### 1.7 Google Play Console Custom Store Listing Country-Targeting Setup Guide
 
 In **Google Play Console $\rightarrow$ Grow users $\rightarrow$ Store presence $\rightarrow$ Custom store listings**, create the following **5 high-converting regional custom listings** for each app:
 
@@ -279,6 +327,16 @@ Submitting your 4 apps to [AlternativeTo.net](https://alternativeto.net/) is one
 - **Tags:** `party-game`, `local-multiplayer`, `offline-games`, `charades`, `social-deduction`, `bluetooth-multiplayer`
 - **250-Char Summary:**
   > 20 offline local multiplayer party games in 1 Android app—including Tilt Charades, Taboo, Spyfall, Werewolf, Impostor, Trivia, and Truth or Dare. Play on 1 phone (Pass & Play) or connect up to 16 phones offline via P2P Wi-Fi Direct & Bluetooth.
+
+
+### 2.5 Party vs Dungeon: Idle RPG Submission (`https://reederdevelopments.co.za/partyvsdungeon.html`)
+- **App Name:** `Party vs Dungeon: Idle RPG`
+- **License:** `Freemium` (100% Free Core + Optional Ad-Free / Starter Packs)
+- **Platforms:** `Android`, `Android Tablet`
+- **Primary "Alternative To" Targets:** `Dungeon Rush`, `Soda Dungeon 2`, `Pixel Dungeon`, `Shattered Pixel Dungeon`, `Idle Slayer`, `Clickpocalypse II`, `Nonstop Knight`, `AFK Arena`
+- **Tags:** `idle-rpg`, `dungeon-crawler`, `pixel-art`, `offline-games`, `auto-battler`, `loot`
+- **250-Char Summary:**
+  > 100% offline 16-bit pixel-art Idle Action RPG & Auto-Loot Dungeon Crawler for Android. Command a 3-hero party (Warrior, Archer, Mage) through 400 stages, forge 11 rarity tiers up to Godlike gear, unlock 57 skill nodes, and raid 4 Boss Dungeons.
 
 ---
 
@@ -362,4 +420,26 @@ Try our free *Interactive Game Night Picker & Live 5-Second Rapid Fire Demo* in 
 
 Or download PartyHub free on Google Play (17 free games, zero subscriptions):
 📲 https://play.google.com/store/apps/details?id=com.reederdevelopments.party_games
+```
+
+
+### 3.5 Retro Pixel RPG, Idle Gaming & Indie Dev Community Outreach (`Party vs Dungeon: Idle RPG`)
+**Target Audience:** `r/incremental_games`, `r/AndroidGaming`, `r/idlegames`, `r/PixelArt`, Discord Idle RPG communities, and South African gaming groups.
+
+#### Reddit / Discord Launch Post Template
+```text
+⚔️ Built a 100% Offline 16-Bit Pixel 3-Hero Idle RPG & Auto-Loot Dungeon Crawler (Zero Energy Bars, Wipes Never Cost Boss Keys!)
+
+Hey everyone! I just released **Party vs Dungeon: Idle RPG (v1.0.0)** on Android (built with Flutter & Flame), and I also embedded a live **11-Tier Chest Forge & Combat Power Simulator** on our website so you can test the exact drop rate math in your browser without installing anything.
+
+What makes Party vs Dungeon different from typical cash-grab idle RPGs:
+🛡️ **Simultaneous 3-Hero Party AI:** Command a Warrior (Tank/Whirlwind), Archer (Ranged Crit/Volley), and Mage (AoE Chain Lightning) fighting together in top-down 16-bit pixel dungeons.
+⚒️ **11 Equipment Rarity Tiers (Common -> Godlike):** Exponential stat scaling (`3.162^tier`), 24 total gear slots, permanent Soul Stone slot upgrades (`+10%/lv`), and full-set Hero Skin Evolution.
+📦 **Background Auto-Looting (Up to 15x Pulls):** Filter by Rarity, Combat Power, and 3 SubStats—then close the forge and watch the dungeon fight while chests roll automatically in the background.
+🐉 **4 Boss Challenge Dungeons (Zero Key Loss on Wipe):** Fight the Red Dragon, Undead Warlock, Cerberus, and Demon—keys are only consumed when you win!
+
+🎁 **Free Launch Codes (Enter in Settings -> Redeem Code):** `DUNGEON100` and `PARTY2026`
+
+👉 **Test the Live 11-Tier Chest Forge Simulator in Browser:** https://reederdevelopments.co.za/partyvsdungeon.html#interactive-forge-tool
+📲 **Google Play Store:** https://play.google.com/store/apps/details?id=com.reederdevelopments.partyvsdungeon
 ```

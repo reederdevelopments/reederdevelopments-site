@@ -126,6 +126,7 @@ function ensureMetaTags(html, relPath) {
   else if (relPath.startsWith('sliptrackerza')) defaultImg = `${seoConfig.siteUrl}/images/sliptrackerza-feature.png`;
   else if (relPath.startsWith('mystall')) defaultImg = `${seoConfig.siteUrl}/images/mystall-feature.png`;
   else if (relPath.startsWith('partyhub')) defaultImg = `${seoConfig.siteUrl}/images/partyhub-feature.png`;
+  else if (relPath.startsWith('partyvsdungeon')) defaultImg = `${seoConfig.siteUrl}/images/partyvsdungeon-feature.png`;
 
   const ogImgMatch = html.match(/<meta\s+property="og:image"\s+content="([^"]*)"/i);
   const ogImg = ogImgMatch ? ogImgMatch[1].trim() : defaultImg;

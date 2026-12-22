@@ -1,0 +1,1405 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 11,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 715 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split coherent scenes or layers into separate .html files under compositions/, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 9 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"studio-stage\"> is a timeline element that contains nested <div id=\"studio-world\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#studio-stage",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"studio-stage\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"bubble-1\"> is a timeline element that contains nested <div id=\"bubble-1-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#bubble-1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"bubble-1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"bubble-2\"> is a timeline element that contains nested <div id=\"bubble-2-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#bubble-2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"bubble-2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"bubble-3\"> is a timeline element that contains nested <div id=\"bubble-3-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#bubble-3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"bubble-3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"bubble-4\"> is a timeline element that contains nested <div id=\"bubble-4-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#bubble-4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"bubble-4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"tablet-s1\"> is a timeline element that contains nested <div id=\"tablet-s1-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#tablet-s1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"tablet-s1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"tablet-s2\"> is a timeline element that contains nested <div id=\"tablet-s2-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#tablet-s2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"tablet-s2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"tablet-s3\"> is a timeline element that contains nested <div id=\"tablet-s3-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#tablet-s3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"tablet-s3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"tablet-s4\"> is a timeline element that contains nested <div id=\"tablet-s4-box\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#tablet-s4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\neil_unifi\\Documents\\Personal Development\\3. ReederDevelopments\\reederdevelopments-site\\videos\\mystall-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"tablet-s4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#bubble-1-box > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 186,
+          "y": 284,
+          "width": 194,
+          "height": 28
+        },
+        "time": 1.333,
+        "rect": {
+          "left": 186,
+          "top": 284,
+          "right": 380,
+          "bottom": 312,
+          "width": 194,
+          "height": 28
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "NEIL • FOUNDER",
+        "message": "<div> \"NEIL • FOUNDER\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.333,
+        "lastSeen": 4,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          1.333,
+          4
+        ]
+      },
+      {
+        "selector": "#bubble-2-box > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 568.61,
+          "y": 284,
+          "width": 140.39,
+          "height": 28
+        },
+        "time": 6.667,
+        "rect": {
+          "left": 568.61,
+          "top": 284,
+          "right": 709,
+          "bottom": 312,
+          "width": 140.39,
+          "height": 28
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "MYSTALL AI",
+        "message": "<div> \"MYSTALL AI\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.667,
+        "lastSeen": 12,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          6.667,
+          9.333,
+          12
+        ]
+      },
+      {
+        "selector": "#bubble-3-box > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 186,
+          "y": 284,
+          "width": 194,
+          "height": 28
+        },
+        "time": 14.667,
+        "rect": {
+          "left": 186,
+          "top": 284,
+          "right": 380,
+          "bottom": 312,
+          "width": 194,
+          "height": 28
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "NEIL • FOUNDER",
+        "message": "<div> \"NEIL • FOUNDER\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.667,
+        "lastSeen": 14.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.667
+        ]
+      },
+      {
+        "selector": "#bubble-4-box > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 568.61,
+          "y": 284,
+          "width": 140.39,
+          "height": 28
+        },
+        "time": 17.333,
+        "rect": {
+          "left": 568.61,
+          "top": 284,
+          "right": 709,
+          "bottom": 312,
+          "width": 140.39,
+          "height": 28
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "MYSTALL AI",
+        "message": "<div> \"MYSTALL AI\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.333,
+        "lastSeen": 23.967,
+        "occurrences": 4,
+        "heldMs": 0,
+        "times": [
+          17.333,
+          20,
+          22.667,
+          23.967
+        ]
+      }
+    ],
+    "duration": 24,
+    "samples": [
+      1.333,
+      4,
+      6.667,
+      9.333,
+      12,
+      14.667,
+      17.333,
+      20,
+      22.667,
+      23.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": false,
+    "errorCount": 8,
+    "warningCount": 13,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.59:1; WCAG AA requires 3:1.",
+        "text": "NEIL • FOUNDER",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(231,139,9)",
+        "ratio": 2.59,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(82,82,82)",
+        "large": true,
+        "selector": "#bubble-1-box > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 186,
+          "y": 284,
+          "width": 194,
+          "height": 28
+        },
+        "time": 1.333,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.16:1; WCAG AA requires 3:1.",
+        "text": "MyStall POS • v2.0.1",
+        "fg": "rgb(15,23,42)",
+        "bg": "rgb(25,36,63)",
+        "ratio": 1.16,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(105,110,122)",
+        "large": true,
+        "selector": "#tablet-s1-box > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 198,
+          "y": 568.5,
+          "width": 224.484375,
+          "height": 30
+        },
+        "time": 1.333,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.14:1; WCAG AA requires 3:1.",
+        "text": "Saturday Market Rush",
+        "fg": "rgb(15,23,42)",
+        "bg": "rgb(23,32,74)",
+        "ratio": 1.14,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(103,109,121)",
+        "large": true,
+        "selector": "#n-card-1 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 262,
+          "y": 647,
+          "width": 258.9375,
+          "height": 32
+        },
+        "time": 1.333,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.07:1; WCAG AA requires 4.5:1.",
+        "text": "148 orders ringed up in 1 tap",
+        "fg": "rgb(71,85,105)",
+        "bg": "rgb(22,32,73)",
+        "ratio": 2.07,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(129,138,152)",
+        "large": false,
+        "selector": "#n-card-1 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 262,
+          "y": 679,
+          "width": 248.53125,
+          "height": 25
+        },
+        "time": 1.333,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.54:1; WCAG AA requires 3:1.",
+        "text": "OFF",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(16,185,129)",
+        "ratio": 2.54,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(83,83,83)",
+        "large": true,
+        "selector": "#n-card-2 > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 195.4375,
+          "y": 767.5,
+          "width": 49.109375,
+          "height": 30
+        },
+        "time": 1.333,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.25:1; WCAG AA requires 3:1.",
+        "text": "100% Offline Mode",
+        "fg": "rgb(15,23,42)",
+        "bg": "rgb(57,38,29)",
+        "ratio": 1.25,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(110,115,126)",
+        "large": true,
+        "selector": "#n-card-2 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 262,
+          "y": 754,
+          "width": 217.453125,
+          "height": 32
+        },
+        "time": 1.333,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.04:1; WCAG AA requires 4.5:1.",
+        "text": "Zero Wi-Fi or mobile data used",
+        "fg": "rgb(71,85,105)",
+        "bg": "rgb(24,34,70)",
+        "ratio": 2.04,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(130,140,153)",
+        "large": false,
+        "selector": "#n-card-2 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 262,
+          "y": 786,
+          "width": 277.875,
+          "height": 25
+        },
+        "time": 1.333,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "error",
+        "message": "Contrast is 1.07:1; WCAG AA requires 3:1.",
+        "text": "1-Tap Rush Checkout",
+        "fg": "rgb(15,23,42)",
+        "bg": "rgb(20,28,60)",
+        "ratio": 1.07,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(100,105,117)",
+        "large": true,
+        "selector": "#tablet-s2-box > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 198,
+          "y": 568.5,
+          "width": 233.53125,
+          "height": 30
+        },
+        "time": 6.667,
+        "times": [
+          6.667,
+          12
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "error",
+        "message": "Contrast is 1.14:1; WCAG AA requires 3:1.",
+        "text": "Artisan Biltong",
+        "fg": "rgb(15,23,42)",
+        "bg": "rgb(24,33,68)",
+        "ratio": 1.14,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(103,109,121)",
+        "large": true,
+        "selector": "#tile-1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 193,
+          "y": 650,
+          "width": 169.640625,
+          "height": 30
+        },
+        "time": 6.667,
+        "times": [
+          6.667,
+          12
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "error",
+        "message": "Contrast is 1.15:1; WCAG AA requires 3:1.",
+        "text": "Samoosas (4pc)",
+        "fg": "rgb(15,23,42)",
+        "bg": "rgb(23,33,74)",
+        "ratio": 1.15,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(105,110,122)",
+        "large": true,
+        "selector": "#tile-2 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 475.5,
+          "y": 650,
+          "width": 175.625,
+          "height": 30
+        },
+        "time": 6.667,
+        "times": [
+          6.667,
+          12
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "error",
+        "message": "Contrast is 2.99:1; WCAG AA requires 3:1.",
+        "text": "R35.00",
+        "fg": "rgb(234,88,12)",
+        "bg": "rgb(52,64,72)",
+        "ratio": 2.99,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(234,89,13)",
+        "large": true,
+        "selector": "#tile-2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 475.5,
+          "y": 686,
+          "width": 100.8125,
+          "height": 37
+        },
+        "time": 6.667,
+        "times": [
+          6.667,
+          12
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "error",
+        "message": "Contrast is 1.22:1; WCAG AA requires 3:1.",
+        "text": "Homemade Fudge",
+        "fg": "rgb(15,23,42)",
+        "bg": "rgb(30,41,59)",
+        "ratio": 1.22,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(109,114,126)",
+        "large": true,
+        "selector": "#tile-3 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 202.05999755859375,
+          "y": 820.4000244140625,
+          "width": 187.13375854492188,
+          "height": 27.5999755859375
+        },
+        "time": 6.667,
+        "times": [
+          6.667,
+          12
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "error",
+        "message": "Contrast is 1.39:1; WCAG AA requires 3:1.",
+        "text": "R35.00",
+        "fg": "rgb(234,88,12)",
+        "bg": "rgb(212,150,59)",
+        "ratio": 1.39,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(144,54,7)",
+        "large": true,
+        "selector": "#tile-3 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 202.05999755859375,
+          "y": 853.52001953125,
+          "width": 92.74749755859375,
+          "height": 34.03997802734375
+        },
+        "time": 6.667,
+        "times": [
+          6.667,
+          12
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "error",
+        "message": "Contrast is 1.11:1; WCAG AA requires 3:1.",
+        "text": "Iced Coffee",
+        "fg": "rgb(15,23,42)",
+        "bg": "rgb(21,30,69)",
+        "ratio": 1.11,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(102,107,119)",
+        "large": true,
+        "selector": "#tile-4 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 475.5,
+          "y": 816,
+          "width": 125.984375,
+          "height": 30
+        },
+        "time": 6.667,
+        "times": [
+          6.667,
+          12
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "error",
+        "message": "Contrast is 1.07:1; WCAG AA requires 3:1.",
+        "text": "Receipts & Cash-Up",
+        "fg": "rgb(15,23,42)",
+        "bg": "rgb(19,28,62)",
+        "ratio": 1.07,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(100,105,117)",
+        "large": true,
+        "selector": "#tablet-s4-box > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 198,
+          "y": 568.5,
+          "width": 221.9375,
+          "height": 30
+        },
+        "time": 17.333,
+        "times": [
+          17.333,
+          22.667
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.54:1; WCAG AA requires 3:1.",
+        "text": "WA",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(16,185,129)",
+        "ratio": 2.54,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(83,83,83)",
+        "large": true,
+        "selector": "#s4-card-1 > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 199.53125,
+          "y": 660.5,
+          "width": 40.921875,
+          "height": 30
+        },
+        "time": 22.667,
+        "times": [
+          22.667
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.14:1; WCAG AA requires 3:1.",
+        "text": "WhatsApp Receipt Sent ✓",
+        "fg": "rgb(15,23,42)",
+        "bg": "rgb(23,32,73)",
+        "ratio": 1.14,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(103,109,121)",
+        "large": true,
+        "selector": "#s4-card-1 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 262,
+          "y": 647,
+          "width": 301.96875,
+          "height": 32
+        },
+        "time": 22.667,
+        "times": [
+          22.667
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.9:1; WCAG AA requires 4.5:1.",
+        "text": "Printer-free digital slip to customer",
+        "fg": "rgb(71,85,105)",
+        "bg": "rgb(29,41,69)",
+        "ratio": 1.9,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(136,145,158)",
+        "large": false,
+        "selector": "#s4-card-1 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 262,
+          "y": 679,
+          "width": 317.171875,
+          "height": 25
+        },
+        "time": 22.667,
+        "times": [
+          22.667
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.12:1; WCAG AA requires 3:1.",
+        "text": "End-of-Day Cash-Up Balanced",
+        "fg": "rgb(15,23,42)",
+        "bg": "rgb(21,31,71)",
+        "ratio": 1.12,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(103,108,120)",
+        "large": true,
+        "selector": "#s4-card-2 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 262,
+          "y": 752,
+          "width": 362.578125,
+          "height": 32
+        },
+        "time": 22.667,
+        "times": [
+          22.667
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.12:1; WCAG AA requires 4.5:1.",
+        "text": "Cash: R3,250 • Card/EFT: R1,600",
+        "fg": "rgb(71,85,105)",
+        "bg": "rgb(21,30,70)",
+        "ratio": 2.12,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(127,137,151)",
+        "large": false,
+        "selector": "#s4-card-2 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 262,
+          "y": 784,
+          "width": 293.765625,
+          "height": 25
+        },
+        "time": 22.667,
+        "times": [
+          22.667
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.97:1; WCAG AA requires 3:1.",
+        "text": "POS",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(227,174,132)",
+        "ratio": 1.97,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(100,100,100)",
+        "large": true,
+        "selector": "#s4-cta > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 203.828125,
+          "y": 887.5,
+          "width": 74.34375,
+          "height": 45
+        },
+        "time": 22.667,
+        "times": [
+          22.667
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.333,
+      6.667,
+      12,
+      17.333,
+      22.667
+    ],
+    "checked": 146,
+    "passed": 117
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 54 text elements stay under it for 0.5 s or more, the smallest \"Tapped x1\" at 18 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Tapped x1",
+        "selector": "#tile-1 > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 213.1,
+          "y": 729.84,
+          "width": 85.16,
+          "height": 23
+        },
+        "time": 4.625,
+        "times": [
+          0,
+          0,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4.625,
+          4.625,
+          4.625,
+          4.625,
+          4.625,
+          4.625,
+          4.625,
+          4.625,
+          4.625,
+          4.625,
+          4.625,
+          4.625,
+          4.625,
+          9.875,
+          9.875,
+          9.875,
+          12.5,
+          12.5,
+          12.5,
+          12.5,
+          12.5,
+          12.5,
+          12.5,
+          12.5,
+          12.5,
+          15.875,
+          15.875,
+          17.75,
+          17.75,
+          17.75,
+          17.75,
+          19.375,
+          19.375,
+          19.375,
+          19.375,
+          21.125
+        ],
+        "fontPx": 18.4,
+        "floorPx": 28,
+        "seconds": 7.875,
+        "elements": [
+          {
+            "selector": "#tile-1 > div:nth-of-type(3)",
+            "text": "Tapped x1",
+            "fontPx": 18.4,
+            "time": 4.625,
+            "seconds": 7.875
+          },
+          {
+            "selector": "#tile-2 > div:nth-of-type(3)",
+            "text": "Tapped x1",
+            "fontPx": 18.4,
+            "time": 4.625,
+            "seconds": 7.875
+          },
+          {
+            "selector": "#tile-3 > div:nth-of-type(3)",
+            "text": "Tapped x1",
+            "fontPx": 18.4,
+            "time": 4.625,
+            "seconds": 7.875
+          },
+          {
+            "selector": "#change-box > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "1x R50 + 1x R10 + 1x R5",
+            "fontPx": 18.4,
+            "time": 12.5,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#combo-pop > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Zero mental math • Total: R100.00",
+            "fontPx": 19.03,
+            "time": 9.875,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#tablet-s1-box > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "+148 Orders Today",
+            "fontPx": 20,
+            "time": 0,
+            "seconds": 4.625
+          },
+          {
+            "selector": "#n-card-1 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "148 orders ringed up in 1 tap",
+            "fontPx": 20,
+            "time": 0.25,
+            "seconds": 4.375
+          },
+          {
+            "selector": "#n-card-1 > div:nth-of-type(2)",
+            "text": "now",
+            "fontPx": 20,
+            "time": 0.25,
+            "seconds": 4.375
+          },
+          {
+            "selector": "#n-card-2 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Zero Wi-Fi or mobile data used",
+            "fontPx": 20,
+            "time": 1,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#n-card-2 > div:nth-of-type(2)",
+            "text": "now",
+            "fontPx": 20,
+            "time": 1,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#n-card-3 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Every R50/R100/R200 note balanced",
+            "fontPx": 20,
+            "time": 2,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#n-card-3 > div:nth-of-type(2)",
+            "text": "now",
+            "fontPx": 20,
+            "time": 2,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#n-card-4 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "3-for-R100 deals applied instantly",
+            "fontPx": 20,
+            "time": 3,
+            "seconds": 1.625
+          },
+          {
+            "selector": "#n-card-4 > div:nth-of-type(2)",
+            "text": "now",
+            "fontPx": 20,
+            "time": 3,
+            "seconds": 1.625
+          },
+          {
+            "selector": "#tablet-s2-box > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Auto-Combo Active",
+            "fontPx": 20,
+            "time": 4.625,
+            "seconds": 7.875
+          },
+          {
+            "selector": "#tile-4 > div:nth-of-type(3)",
+            "text": "In Stock: 42",
+            "fontPx": 20,
+            "time": 4.625,
+            "seconds": 7.875
+          },
+          {
+            "selector": "#tablet-s3-box > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Lunch Queue: 6",
+            "fontPx": 20,
+            "time": 12.5,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#tablet-s4-box > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "100% Free App",
+            "fontPx": 20,
+            "time": 15.875,
+            "seconds": 8.125
+          },
+          {
+            "selector": "#s4-card-1 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Printer-free digital slip to customer",
+            "fontPx": 20,
+            "time": 17.75,
+            "seconds": 6.25
+          },
+          {
+            "selector": "#s4-card-1 > div:nth-of-type(2)",
+            "text": "Done",
+            "fontPx": 20,
+            "time": 17.75,
+            "seconds": 6.25
+          },
+          {
+            "selector": "#s4-card-2 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Cash: R3,250 • Card/EFT: R1,600",
+            "fontPx": 20,
+            "time": 19.375,
+            "seconds": 4.625
+          },
+          {
+            "selector": "#s4-card-2 > div:nth-of-type(2)",
+            "text": "R4,850",
+            "fontPx": 20,
+            "time": 19.375,
+            "seconds": 4.625
+          },
+          {
+            "selector": "#r200-btn",
+            "text": "R200 Note ✓",
+            "fontPx": 21.12,
+            "time": 12.5,
+            "seconds": 3.375
+          },
+          {
+            "selector": "div.cta-sub",
+            "text": "Download 100% Free on Google Play",
+            "fontPx": 21.69,
+            "time": 21.125,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#tile-1 > div:nth-of-type(1)",
+            "text": "Artisan Biltong",
+            "fontPx": 22.08,
+            "time": 4.625,
+            "seconds": 7.875
+          },
+          {
+            "selector": "#tile-2 > div:nth-of-type(1)",
+            "text": "Samoosas (4pc)",
+            "fontPx": 22.08,
+            "time": 4.625,
+            "seconds": 7.875
+          },
+          {
+            "selector": "#tile-3 > div:nth-of-type(1)",
+            "text": "Homemade Fudge",
+            "fontPx": 22.08,
+            "time": 4.625,
+            "seconds": 7.875
+          },
+          {
+            "selector": "div.combo-save",
+            "text": "Saved R5",
+            "fontPx": 22.84,
+            "time": 9.875,
+            "seconds": 2.625
+          },
+          {
+            "selector": "div.combo-title",
+            "text": "3-for-R100 Bundle Applied!",
+            "fontPx": 23.79,
+            "time": 9.875,
+            "seconds": 2.625
+          },
+          {
+            "selector": "div.change-title",
+            "text": "Exact Change Due",
+            "fontPx": 23.92,
+            "time": 12.5,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#tablet-s1-box > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "MyStall POS • v2.0.1",
+            "fontPx": 24,
+            "time": 0,
+            "seconds": 4.625
+          },
+          {
+            "selector": "#n-card-1 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "148",
+            "fontPx": 24,
+            "time": 0.25,
+            "seconds": 4.375
+          },
+          {
+            "selector": "#n-card-2 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "OFF",
+            "fontPx": 24,
+            "time": 1,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#n-card-3 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "R0",
+            "fontPx": 24,
+            "time": 2,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#n-card-4 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "3x",
+            "fontPx": 24,
+            "time": 3,
+            "seconds": 1.625
+          },
+          {
+            "selector": "#tablet-s2-box > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "1-Tap Rush Checkout",
+            "fontPx": 24,
+            "time": 4.625,
+            "seconds": 7.875
+          },
+          {
+            "selector": "#tile-4 > div:nth-of-type(1)",
+            "text": "Iced Coffee",
+            "fontPx": 24,
+            "time": 4.625,
+            "seconds": 7.875
+          },
+          {
+            "selector": "#tablet-s3-box > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Instant Rand Change",
+            "fontPx": 24,
+            "time": 12.5,
+            "seconds": 3.375
+          },
+          {
+            "selector": "div.calc-box > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Order Total (Combo + Coffee)",
+            "fontPx": 24,
+            "time": 12.5,
+            "seconds": 3.375
+          },
+          {
+            "selector": "div.calc-box > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Customer Hands Helper",
+            "fontPx": 24,
+            "time": 12.5,
+            "seconds": 3.375
+          },
+          {
+            "selector": "div.note-pills > div:nth-of-type(1)",
+            "text": "R50",
+            "fontPx": 24,
+            "time": 12.5,
+            "seconds": 3.375
+          },
+          {
+            "selector": "div.note-pills > div:nth-of-type(2)",
+            "text": "R100",
+            "fontPx": 24,
+            "time": 12.5,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#tablet-s4-box > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Receipts & Cash-Up",
+            "fontPx": 24,
+            "time": 15.875,
+            "seconds": 8.125
+          },
+          {
+            "selector": "#s4-card-1 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "WA",
+            "fontPx": 24,
+            "time": 17.75,
+            "seconds": 6.25
+          },
+          {
+            "selector": "#s4-card-2 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Z",
+            "fontPx": 24,
+            "time": 19.375,
+            "seconds": 4.625
+          },
+          {
+            "selector": "#n-card-1 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Saturday Market Rush",
+            "fontPx": 25,
+            "time": 0.25,
+            "seconds": 4.375
+          },
+          {
+            "selector": "#n-card-2 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "100% Offline Mode",
+            "fontPx": 25,
+            "time": 1,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#n-card-3 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Zero Cash Tin Mistakes",
+            "fontPx": 25,
+            "time": 2,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#n-card-4 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Auto Multi-Buy Combos",
+            "fontPx": 25,
+            "time": 3,
+            "seconds": 1.625
+          },
+          {
+            "selector": "#s4-card-1 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "WhatsApp Receipt Sent ✓",
+            "fontPx": 25,
+            "time": 17.75,
+            "seconds": 6.25
+          },
+          {
+            "selector": "#s4-card-2 > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "End-of-Day Cash-Up Balanced",
+            "fontPx": 25,
+            "time": 19.375,
+            "seconds": 4.625
+          },
+          {
+            "selector": "#tile-1 > div:nth-of-type(2)",
+            "text": "R35.00",
+            "fontPx": 25.76,
+            "time": 4.625,
+            "seconds": 0.5
+          },
+          {
+            "selector": "#tile-2 > div:nth-of-type(2)",
+            "text": "R35.00",
+            "fontPx": 25.76,
+            "time": 4.625,
+            "seconds": 1.875
+          },
+          {
+            "selector": "#tile-3 > div:nth-of-type(2)",
+            "text": "R35.00",
+            "fontPx": 25.76,
+            "time": 4.625,
+            "seconds": 3.625
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 192
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

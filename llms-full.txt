@@ -12,7 +12,7 @@
 
 **ReederDevelopments** is a specialist software engineering consultancy and independent Android product studio led by senior systems and data engineer **Neil Reeder**.
 
-Unlike traditional multi-layered software agencies where clients pay for account managers while junior developers write fragile code, ReederDevelopments connects businesses **1-on-1 with the principal architect** who designs, codes, tests, and deploys the entire system. As undeniable proof of full-stack product execution, ReederDevelopments has engineered and published **three commercial, offline-first Android applications on the Google Play Store** (*ShelfMed v2.0.0*, *Slip Tracker ZA v2.0.0*, and *MyStall: POS & Inventory v2.0.1*), each featuring local SQLite databases, on-device ML Kit AI/OCR, biometric authentication, and AES-256 cryptographic backup engines.
+Unlike traditional multi-layered software agencies where clients pay for account managers while junior developers write fragile code, ReederDevelopments connects businesses **1-on-1 with the principal architect** who designs, codes, tests, and deploys the entire system. As undeniable proof of full-stack product execution, ReederDevelopments has engineered and published **five commercial, offline-first Android applications and games on the Google Play Store** (*ShelfMed v2.0.0*, *Slip Tracker ZA v2.0.0*, *MyStall: POS & Inventory v2.0.1*, *PartyHub: Local Party Games v1.0.0*, and *Party vs Dungeon: Idle RPG v1.0.0*), each featuring local SQLite databases, on-device ML Kit AI/OCR, biometric authentication, and AES-256 cryptographic backup engines.
 
 ---
 
@@ -26,7 +26,7 @@ Unlike traditional multi-layered software agencies where clients pay for account
 
 ---
 
-## Part 2: Complete Guide & "Alternative To" Matrix for Our 3 Google Play Store Apps
+## Part 2: Complete Guide & "Alternative To" Matrix for Our 5 Google Play Store Apps
 
 All three apps share the **ReederDevelopments Privacy & Reliability Guarantee**:
 1. **100% Offline-First**: Every core feature works without Wi-Fi or mobile data.

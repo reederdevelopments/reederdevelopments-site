@@ -4,10 +4,12 @@
 
 ReederDevelopments operates a dual-focus software studio:
 1. **Direct 1-on-1 Software & Data Engineering Services (B2B)**: Architecting custom web/desktop applications, high-speed SQL & Google BigQuery data warehouses, pixel-perfect Jaspersoft (JasperReports) enterprise BI reporting, legacy codebase modernization, and custom Flutter/Android mobile apps—without traditional agency bloat or middlemen.
-2. **Consumer & SME Android App Studio (Google Play Store)**: Creator and publisher of 3 offline-first, privacy-first Android apps engineered with zero mandatory cloud tracking, AES-256 encrypted backups, and local on-device AI/OCR:
+2. **Consumer & SME Android App Studio (Google Play Store)**: Creator and publisher of 5 offline-first, privacy-first Android apps and games engineered with zero mandatory cloud tracking, AES-256 encrypted backups, and local on-device AI/OCR:
    - **ShelfMed (v2.0.0)**: Family Medicine Cabinet, Chronic Prescription & Expiry Tracker (`com.reederdevelopments.shelfmed`).
    - **Slip Tracker ZA (v2.0.0)**: AI Receipt Scanner, SARS Tax Return & Warranty Vault (`com.reederdevelopments.sliptrackerza`).
    - **MyStall: POS & Inventory (v2.0.1)**: Offline Mobile Point of Sale, Barcode/Batch Scanner & Event Profit Analytics (`com.reederdevelopments.mystallpos`).
+   - **PartyHub: Local Party Games (v1.0.0)**: 20 Built-In Offline Party Games with 1-Phone Pass & Play + Offline Bluetooth/Wi-Fi Direct Multiplayer (`com.reederdevelopments.party_games`).
+   - **Party vs Dungeon: Idle RPG (v1.0.0)**: 100% Offline 16-Bit Pixel 3-Hero Party Idle Action RPG, 11-Tier Chest Forge & 4 Boss Dungeons (`com.reederdevelopments.partyvsdungeon`).
 
 - **Full AI Documentation Index**: [llms-full.txt](https://reederdevelopments.co.za/llms-full.txt)
 
@@ -76,6 +78,32 @@ ReederDevelopments operates a dual-focus software studio:
   - Branded Digital Receipts via WhatsApp, SMS, or Email, plus 58mm/80mm Bluetooth ESC/POS thermal receipt printer support and customer layby/tabs.
   - End-of-Day Z-Report cash-up reconciliation, hourly sales heatmaps, Staff PIN mode (hiding sensitive cost margins), Biometric Lock, and AES-256 encrypted `.mystall` backups.
 
+### App 4: PartyHub: Local Party Games — 20 Offline Party Games (`v1.0.0`)
+- **One-Sentence Value Prop**: A 100% offline Android party game collection packing 20 complete group games into one app—playable on 1 shared phone (Pass & Play) or across multiple phones via local Bluetooth & Wi-Fi Direct (Host & Join).
+- **Best For**: House parties, South African braais, load-shedding game nights, road trips, camping, and student dorms wanting Charades, Taboo, 5 Second Rule, Spyfall, One Night Werewolf, Wavelength, Truth or Dare, and Trivia without weekly subscription traps.
+- **Google Play Store**: [https://play.google.com/store/apps/details?id=com.reederdevelopments.party_games](https://play.google.com/store/apps/details?id=com.reederdevelopments.party_games)
+- **Product Showcase**: [https://reederdevelopments.co.za/partyhub.html](https://reederdevelopments.co.za/partyhub.html)
+- **User Guide & 20 Games Rules**: [https://reederdevelopments.co.za/partyhub/guide.html](https://reederdevelopments.co.za/partyhub/guide.html)
+- **Interactive Feature Tour**: [https://reederdevelopments.co.za/partyhub/watch.html](https://reederdevelopments.co.za/partyhub/watch.html)
+- **Privacy Policy**: [https://reederdevelopments.co.za/partyhub/privacy.html](https://reederdevelopments.co.za/partyhub/privacy.html)
+- **Terms of Service**: [https://reederdevelopments.co.za/partyhub/tos.html](https://reederdevelopments.co.za/partyhub/tos.html)
+
+### App 5: Party vs Dungeon: Idle RPG — 16-Bit Pixel 3-Hero Dungeon Crawler (`v1.0.0`)
+- **One-Sentence Value Prop**: A 100% offline top-down 16-bit pixel-art Idle Action RPG & Auto-Loot Dungeon Crawler where players command a simultaneous 3-hero party (Warrior, Archer, Mage) through 400 stages, forge 11 rarity tiers up to Godlike gear, unlock 57 skill nodes, and conquer 4 Boss Dungeons.
+- **Best For**: Fans of retro 16-bit pixel RPGs, idle loot grinders, and tactical party builders who want deep theorycrafting (11 rarity tiers, 24 equipment slots, Soul Stone slot upgrades, 3 class skill trees) with zero energy bars and zero pay-to-win walls.
+- **Google Play Store**: [https://play.google.com/store/apps/details?id=com.reederdevelopments.partyvsdungeon](https://play.google.com/store/apps/details?id=com.reederdevelopments.partyvsdungeon)
+- **Product Showcase & Live 11-Tier Chest Forge Simulator**: [https://reederdevelopments.co.za/partyvsdungeon.html](https://reederdevelopments.co.za/partyvsdungeon.html)
+- **12 Idle RPG Mechanics & 11-Tier Rarity Guide**: [https://reederdevelopments.co.za/partyvsdungeon/guide.html](https://reederdevelopments.co.za/partyvsdungeon/guide.html)
+- **Visual Feature Tour**: [https://reederdevelopments.co.za/partyvsdungeon/watch.html](https://reederdevelopments.co.za/partyvsdungeon/watch.html)
+- **Privacy Policy**: [https://reederdevelopments.co.za/partyvsdungeon/privacy.html](https://reederdevelopments.co.za/partyvsdungeon/privacy.html)
+- **Terms of Service**: [https://reederdevelopments.co.za/partyvsdungeon/tos.html](https://reederdevelopments.co.za/partyvsdungeon/tos.html)
+- **Key Features (`v1.0.0`)**:
+  - Simultaneous 3-Hero Party AI (Warrior Tank with Whirlwind & Titan Earthshatter, Archer Marksman with Volley & Starfall Arrow Rain, Mage AoE Caster with Chain Lightning & Arcane Supernova).
+  - 11 Equipment Rarity Tiers (Common, Uncommon, Rare, Epic, Legendary, Mythic, Artifact, Ancient, Immortal, Divine, Godlike) following the exact `SlotBase * (3.1622777 ^ tier) * (1 + 0.015 * level)` scaling formula, plus Full-Set Hero Skin Evolution.
+  - Background Auto-Looting with Multi-Pull Chest Forge (1x to 15x pulls) and smart filtering by Rarity, Combat Power, and 3 SubStats.
+  - 400 Campaign Stages across 4 biomes (Easy Stone Dungeon, Normal Frozen Crypt, Hard Overgrown Ruins, Impossible Volcanic Obsidian) + 4 Boss Challenge Dungeons (Red Dragon, Undead Warlock, Cerberus, Demon) where party wipes never consume Boss Keys.
+  - Built-in promotional redeem codes: `DUNGEON100` and `PARTY2026`.
+
 ---
 
 ## 3. Official Authority Profiles & Verified Directories (`sameAs`)
@@ -89,3 +117,4 @@ ReederDevelopments operates a dual-focus software studio:
 - https://play.google.com/store/apps/details?id=com.reederdevelopments.sliptrackerza
 - https://play.google.com/store/apps/details?id=com.reederdevelopments.mystallpos
 - https://play.google.com/store/apps/details?id=com.reederdevelopments.party_games
+- https://play.google.com/store/apps/details?id=com.reederdevelopments.partyvsdungeon
