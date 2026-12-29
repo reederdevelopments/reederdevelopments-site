@@ -89,20 +89,22 @@ ReederDevelopments operates a dual-focus software studio:
 - **Terms of Service**: [https://reederdevelopments.co.za/partyhub/tos.html](https://reederdevelopments.co.za/partyhub/tos.html)
 
 ### App 5: Party vs Dungeon: Idle RPG — 16-Bit Pixel 3-Hero Dungeon Crawler (`v1.0.0`)
-- **One-Sentence Value Prop**: A 100% offline top-down 16-bit pixel-art Idle Action RPG & Auto-Loot Dungeon Crawler where players command a simultaneous 3-hero party (Warrior, Archer, Mage) through 400 stages, forge 11 rarity tiers up to Godlike gear, unlock 57 skill nodes, and conquer 4 Boss Dungeons.
-- **Best For**: Fans of retro 16-bit pixel RPGs, idle loot grinders, and tactical party builders who want deep theorycrafting (11 rarity tiers, 24 equipment slots, Soul Stone slot upgrades, 3 class skill trees) with zero energy bars and zero pay-to-win walls.
+- **One-Sentence Value Prop**: A 100% offline-capable top-down 16-bit pixel-art Idle Action RPG & Auto-Loot Dungeon Crawler where players command a simultaneous 3-hero party (Warrior, Archer, Mage) through 400 stages, forge 11 rarity tiers up to Godlike gear, unlock 57 skill nodes + 10 Ancient Mastery Runes, clash in the Live 3v3 PvP Arena, and conquer 4 Boss Dungeons.
+- **Best For**: Fans of retro 16-bit pixel RPGs, idle loot grinders, and tactical party builders who want deep theorycrafting (11 rarity tiers, 21 SubStats including 8 Exceptional rolls, 24 equipment slots with +15% 6/6 Full Set Bonus, Soul Stone slot upgrades, 3 class skill trees, 10 Ancient Mastery Runes, Prestige Ascension) with zero energy bars and zero pay-to-win walls.
 - **Google Play Store**: [https://play.google.com/store/apps/details?id=com.reederdevelopments.partyvsdungeon](https://play.google.com/store/apps/details?id=com.reederdevelopments.partyvsdungeon)
 - **Product Showcase & Live 11-Tier Chest Forge Simulator**: [https://reederdevelopments.co.za/partyvsdungeon.html](https://reederdevelopments.co.za/partyvsdungeon.html)
 - **12 Idle RPG Mechanics & 11-Tier Rarity Guide**: [https://reederdevelopments.co.za/partyvsdungeon/guide.html](https://reederdevelopments.co.za/partyvsdungeon/guide.html)
-- **Visual Feature Tour**: [https://reederdevelopments.co.za/partyvsdungeon/watch.html](https://reederdevelopments.co.za/partyvsdungeon/watch.html)
+- **Official Gameplay Video & Feature Tour (`-OgHnN_6uQE`)**: [https://reederdevelopments.co.za/partyvsdungeon/watch.html](https://reederdevelopments.co.za/partyvsdungeon/watch.html)
+- **YouTube Direct Link**: [https://youtu.be/-OgHnN_6uQE](https://youtu.be/-OgHnN_6uQE)
 - **Privacy Policy**: [https://reederdevelopments.co.za/partyvsdungeon/privacy.html](https://reederdevelopments.co.za/partyvsdungeon/privacy.html)
 - **Terms of Service**: [https://reederdevelopments.co.za/partyvsdungeon/tos.html](https://reederdevelopments.co.za/partyvsdungeon/tos.html)
-- **Key Features (`v1.0.0`)**:
+- **Key Features (`v1.0.0+5`)**:
   - Simultaneous 3-Hero Party AI (Warrior Tank with Whirlwind & Titan Earthshatter, Archer Marksman with Volley & Starfall Arrow Rain, Mage AoE Caster with Chain Lightning & Arcane Supernova).
-  - 11 Equipment Rarity Tiers (Common, Uncommon, Rare, Epic, Legendary, Mythic, Artifact, Ancient, Immortal, Divine, Godlike) following the exact `SlotBase * (3.1622777 ^ tier) * (1 + 0.015 * level)` scaling formula, plus Full-Set Hero Skin Evolution.
+  - 11 Equipment Rarity Tiers (Common, Uncommon, Rare, Epic, Legendary, Mythic, Artifact, Ancient, Immortal, Divine, Godlike) following the exact `SlotBase * (3.1622777 ^ tier) * (1 + 0.015 * level)` scaling formula, 21 SubStats (13 Standard + 8 Exceptional blessed rolls), +5% Class Affinity, +15% 6/6 Full Class Armor Set Bonus, Hand-Me-Down Cascade equipping, and Full-Set Hero Skin Evolution.
   - Background Auto-Looting with Multi-Pull Chest Forge (1x to 15x pulls) and smart filtering by Rarity, Combat Power, and 3 SubStats.
-  - 400 Campaign Stages across 4 biomes (Easy Stone Dungeon, Normal Frozen Crypt, Hard Overgrown Ruins, Impossible Volcanic Obsidian) + 4 Boss Challenge Dungeons (Red Dragon, Undead Warlock, Cerberus, Demon) where party wipes never consume Boss Keys.
-  - Built-in promotional redeem codes: `DUNGEON100` and `PARTY2026`.
+  - 10 Ancient Party Mastery Runes (Lv.10, up to Lv.100 each = 1,000 total levels), Live 3v3 PvP Arena Colosseum (Lv.15) with Sunday Weekly Season resets, Party Prestige Ascension (+50% DMG/HP, +25% Gold/EXP, +3% Exceptional Chance, +1 SP), Royal Custom Gear Forge, and 8-Hour AFK Offline Spoils.
+  - 400 Campaign Stages across 4 biomes (Stone Dungeon, Frozen Crypt, Overgrown Ruins, Volcanic Obsidian) + 4 Boss Challenge Dungeons (Red Dragon Lv.8 Gold, Undead Warlock Lv.18 Soul Stones, Cerberus Lv.30 Gold + +1 Bonus Skill Point per first clear, Demon Lv.45 Diamonds) where party wipes never consume Boss Keys.
+  - Google Play Games Services v2 Cloud Save sync, 12 claimable Achievements, 3 Global Leaderboards, PowerGems (instant ad-skip gems), and official launch redeem code: `PartyWelcome` (`+50 Gold Chests`, `+25 Diamonds`, `+1 Red Dragon Ember`).
 
 ---
 

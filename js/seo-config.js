@@ -64,14 +64,17 @@
       googlePlayPartyHub: 'https://play.google.com/store/apps/details?id=com.reederdevelopments.party_games',
       googlePlayPartyVsDungeon: 'https://play.google.com/store/apps/details?id=com.reederdevelopments.partyvsdungeon',
 
-      // High-DR Social, Launch & SaaS Directories (Paste URLs here as you claim them — empty strings are ignored)
+      // High-DR Social, Launch, SaaS & Gaming Directories (Paste URLs here as you claim them — empty strings are ignored)
       twitter: '',          // e.g. 'https://x.com/reederdev'
-      productHunt: '',      // e.g. 'https://www.producthunt.com/products/shelfmed'
+      productHunt: '',      // e.g. 'https://www.producthunt.com/products/party-vs-dungeon-idle-rpg'
       crunchbase: '',       // e.g. 'https://www.crunchbase.com/organization/reederdevelopments'
       trustpilot: '',       // e.g. 'https://www.trustpilot.com/review/reederdevelopments.co.za'
       g2: '',               // e.g. 'https://www.g2.com/products/reederdevelopments/reviews'
       capterra: '',         // e.g. 'https://www.capterra.com/p/reederdevelopments'
-      alternativeTo: '',    // e.g. 'https://alternativeto.net/software/shelfmed/about/'
+      alternativeTo: '',    // e.g. 'https://alternativeto.net/software/party-vs-dungeon-idle-rpg/about/'
+      itchIo: '',           // e.g. 'https://reederdevelopments.itch.io/party-vs-dungeon'
+      indieDb: '',          // e.g. 'https://www.indiedb.com/games/party-vs-dungeon-idle-rpg'
+      tapTap: '',           // e.g. 'https://www.taptap.io/app/party-vs-dungeon'
       betaList: '',         // e.g. 'https://betalist.com/startups/reederdevelopments'
       indieHackers: '',     // e.g. 'https://www.indiehackers.com/product/reederdevelopments'
       medium: '',           // e.g. 'https://medium.com/@reederdevelopments'
@@ -97,13 +100,17 @@
       g2: { label: 'G2', icon: 'fa-solid fa-award', hoverClass: 'hover:border-orange-500/50 hover:text-orange-400' },
       capterra: { label: 'Capterra', icon: 'fa-solid fa-check-double', hoverClass: 'hover:border-sky-500/50 hover:text-sky-400' },
       alternativeTo: { label: 'AlternativeTo', icon: 'fa-solid fa-shuffle', hoverClass: 'hover:border-cyan-500/50 hover:text-cyan-400' },
+      itchIo: { label: 'itch.io', icon: 'fa-brands fa-itch-io', hoverClass: 'hover:border-rose-500/50 hover:text-rose-400' },
+      indieDb: { label: 'IndieDB', icon: 'fa-solid fa-gamepad', hoverClass: 'hover:border-amber-500/50 hover:text-amber-400' },
+      tapTap: { label: 'TapTap', icon: 'fa-solid fa-mobile-screen', hoverClass: 'hover:border-cyan-500/50 hover:text-cyan-400' },
       betaList: { label: 'BetaList', icon: 'fa-solid fa-rocket', hoverClass: 'hover:border-purple-500/50 hover:text-purple-400' },
       indieHackers: { label: 'Indie Hackers', icon: 'fa-solid fa-code', hoverClass: 'hover:border-blue-500/50 hover:text-blue-400' },
       medium: { label: 'Medium', icon: 'fa-brands fa-medium', hoverClass: 'hover:border-slate-300/50 hover:text-white' },
       devTo: { label: 'Dev.to', icon: 'fa-brands fa-dev', hoverClass: 'hover:border-slate-300/50 hover:text-white' },
       hashnode: { label: 'Hashnode', icon: 'fa-brands fa-hashnode', hoverClass: 'hover:border-blue-500/50 hover:text-blue-400' },
       reddit: { label: 'Reddit', icon: 'fa-brands fa-reddit-alien', hoverClass: 'hover:border-orange-500/50 hover:text-orange-400' },
-      googlePlayShelfMed: { label: 'Google Play (ShelfMed)', icon: 'fa-brands fa-google-play', hoverClass: 'hover:border-emerald-500/50 hover:text-emerald-400' }
+      googlePlayShelfMed: { label: 'Google Play (ShelfMed)', icon: 'fa-brands fa-google-play', hoverClass: 'hover:border-emerald-500/50 hover:text-emerald-400' },
+      googlePlayPartyVsDungeon: { label: 'Google Play (Party vs Dungeon)', icon: 'fa-solid fa-dungeon', hoverClass: 'hover:border-amber-500/50 hover:text-amber-400' }
     },
 
     /**

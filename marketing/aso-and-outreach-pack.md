@@ -438,8 +438,9 @@ What makes Party vs Dungeon different from typical cash-grab idle RPGs:
 📦 **Background Auto-Looting (Up to 15x Pulls):** Filter by Rarity, Combat Power, and 3 SubStats—then close the forge and watch the dungeon fight while chests roll automatically in the background.
 🐉 **4 Boss Challenge Dungeons (Zero Key Loss on Wipe):** Fight the Red Dragon, Undead Warlock, Cerberus, and Demon—keys are only consumed when you win!
 
-🎁 **Free Launch Codes (Enter in Settings -> Redeem Code):** `DUNGEON100` and `PARTY2026`
+🎁 **Free Launch Code (Enter in Profile -> Redeem Code):** `PartyWelcome` (+50 Gold Chests, +25 Diamonds & +1 Red Dragon Ember Key!)
 
+🎬 **Official Gameplay Trailer:** https://youtu.be/-OgHnN_6uQE
 👉 **Test the Live 11-Tier Chest Forge Simulator in Browser:** https://reederdevelopments.co.za/partyvsdungeon.html#interactive-forge-tool
 📲 **Google Play Store:** https://play.google.com/store/apps/details?id=com.reederdevelopments.partyvsdungeon
 ```

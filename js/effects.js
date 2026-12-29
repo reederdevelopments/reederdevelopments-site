@@ -15,7 +15,22 @@ document.addEventListener('DOMContentLoaded', () => {
     initDesktopQrModal();
     initAttributionAnalytics();
     initCentralSeoAndSocialSync();
+    initInBrowserAppPageNavigation();
 });
+
+function reinitAllReederEffects() {
+    initScrollProgress();
+    initCustomCursor();
+    initParticleNetwork();
+    initSpotlightAndTilt();
+    initScrollReveal();
+    initHeroCommandCenter();
+    initMobileMenu();
+    initCounters();
+    initInteractiveArchitect();
+    initDesktopQrModal();
+    initCentralSeoAndSocialSync();
+}
 
 /* 1. Top Scroll Progress Bar */
 function initScrollProgress() {
@@ -571,4 +586,120 @@ function initCentralSeoAndSocialSync() {
             .join('');
     });
 }
+
+/* 13. In-Browser App Page Router (Prevents Android App Links from hijacking website menu links) */
+let reederRouterBound = false;
+function initInBrowserAppPageNavigation() {
+    if (reederRouterBound) return;
+    reederRouterBound = true;
+
+    const APP_PAGE_PATTERN = /^\/(shelfmed|sliptrackerza|mystall|partyhub|partyvsdungeon)(\.html|\/)/i;
+
+    async function navigateInBrowser(targetUrl, pushHistory = true) {
+        try {
+            const res = await fetch(targetUrl.href, { credentials: 'same-origin' });
+            if (!res.ok) {
+                window.location.href = targetUrl.href;
+                return;
+            }
+            const htmlText = await res.text();
+            const parser = new DOMParser();
+            const newDoc = parser.parseFromString(htmlText, 'text/html');
+
+            if (pushHistory) {
+                window.history.pushState({ reederSpa: true, url: targetUrl.href }, '', targetUrl.href);
+            }
+
+            // Update document title, lang, dir, and body classes
+            document.title = newDoc.title || document.title;
+            if (newDoc.documentElement.lang) {
+                document.documentElement.lang = newDoc.documentElement.lang;
+            }
+            document.documentElement.dir = newDoc.documentElement.dir || 'ltr';
+            document.body.className = newDoc.body.className;
+
+            // Sync inline <style> blocks in <head>
+            document.head.querySelectorAll('style').forEach(s => s.remove());
+            newDoc.head.querySelectorAll('style').forEach(s => {
+                document.head.appendChild(s.cloneNode(true));
+            });
+
+            // Swap body HTML
+            document.body.innerHTML = newDoc.body.innerHTML;
+
+            // Execute inline page scripts (calculators, simulators, legal language switchers)
+            document.body.querySelectorAll('script:not([src])').forEach(oldScript => {
+                const newScript = document.createElement('script');
+                let code = oldScript.textContent || '';
+                // If script wraps init in DOMContentLoaded, invoke immediately since DOM is already loaded
+                code = code.replace(/document\.addEventListener\(\s*['"]DOMContentLoaded['"]\s*,\s*([^)]+)\)/g, '($1)()');
+                newScript.textContent = code;
+                oldScript.parentNode.replaceChild(newScript, oldScript);
+            });
+
+            // Load legal-translations.js if the target page requires it
+            const legalScript = Array.from(newDoc.querySelectorAll('script[src]')).find(s =>
+                (s.getAttribute('src') || '').includes('legal-translations.js')
+            );
+            if (legalScript) {
+                const resolvedLegalSrc = new URL(legalScript.getAttribute('src'), targetUrl.href).href;
+                await new Promise((resolve) => {
+                    const sc = document.createElement('script');
+                    sc.src = resolvedLegalSrc;
+                    sc.onload = resolve;
+                    sc.onerror = resolve;
+                    document.body.appendChild(sc);
+                });
+                if (typeof window.setPolicyLang === 'function') window.setPolicyLang('en');
+                if (typeof window.setTosLang === 'function') window.setTosLang('en');
+            }
+
+            // Scroll to hash or top
+            if (targetUrl.hash) {
+                const hashEl = document.querySelector(targetUrl.hash);
+                if (hashEl) hashEl.scrollIntoView({ behavior: 'smooth' });
+            } else {
+                window.scrollTo({ top: 0, behavior: 'instant' });
+            }
+
+            reinitAllReederEffects();
+        } catch (_) {
+            window.location.href = targetUrl.href;
+        }
+    }
+
+    document.addEventListener('click', (e) => {
+        if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        const link = e.target.closest('a[href]');
+        if (!link) return;
+        if (link.target && link.target !== '_self') return;
+        if (link.hasAttribute('download')) return;
+
+        const rawHref = link.getAttribute('href') || '';
+        if (!rawHref || rawHref.startsWith('#') || rawHref.startsWith('mailto:') || rawHref.startsWith('tel:') || rawHref.startsWith('javascript:')) return;
+
+        let targetUrl;
+        try {
+            targetUrl = new URL(rawHref, window.location.href);
+        } catch (_) {
+            return;
+        }
+
+        // Only intercept same-origin links that point to app pages (or when navigating from an app page)
+        if (targetUrl.origin !== window.location.origin) return;
+        if (targetUrl.pathname === window.location.pathname && targetUrl.hash) return;
+
+        const isAppTarget = APP_PAGE_PATTERN.test(targetUrl.pathname);
+        const isFromAppPage = APP_PAGE_PATTERN.test(window.location.pathname);
+        if (!isAppTarget && !isFromAppPage) return;
+
+        e.preventDefault();
+        navigateInBrowser(targetUrl, true);
+    });
+
+    window.addEventListener('popstate', () => {
+        navigateInBrowser(new URL(window.location.href), false);
+    });
+}
+
 
