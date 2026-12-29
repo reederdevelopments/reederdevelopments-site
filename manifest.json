@@ -18,6 +18,11 @@
       "type": "image/png"
     },
     {
+      "src": "/images/sliptrackerza-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
       "src": "/images/mystall-icon.png",
       "sizes": "512x512",
       "type": "image/png"
@@ -31,6 +36,38 @@
       "src": "/images/partyvsdungeon-icon.png",
       "sizes": "512x512",
       "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Party vs Dungeon: Idle RPG",
+      "short_name": "Party vs Dungeon",
+      "url": "/partyvsdungeon.html",
+      "icons": [{ "src": "/images/partyvsdungeon-icon.png", "sizes": "512x512", "type": "image/png" }]
+    },
+    {
+      "name": "PartyHub: 20 Party Games",
+      "short_name": "PartyHub",
+      "url": "/partyhub.html",
+      "icons": [{ "src": "/images/partyhub-icon.png", "sizes": "512x512", "type": "image/png" }]
+    },
+    {
+      "name": "MyStall: POS & Inventory",
+      "short_name": "MyStall POS",
+      "url": "/mystall.html",
+      "icons": [{ "src": "/images/mystall-icon.png", "sizes": "512x512", "type": "image/png" }]
+    },
+    {
+      "name": "Slip Tracker ZA",
+      "short_name": "Slip Tracker",
+      "url": "/sliptrackerza.html",
+      "icons": [{ "src": "/images/sliptrackerza-icon.png", "sizes": "512x512", "type": "image/png" }]
+    },
+    {
+      "name": "ShelfMed: Medicine Tracker",
+      "short_name": "ShelfMed",
+      "url": "/shelfmed.html",
+      "icons": [{ "src": "/images/shelfmed-icon.png", "sizes": "512x512", "type": "image/png" }]
     }
   ]
 }

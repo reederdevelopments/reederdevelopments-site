@@ -659,7 +659,11 @@ function initInBrowserAppPageNavigation() {
                 const hashEl = document.querySelector(targetUrl.hash);
                 if (hashEl) hashEl.scrollIntoView({ behavior: 'smooth' });
             } else {
-                window.scrollTo({ top: 0, behavior: 'instant' });
+                try {
+                    window.scrollTo({ top: 0, behavior: 'instant' });
+                } catch (_) {
+                    window.scrollTo(0, 0);
+                }
             }
 
             reinitAllReederEffects();
