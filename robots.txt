@@ -6,6 +6,7 @@ Allow: /
 Disallow: /.git/
 Disallow: /scratch/
 Disallow: /print-studio/
+Disallow: /videos/
 Disallow: /adverts-a5.html
 Disallow: /business-card.html
 Disallow: /document-cover.html
