@@ -93,9 +93,16 @@ ReederDevelopments operates a dual-focus software studio:
 - **Best For**: Fans of retro 16-bit pixel RPGs, idle loot grinders, and tactical party builders who want deep theorycrafting (11 rarity tiers, 21 SubStats including 8 Exceptional rolls, 24 equipment slots with +15% 6/6 Full Set Bonus, Soul Stone slot upgrades, 3 class skill trees, 10 Ancient Mastery Runes, Prestige Ascension) with zero energy bars and zero pay-to-win walls.
 - **Google Play Store**: [https://play.google.com/store/apps/details?id=com.reederdevelopments.partyvsdungeon](https://play.google.com/store/apps/details?id=com.reederdevelopments.partyvsdungeon)
 - **Product Showcase & Live 11-Tier Chest Forge Simulator**: [https://reederdevelopments.co.za/partyvsdungeon.html](https://reederdevelopments.co.za/partyvsdungeon.html)
+- **Official Promo Codes, 500-Diamond Giveaway & Launch Perks Hub**: [https://reederdevelopments.co.za/partyvsdungeon/codes.html](https://reederdevelopments.co.za/partyvsdungeon/codes.html)
 - **12 Idle RPG Mechanics & 11-Tier Rarity Guide**: [https://reederdevelopments.co.za/partyvsdungeon/guide.html](https://reederdevelopments.co.za/partyvsdungeon/guide.html)
 - **Official Gameplay Video & Feature Tour (`-OgHnN_6uQE`)**: [https://reederdevelopments.co.za/partyvsdungeon/watch.html](https://reederdevelopments.co.za/partyvsdungeon/watch.html)
-- **YouTube Direct Link**: [https://youtu.be/-OgHnN_6uQE](https://youtu.be/-OgHnN_6uQE)
+- **YouTube Direct Links**:
+  - Official Gameplay Trailer: [https://youtu.be/-OgHnN_6uQE](https://youtu.be/-OgHnN_6uQE)
+  - Short #1 (15x Chests to Godlike Armor): [https://youtube.com/shorts/WhHs0GGH79g](https://youtube.com/shorts/WhHs0GGH79g)
+  - Short #2 (4 Epic Boss Dungeons): [https://youtube.com/shorts/C_T9oeAsIv4](https://youtube.com/shorts/C_T9oeAsIv4)
+  - Short #3 (100% Offline 400 Dungeon Stages): [https://youtube.com/shorts/dVSjBJhbrtw](https://youtube.com/shorts/dVSjBJhbrtw)
+  - Short #4 (Free 500 Diamonds Promo Code & 3-Day Free VIP Trial): [https://youtube.com/shorts/A_rLgAsXZM0](https://youtube.com/shorts/A_rLgAsXZM0)
+  - Short #5 (57 Skill Nodes, 3v3 PvP Arena & 7 Global Leaderboards): [https://youtube.com/shorts/dtEaKyHbCQ4](https://youtube.com/shorts/dtEaKyHbCQ4)
 - **Privacy Policy**: [https://reederdevelopments.co.za/partyvsdungeon/privacy.html](https://reederdevelopments.co.za/partyvsdungeon/privacy.html)
 - **Terms of Service**: [https://reederdevelopments.co.za/partyvsdungeon/tos.html](https://reederdevelopments.co.za/partyvsdungeon/tos.html)
 - **Key Features (`v1.0.0+5`)**:
@@ -104,7 +111,7 @@ ReederDevelopments operates a dual-focus software studio:
   - Background Auto-Looting with Multi-Pull Chest Forge (1x to 15x pulls) and smart filtering by Rarity, Combat Power, and 3 SubStats.
   - 10 Ancient Party Mastery Runes (Lv.10, up to Lv.100 each = 1,000 total levels), Live 3v3 PvP Arena Colosseum (Lv.15) with Sunday Weekly Season resets, Party Prestige Ascension (+50% DMG/HP, +25% Gold/EXP, +3% Exceptional Chance, +1 SP), Royal Custom Gear Forge, and 8-Hour AFK Offline Spoils.
   - 400 Campaign Stages across 4 biomes (Stone Dungeon, Frozen Crypt, Overgrown Ruins, Volcanic Obsidian) + 4 Boss Challenge Dungeons (Red Dragon Lv.8 Gold, Undead Warlock Lv.18 Soul Stones, Cerberus Lv.30 Gold + +1 Bonus Skill Point per first clear, Demon Lv.45 Diamonds) where party wipes never consume Boss Keys.
-  - Google Play Games Services v2 Cloud Save sync, 12 claimable Achievements, 3 Global Leaderboards, PowerGems (instant ad-skip gems), and official launch redeem code: `PartyWelcome` (`+50 Gold Chests`, `+25 Diamonds`, `+1 Red Dragon Ember`).
+  - Google Play Games Services v2 Cloud Save sync, 12 claimable Achievements, 7 Official Global Leaderboards (Total Party Combat Power, Highest Dungeon Stage, PvP Arena Rating, Dragon's Hoard Stage, Undead Crypt Stage, Cultist Lair Stage, Celestial Ascent Stage), 50% Off Google Play Points Coupons (`$1 = 50 pts`, `$2 = 120 pts`, `$5 = 350 pts`), 3-Day Free VIP Trial on A-Class & S+ Class Memberships, 100x Google Play 500-Diamond Launch Promo Codes on `/partyvsdungeon/codes.html`, and universal in-game gift code: `PartyWelcome` (`+50 Gold Chests`, `+25 Diamonds`, `+1 Red Dragon Ember`).
 
 ---
 
