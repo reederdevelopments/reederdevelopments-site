@@ -1,6 +1,24 @@
 [
   {
     "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.reederdevelopments.shelfmed",
+      "sha256_cert_fingerprints": [
+        "7B:3E:2F:B0:1B:BF:F6:4E:EF:93:37:A6:DC:12:F6:6D:68:57:08:BE:20:9C:20:C5:77:47:67:3C:76:80:61:A4",
+        "11:BF:BC:C7:E9:CE:BA:D1:60:BE:03:DC:C2:5E:2B:6F:04:96:A2:35:E1:9F:80:A5:68:CE:57:DE:E4:9C:06:5D",
+        "A1:15:07:17:36:B2:37:CD:D9:7A:50:B0:22:FF:4F:13:93:CA:D1:C5:F1:C4:62:06:D7:0C:1F:BD:7A:78:44:F9",
+        "D1:C6:A4:F1:03:D4:C2:76:E0:35:61:C6:43:B0:56:4E:D6:30:0B:B6:5B:0D:2D:46:D3:B8:08:71:04:78:41:C3",
+        "E2:D4:AE:3A:FA:37:2E:DA:F2:31:EF:EC:09:71:79:72:BA:06:B8:CC:82:A0:7E:5F:CC:1A:62:74:AE:27:46:D6"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
       "delegate_permission/common.get_login_creds"
     ],
     "target": {
@@ -15,20 +33,7 @@
   },
   {
     "relation": [
-      "delegate_permission/common.get_login_creds"
-    ],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.reederdevelopments.shelfmed",
-      "sha256_cert_fingerprints": [
-        "A1:15:07:17:36:B2:37:CD:D9:7A:50:B0:22:FF:4F:13:93:CA:D1:C5:F1:C4:62:06:D7:0C:1F:BD:7A:78:44:F9",
-        "D1:C6:A4:F1:03:D4:C2:76:E0:35:61:C6:43:B0:56:4E:D6:30:0B:B6:5B:0D:2D:46:D3:B8:08:71:04:78:41:C3",
-        "E2:D4:AE:3A:FA:37:2E:DA:F2:31:EF:EC:09:71:79:72:BA:06:B8:CC:82:A0:7E:5F:CC:1A:62:74:AE:27:46:D6"
-      ]
-    }
-  },
-  {
-    "relation": [
+      "delegate_permission/common.handle_all_urls",
       "delegate_permission/common.get_login_creds"
     ],
     "target": {
@@ -43,27 +48,29 @@
   },
   {
     "relation": [
+      "delegate_permission/common.handle_all_urls",
       "delegate_permission/common.get_login_creds"
     ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.reederdevelopments.party_games",
       "sha256_cert_fingerprints": [
+        "AA:60:7F:E2:5C:BC:4A:B0:6C:45:09:EB:2C:4A:41:E1:22:6E:F0:19:6B:C7:C1:C2:54:CB:1B:D2:AE:76:B6:5F",
         "93:70:C9:E4:B4:BE:6A:F3:09:0C:76:11:CF:3B:91:50:E3:E1:89:2D:A5:44:A4:88:78:D3:2E:FF:F9:81:81:1D"
       ]
     }
   },
   {
     "relation": [
-      "delegate_permission/common.get_login_creds",
-      "delegate_permission/common.handle_all_urls"
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
     ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.reederdevelopments.partyvsdungeon",
       "sha256_cert_fingerprints": [
-        "93:70:C9:E4:B4:BE:6A:F3:09:0C:76:11:CF:3B:91:50:E3:E1:89:2D:A5:44:A4:88:78:D3:2E:FF:F9:81:81:1D",
         "75:C7:C0:4A:AE:EF:A8:A0:5A:E5:66:4B:DA:68:DF:24:17:69:FC:18:B9:09:BD:25:4B:23:A9:60:0E:C2:5A:C4",
+        "93:70:C9:E4:B4:BE:6A:F3:09:0C:76:11:CF:3B:91:50:E3:E1:89:2D:A5:44:A4:88:78:D3:2E:FF:F9:81:81:1D",
         "A2:13:58:E2:95:D4:4C:C1:31:C9:DB:6F:1C:5F:D2:BD:99:F0:8C:06:05:1E:D9:79:3C:66:BC:34:64:A1:9A:A7",
         "0F:19:F9:9D:C3:89:E6:CF:C2:4D:5D:A4:6F:29:E8:67:44:50:EE:C5:68:72:D1:B1:C6:F3:BB:3B:50:4F:E3:76"
       ]
